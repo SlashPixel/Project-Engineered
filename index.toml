@@ -34,7 +34,7 @@ hash = "a75aa75ec708a95a02014bc326d5cf9874785c5f808689a8440b1a3bc5b8a1cf"
 
 [[files]]
 file = "config/ceramicbucket-server.toml"
-hash = "58bfd636f3a720fa216d7cc534182f34b55f4d49f5f1925b080f0f73afa90f9e"
+hash = "61ae9c5cbc3d29f811684d86ad19237886d0a695b97b30cc6081b67c64c112dd"
 
 [[files]]
 file = "config/custommachinery-common.toml"
@@ -42,23 +42,27 @@ hash = "675b627306f1de82f7254af99ddd55e106f8082fc7b616517d4684de5f31d878"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
-hash = "c9663260ba871a1e07fa13b51756fe5221970e08d2a9ae1a275a3ba7196fdbb1"
+hash = "532c48369c9c1ac3782352a51cecb9363143df440f9034ce9586e4a9ed0eb9b0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tier_1_the_stone_age.snbt"
-hash = "28c90ec796f7cc7763da253919878a4b1e528e1c44c40491008fdb397a36cfee"
+hash = "7695c10caef42c19e63cf064e8e0accd0c7d33642b667214267e344d5b0a005c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tiers.snbt"
-hash = "cc7c68146eb066cfe415feb39ba9b2cfe0a76bd87066c8f9ad8483bea0f643d5"
+hash = "998943a70c4a5fdef90d75c5ac947f05681cc05191a7d7279e94ed5d980ae950"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
-hash = "d0b8b2f3b7bf76d3dd086390a69d6acc1ac2b28c8f356bb086e2d9f7f087c536"
+hash = "fdc99aa4bb3ee5fd51a5a9f39b7a1d50d6d4d6b19b8526d23ba130e4d493310a"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "f87215a3665713297a1ac3cb518893f4aca199e16531c0f843a4672316646fb4"
+hash = "7462f8801248efc74b5ac51e0f0e67864f686e58167ce1646f4ee813b1b72f27"
+
+[[files]]
+file = "config/modern_industrialization-client.toml"
+hash = "7c42cae48c574ecd32a201b3ed8c09babe28b86366b3dca4bc64d2f7c46bc157"
 
 [[files]]
 file = "config/oritech-common.toml"
@@ -90,7 +94,7 @@ hash = "f27f8498902e156f3a66a0f0e380031d863517bd8cc85ba02cbf5378fdcb03b7"
 
 [[files]]
 file = "config/silentgear-common.toml"
-hash = "891a36a7709700e3fd87d33b3420cbac4a8dd36b757017efd01f7c52a6beb6e3"
+hash = "27d71ad6a140c95dee57d18a2cf1d243275e804d412067c8e7e83c5da3ce3a13"
 
 [[files]]
 file = "config/spark/config.json"
@@ -129,6 +133,14 @@ file = "kubejs/assets/custommachinery/models/machine/rain_barrel_item.json"
 hash = "87915256ecf68b0347af0a53d5313939a405e56062505f440758755035a1e6f3"
 
 [[files]]
+file = "kubejs/assets/custommachinery/models/machine/stone_age_well.json"
+hash = "5111db5e81ada50541a79295b3d161474513c5cfee842d8c04b5cc6823d7d569"
+
+[[files]]
+file = "kubejs/assets/custommachinery/models/machine/stone_age_well_item.json"
+hash = "58a9c07874afead3f2a5540225f04fd110abdd39e9ae1217313cb76fec34469b"
+
+[[files]]
 file = "kubejs/assets/custommachinery/models/machine/stone_furnace.json"
 hash = "c603d556fa82eca6125da1af34537664153c9bb9d17cfc84abd1b00c54bbe8c4"
 
@@ -138,11 +150,19 @@ hash = "cacd6c8529578e22ebb29fbc567c30bed19da53d7b2deb587e58bf9858fd01a3"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/en_us.json"
-hash = "a3521c328b4e08c3549f9bd658741260fdf77e4568f99002f4b359e569c2f40e"
+hash = "8257d28d6b0438dc4068f544e9408acfbd177a223bb47a60c5d3c585307aa8f7"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/unfired_clay_kiln.json"
 hash = "b889c002bae808f8c43bafec09f0325a390fdc7ec6194c5e8c3a3d892f6890cf"
+
+[[files]]
+file = "kubejs/assets/mekanism/lang/en_us.json"
+hash = "86cbcdcce90499a276f49e419f5cb0a39d83d82ce707d50672ee7989fcdc6d2a"
+
+[[files]]
+file = "kubejs/assets/mekanismgenerators/lang/en_us.json"
+hash = "dce413b7a024d4ae5be26d35e67b3d07f141ead960eeb49c4784f9e1240d8379"
 
 [[files]]
 file = "kubejs/assets/mi_tweaks/blockstates/primitive_coke_oven.json"
@@ -497,6 +517,10 @@ file = "kubejs/assets/supplementaries/lang/en_us.json"
 hash = "cf98f9239c056d1683c13fdb60cc5aaf6daa134e388f1e9e9d3d26b5fff0f150"
 
 [[files]]
+file = "kubejs/client_scripts/dump_registries.js"
+hash = "76bdcbc0dc1eaf18f25a525f63e1cc33817dc1ed3290a225a162d52e7470ab30"
+
+[[files]]
 file = "kubejs/client_scripts/hide.js"
 hash = "bd8e934985cf035c50fe4c93f474e470ba076771bc0d4449c7ca1e227ec912cc"
 
@@ -557,6 +581,10 @@ file = "kubejs/data/custommachinery/machine/rain_barrel.json"
 hash = "865bbdca543eac6cd76a4f3b76d2ad5279c77c7e6ddd696004fd83d5e02147d5"
 
 [[files]]
+file = "kubejs/data/custommachinery/machine/stone_age_well.json"
+hash = "bdec80cfbbec6160110cc673dc9d61aeabe514334edfa16256d2d7d29f7e1b50"
+
+[[files]]
 file = "kubejs/data/custommachinery/machine/stone_furnace.json"
 hash = "f3593838c2251c81ac5d6e79334320de8b6f3f7591d0c4f1add81c18ad19ec88"
 
@@ -602,7 +630,7 @@ hash = "3320801d7db526466be17951029db8966d3a6155100819722b62260ab3957e9e"
 
 [[files]]
 file = "kubejs/server_scripts/ores.js"
-hash = "f3b9616df8e1540688f4f5d2763336006de6bcc41471ce9aa9ce91e74d81e9ee"
+hash = "0dc9baf7255620fe50ea86693efa854e18c6fbff757b71d37076cbb1b6b41341"
 
 [[files]]
 file = "kubejs/server_scripts/recipe_helpers.js"
@@ -690,7 +718,7 @@ hash = "f1918879fe3f97ef9c28137a4a2a5fff046b8e5b30c51dce62df8e66c084c89d"
 
 [[files]]
 file = "kubejs/server_scripts/tier0/mod_overrides.js"
-hash = "11eab67a2386b649dca4a416e2a3763f25f5c9f0f7d330bf8db4e3df8f9d3c1c"
+hash = "7bb19eb98469d0ff9138654838672246580869abf1a0f9a659c7dc03f809b72c"
 
 [[files]]
 file = "kubejs/server_scripts/tier0/ore_smelting.js"
@@ -702,7 +730,7 @@ hash = "ce5caffd7b65b0ccec9039ed4f7c176a43d398b8180060d46828b4ec4166fd48"
 
 [[files]]
 file = "kubejs/server_scripts/tier0/primitive_coke_oven.js"
-hash = "eb8b235abf10c777e0307e5ce61ba9f1ceb130a601fbe7d6aff906a097778372"
+hash = "2a991c2e7da7acb4afceea822a143a67fa37daf3d844b8071ce0f6f217445211"
 
 [[files]]
 file = "kubejs/server_scripts/tier0/productive_metalworks.js"
@@ -718,11 +746,15 @@ hash = "c61967c409e8a0b7c69cc6045ae2ce0f486ceffd365786f1a429758dab4e8684"
 
 [[files]]
 file = "kubejs/server_scripts/tier0/silentgear_anvil.js"
-hash = "13b5f7f49300352939ae1a5706c3d8e8cd82abc8d0df5c36396741eafaa09232"
+hash = "478f850e7db093c36ee435ddf8f44ae8d718c82f629d7e53fbc4a560d8154ab8"
 
 [[files]]
 file = "kubejs/server_scripts/tier0/steel_chain.js"
 hash = "9dbfbafc25b1ed3914ec8fae478a4f0bcb3402e5d4c6cc3ef66b5d564390353d"
+
+[[files]]
+file = "kubejs/server_scripts/tier0/stone_age_well.js"
+hash = "ef34af336ad8cc757fa6580b6382d97bae4cbd19691599653ee061e5d5a68ce0"
 
 [[files]]
 file = "kubejs/server_scripts/tier0/stone_furnace.js"
@@ -730,7 +762,7 @@ hash = "2dfc316af68b304e01d3ccba8f9611c8c7ae77010d9962a456baf9f87fbd23b4"
 
 [[files]]
 file = "kubejs/server_scripts/tier0/treetap.js"
-hash = "a07b50b2ee1c1622bddf36581d11f7cc1cba9586e366211f8d40e89d0be70d66"
+hash = "b8b1c5f1ce7185fd40b54e8fd2c2b904278d7b923462524830f6bd15f34ee6bb"
 
 [[files]]
 file = "kubejs/server_scripts/tier0/wood_yields.js"
@@ -1534,6 +1566,10 @@ metafile = true
 file = "mods/zerocore.pw.toml"
 hash = "f60046584d023aaa0af0e8a1f3f021acb13121f2130f7c66b85e704da4d72643"
 metafile = true
+
+[[files]]
+file = "scripts/registry_dump_to_csv.py"
+hash = "9bf5035546f3c13b6412feb2a58176416202c5205393eb6120559c7a88f60c62"
 
 [[files]]
 file = "shaderpacks/complementary-reimagined.pw.toml"

@@ -30,6 +30,7 @@ emi.json
 !config/remi/**
 !config/oritech-common.toml
 !config/oritech-startup.toml
+!config/modern_industrialization-client.toml
 !config/ad_astra.jsonc
 !config/actuallyadditions-common.toml
 !config/custommachinery-common.toml
