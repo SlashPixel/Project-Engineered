@@ -16,7 +16,8 @@
         "actuallyadditions:reset/oil_generator",
         "actuallyadditions:bio_reactor",
         "actuallyadditions:leaf_generator",
-        "actuallyadditions:reset/leaf_generator"
+        "actuallyadditions:reset/leaf_generator",
+        "actuallyadditions:rice_dough_smelting"
       ]
     },
     "adv_rocketry": {
@@ -61,6 +62,17 @@
         "enderio:stirling_generator"
       ]
     },
+    "farmersdelight": {
+      "items": [
+        "farmersdelight:wheat_dough"
+      ],
+      "recipes": [
+        "farmersdelight:wheat_dough_from_egg",
+        "farmersdelight:wheat_dough_from_water",
+        "farmersdelight:bread_from_smelting",
+        "farmersdelight:bread_from_smoking"
+      ]
+    },
     "ftbmaterials": {
       "items": [
         "ftbmaterials:coal_coke_gem",
@@ -71,6 +83,21 @@
         "ftbmaterials:steel_ingot_from_smelting_steel_dust",
         "ftbmaterials:steel_ingot_from_blasting_steel_dust",
         "ftbmaterials:steel_ingot"
+      ]
+    },
+    "horsepowered": {
+      "items": [
+        "horsepowered:flint_and_tinder",
+        "horsepowered:flour",
+        "horsepowered:dough",
+        "horsepowered:horse_engine"
+      ],
+      "recipes": [
+        "horsepowered:crafting/flint_and_tinder",
+        "horsepowered:grinding/wheat_to_flour",
+        "horsepowered:crafting/dough",
+        "horsepowered:smelting/dough_to_bread",
+        "horsepowered:crafting/horse_engine"
       ]
     },
     "immersiveengineering": {
@@ -199,7 +226,8 @@
     "minecraft": {
       "items": [],
       "recipes": [
-        "minecraft:stone_bricks_from_stone_stonecutting"
+        "minecraft:stone_bricks_from_stone_stonecutting",
+        "minecraft:bread"
       ]
     },
     "modern_industrialization": {
@@ -216,11 +244,14 @@
         "modern_industrialization:assembler_generated/electric_age/transformer/ev_supra/down",
         "modern_industrialization:assembler_generated/electric_age/transformer/ev_supra/up",
         "modern_industrialization:materials/steel/smelting/dust_to_ingot_smelting",
-        "modern_industrialization:materials/steel/smelting/dust_to_ingot_blasting"
+        "modern_industrialization:materials/steel/smelting/dust_to_ingot_blasting",
+        "modern_industrialization:vanilla_recipes/packer/bricks"
       ]
     },
     "nuclearcraftneohaul": {
-      "items": [],
+      "items": [
+        "nuclearcraftneohaul:flour"
+      ],
       "recipes": [
         "nuclearcraftneohaul:alloy_furnace/steel_alloy"
       ]
@@ -294,7 +325,26 @@
       "recipes": [
         "pamhc2crops:coffeebeanseeditem",
         "pamhc2crops:onionseeditem",
-        "pamhc2crops:riceseeditem"
+        "pamhc2crops:riceseeditem",
+        "pamhc2crops:bread_grain"
+      ]
+    },
+    "pamhc2foodcore": {
+      "items": [
+        "pamhc2foodcore:grinderitem",
+        "pamhc2foodcore:flouritem",
+        "pamhc2foodcore:doughitem"
+      ],
+      "recipes": [
+        "pamhc2foodcore:tool_grinder",
+        "pamhc2foodcore:flour_x1_flour_plants",
+        "pamhc2foodcore:cocoapowderitem",
+        "pamhc2foodcore:groundbeefitem",
+        "pamhc2foodcore:groundchickenitem",
+        "pamhc2foodcore:groundfishitem",
+        "pamhc2foodcore:groundmuttonitem",
+        "pamhc2foodcore:groundporkitem",
+        "pamhc2foodcore:groundrabbititem"
       ]
     },
     "pneumaticcraft": {
@@ -304,7 +354,8 @@
         "pneumaticcraft:small_tank",
         "pneumaticcraft:medium_tank",
         "pneumaticcraft:large_tank",
-        "pneumaticcraft:huge_tank"
+        "pneumaticcraft:huge_tank",
+        "pneumaticcraft:wheat_flour"
       ],
       "recipes": [
         "pneumaticcraft:seismic_sensor",
@@ -312,7 +363,9 @@
         "pneumaticcraft:small_tank",
         "pneumaticcraft:medium_tank",
         "pneumaticcraft:large_tank",
-        "pneumaticcraft:huge_tank"
+        "pneumaticcraft:huge_tank",
+        "pneumaticcraft:pressure_chamber/wheat_flour",
+        "pneumaticcraft:explosion_crafting/wheat_flour"
       ]
     },
     "productivemetalworks": {

@@ -37,6 +37,4 @@ ServerEvents.recipes(event => {
     out: ['immersiveengineering:alloybrick', 2],
     category: 'misc'
   });
-
-  console.info(`[alloys] kiln: rewrote ${rewrites.length}, removed ${removals.length}`);
 });

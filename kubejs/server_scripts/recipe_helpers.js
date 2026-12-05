@@ -214,15 +214,43 @@ const cooking = {};
     );
 });
 
-const rack = {
+const hp = {
+  grinding: (id, o) =>
+    addRecipe(
+      id,
+      {
+        type: 'horsepowered:grinding',
+        ingredient: ingredient(o.in),
+        result: stack(o.out),
+        secondary: o.secondary ? stack(o.secondary) : undefined,
+        secondaryChance: o.secondaryChance,
+        time: o.time
+      },
+      o
+    ),
   drying: (id, o) =>
     addRecipe(
       id,
       {
-        type: 'rackitup:drying',
+        type: 'horsepowered:drying',
         ingredient: ingredient(o.in),
         result: stack(o.out),
         time: o.time
+      },
+      o
+    ),
+  trapping: (id, o) =>
+    addRecipe(
+      id,
+      {
+        type: 'horsepowered:trapping',
+        bait: ingredient(o.bait),
+        baitConsumeChance: o.baitConsumeChance,
+        baitConsumed: o.baitConsumed,
+        biome: o.biome,
+        entity: o.entity,
+        time: o.time,
+        waterlogged: o.waterlogged
       },
       o
     )
@@ -248,6 +276,44 @@ const pnc = {
         input: Object.assign(ingredient(o.in[0]), { count: o.in[1] }),
         loss_rate: o.lossRate,
         results: o.out.map(stack)
+      },
+      o
+    )
+};
+
+function ncItems(entries) {
+  return entries.map(entry => ({ count: entry[1] || 1, ingredient: ingredient(entry[0]) }));
+}
+
+function ncFluids(entries) {
+  return entries.map(entry => ({ amount: entry[1], ingredient: { fluid: entry[0] } }));
+}
+
+const nc = {
+  fluidExtractor: (id, o) =>
+    addRecipe(
+      id,
+      {
+        type: 'nuclearcraftneohaul:extractor_recipe',
+        itemIngredients: ncItems(o.items),
+        itemProducts: ncItems(o.out || []),
+        fluidProducts: ncFluids(o.fluidOut),
+        powerModifier: o.power || 1.0,
+        radiation: 0.0,
+        timeModifier: o.time || 1.0
+      },
+      o
+    ),
+  ingotFormer: (id, o) =>
+    addRecipe(
+      id,
+      {
+        type: 'nuclearcraftneohaul:ingot_former_recipe',
+        fluidIngredients: ncFluids(o.fluids),
+        itemProducts: ncItems(o.out),
+        powerModifier: o.power || 1.0,
+        radiation: 0.0,
+        timeModifier: o.time || 1.0
       },
       o
     )

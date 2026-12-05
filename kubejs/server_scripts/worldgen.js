@@ -1,6 +1,6 @@
 const REMOVE_ORES_ACTUALLYADDITIONS = ['ore_black_quartz'];
 
-const REMOVE_ORES_ADV_ROCKETRY = ['aluminum_ore', 'iridium_ore', 'tin_ore', 'titanium_ore'];
+const REMOVE_ORES_ADV_ROCKETRY = ['aluminum_ore', 'dilithium_ore', 'iridium_ore', 'tin_ore', 'titanium_ore'];
 
 const REMOVE_ORES_CREATE = ['zinc_ore'];
 
@@ -65,13 +65,28 @@ const REMOVE_ORES_MODERN_INDUSTRIALIZATION = [
   'ore_generator_uranium'
 ];
 
+const REMOVE_ORES_NUCLEARCRAFT = [
+  'boron_placed_large',
+  'boron_placed_small',
+  'lead_placed_large',
+  'lead_placed_small',
+  'lithium_placed_large',
+  'lithium_placed_small',
+  'magnesium_placed_large',
+  'magnesium_placed_small',
+  'thorium_placed_large',
+  'thorium_placed_small',
+  'tin_placed_large',
+  'tin_placed_small',
+  'uranium_placed_large',
+  'uranium_placed_small'
+];
+
 const REMOVE_ORES_ORITECH = ['ore_nickel', 'ore_platinum', 'uranium_patch'];
 
 const REMOVE_ORES_REPLICATION = ['replica_ore_deepslate'];
 
 const REMOVE_ORES_RFTOOLSBASE = ['dimshard_dimensions', 'dimshard_overworld'];
-
-const REMOVE_ORES_SILENTGEAR = ['bort_ore'];
 
 const REMOVE_ORES_TERRALITH = ['cave/fungal/ore_coal_extra'];
 
@@ -83,10 +98,10 @@ const REMOVE_ORES_BY_NAMESPACE = {
   mekanism: REMOVE_ORES_MEKANISM,
   minecraft: REMOVE_ORES_MINECRAFT,
   modern_industrialization: REMOVE_ORES_MODERN_INDUSTRIALIZATION,
+  nuclearcraftneohaul: REMOVE_ORES_NUCLEARCRAFT,
   oritech: REMOVE_ORES_ORITECH,
   replication: REMOVE_ORES_REPLICATION,
   rftoolsbase: REMOVE_ORES_RFTOOLSBASE,
-  silentgear: REMOVE_ORES_SILENTGEAR,
   terralith: REMOVE_ORES_TERRALITH
 };
 
@@ -116,4 +131,52 @@ ServerEvents.generateData('after_mods', event => {
       features: REMOVE_ORES_FEATURES
     })
   );
+});
+
+ServerEvents.tags('worldgen/biome', event => {
+  event.removeAll('ae2:has_meteorites');
+  event.add('ae2:has_meteorites', ['adv_rocketry:moon', 'adv_rocketry:moondark']);
+});
+
+// Limestone blobs (like vanilla granite/diorite) so tier 0 doesn't depend on Create's rare striated layers.
+const LIMESTONE_BLOBS = { size: 48, count: 3, minY: 32, maxY: 112 };
+
+ServerEvents.generateData('after_mods', event => {
+  event.json('pe:worldgen/configured_feature/limestone_blob', {
+    type: 'minecraft:ore',
+    config: {
+      size: LIMESTONE_BLOBS.size,
+      discard_chance_on_air_exposure: 0,
+      targets: [
+        {
+          target: { predicate_type: 'minecraft:tag_match', tag: 'minecraft:stone_ore_replaceables' },
+          state: { Name: 'create:limestone' }
+        }
+      ]
+    }
+  });
+
+  event.json('pe:worldgen/placed_feature/limestone_blob', {
+    feature: 'pe:limestone_blob',
+    placement: [
+      { type: 'minecraft:count', count: LIMESTONE_BLOBS.count },
+      { type: 'minecraft:in_square' },
+      {
+        type: 'minecraft:height_range',
+        height: {
+          type: 'minecraft:uniform',
+          min_inclusive: { absolute: LIMESTONE_BLOBS.minY },
+          max_inclusive: { absolute: LIMESTONE_BLOBS.maxY }
+        }
+      },
+      { type: 'minecraft:biome' }
+    ]
+  });
+
+  event.json('pe:neoforge/biome_modifier/add_limestone_blob', {
+    type: 'neoforge:add_features',
+    biomes: '#minecraft:is_overworld',
+    features: 'pe:limestone_blob',
+    step: 'underground_ores'
+  });
 });

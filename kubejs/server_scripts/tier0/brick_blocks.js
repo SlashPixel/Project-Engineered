@@ -3,7 +3,7 @@ ServerEvents.recipes(event => {
   event.remove({ id: 'minecraft:bricks' });
 
   event
-    .shaped('minecraft:bricks', ['BBB', 'BMB', 'BBB'], {
+    .shaped(Item.of('minecraft:bricks', 2), ['BBB', 'BMB', 'BBB'], {
       B: 'minecraft:brick',
       M: 'kubejs:mortar'
     })

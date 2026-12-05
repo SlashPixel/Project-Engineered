@@ -5,104 +5,91 @@
       "name": "Galena",
       "host": "deepslate",
       "shape": "iron",
-      "main": "#7A7F87",
-      "accent": "#B8BEC6"
+      "main": "#7A7F87"
     },
     {
       "id": "barite",
       "name": "Barite",
       "host": "netherrack",
       "shape": "nether_quartz",
-      "main": "#E8E2D4",
-      "accent": "#C9C0AE"
+      "main": "#E8E2D4"
     },
     {
       "id": "magnetite",
       "name": "Magnetite",
       "host": "deepslate",
       "shape": "coal",
-      "main": "#2C3038",
-      "accent": "#6A7180"
+      "main": "#2C3038"
     },
     {
       "id": "pyrolusite",
       "name": "Pyrolusite",
       "host": "stone",
       "shape": "coal",
-      "main": "#3B2F2A",
-      "accent": "#5A4C44"
+      "main": "#3B2F2A"
     },
     {
       "id": "vanadinite",
       "name": "Vanadinite",
       "host": "stone",
       "shape": "diamond",
-      "main": "#D9441F",
-      "accent": "#F07A3A"
+      "main": "#D9441F"
     },
     {
       "id": "sphalerite",
       "name": "Sphalerite",
       "host": "deepslate",
       "shape": "gold",
-      "main": "#8B5A2B",
-      "accent": "#C98A3C"
+      "main": "#8B5A2B"
     },
     {
       "id": "chalcopyrite",
       "name": "Chalcopyrite",
       "host": "deepslate",
       "shape": "copper",
-      "main": "#C9A23C",
-      "accent": "#6A4C9C"
+      "main": "#C9A23C"
     },
     {
       "id": "pentlandite",
       "name": "Pentlandite",
       "host": "deepslate",
       "shape": "iron",
-      "main": "#B8964A",
-      "accent": "#8C7440"
+      "main": "#B8964A"
     },
     {
       "id": "beryl",
       "name": "Beryl",
       "host": "deepslate",
       "shape": "emerald",
-      "main": "#8FD3C1",
-      "accent": "#5FB3A0"
+      "main": "#8FD3C1"
     },
     {
       "id": "potash",
       "name": "Potash",
       "host": "stone",
       "shape": "redstone",
-      "main": "#E59A8C",
-      "accent": "#F2E4DE"
+      "main": "#E59A8C"
     },
     {
       "id": "gypsum",
       "name": "Gypsum",
       "host": "stone",
       "shape": "diamond",
-      "main": "#F4F1EA",
-      "accent": "#D8D3C8"
+      "main": "#F4F1EA"
     },
     {
       "id": "kaolin",
       "name": "Kaolin",
       "host": "stone",
       "shape": "copper",
-      "main": "#EDE6D6",
-      "accent": "#D6C9AE"
+      "main": "#EDE6D6"
     },
     {
       "id": "cobaltite",
       "name": "Cobaltite",
       "host": "netherrack",
       "shape": "nether_gold",
-      "main": "#C9C3C6",
-      "accent": "#D46A9A"
+      "main": "#C9C3C6"
     }
   ]
 }

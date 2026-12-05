@@ -68,18 +68,115 @@ const GENERATED = [
     shadow: [96, 94, 90],
     mid: [140, 138, 132],
     highlight: [182, 180, 172]
+  },
+  {
+    id: 'salted_beef_strips',
+    source: 'pamhc2foodcore:item/beefjerkyitem',
+    shadow: [110, 30, 32],
+    mid: [170, 58, 56],
+    highlight: [214, 110, 104]
+  },
+  {
+    id: 'salted_chicken_strips',
+    source: 'pamhc2foodcore:item/chickenjerkyitem',
+    shadow: [168, 112, 98],
+    mid: [222, 166, 148],
+    highlight: [246, 210, 192]
+  },
+  {
+    id: 'salted_fish_strips',
+    source: 'pamhc2foodcore:item/fishjerkyitem',
+    shadow: [176, 96, 72],
+    mid: [226, 150, 120],
+    highlight: [246, 204, 182]
+  },
+  {
+    id: 'salted_mutton_strips',
+    source: 'pamhc2foodcore:item/muttonjerkyitem',
+    shadow: [118, 34, 40],
+    mid: [176, 66, 68],
+    highlight: [220, 120, 118]
+  },
+  {
+    id: 'salted_pork_strips',
+    source: 'pamhc2foodcore:item/porkjerkyitem',
+    shadow: [150, 70, 74],
+    mid: [206, 118, 118],
+    highlight: [240, 170, 165]
+  },
+  {
+    id: 'salted_rabbit_strips',
+    source: 'pamhc2foodcore:item/rabbitjerkyitem',
+    shadow: [130, 58, 56],
+    mid: [190, 104, 96],
+    highlight: [230, 156, 146]
+  },
+  {
+    id: 'wood_ash',
+    source: 'minecraft:item/sugar',
+    base: [176, 160, 138]
+  },
+  {
+    id: 'glass_dust',
+    source: 'minecraft:item/sugar',
+    base: [191, 230, 238]
+  },
+  {
+    id: 'glass_tiny_dust',
+    source: 'modern_industrialization:item/iron_tiny_dust',
+    base: [191, 230, 238]
+  },
+  {
+    id: 'glass_small_dust',
+    source: 'ftbmaterials:item/iron_small_dust',
+    base: [191, 230, 238]
+  },
+  {
+    id: 'limestone_dust',
+    source: 'minecraft:item/sugar',
+    base: [217, 211, 189]
+  },
+  {
+    id: 'limestone_tiny_dust',
+    source: 'modern_industrialization:item/iron_tiny_dust',
+    base: [217, 211, 189]
+  },
+  {
+    id: 'silica_dust',
+    source: 'minecraft:item/sugar',
+    base: [232, 228, 218]
+  },
+  {
+    id: 'silica_tiny_dust',
+    source: 'modern_industrialization:item/iron_tiny_dust',
+    base: [232, 228, 218]
+  },
+  {
+    id: 'wrought_iron_ingot',
+    source: 'minecraft:item/iron_ingot',
+    base: [196, 172, 108]
+  },
+  {
+    id: 'wrought_iron_dust',
+    source: 'modern_industrialization:item/iron_dust',
+    base: [196, 172, 108]
+  },
+  {
+    id: 'wrought_iron_tiny_dust',
+    source: 'modern_industrialization:item/iron_tiny_dust',
+    base: [196, 172, 108]
   }
 ];
 
-function shade(entry, t) {
-  return t < 0.5 ? mixColors(entry.shadow, entry.mid, t * 2) : mixColors(entry.mid, entry.highlight, (t - 0.5) * 2);
+function entryPalette(entry) {
+  return entry.base ? paletteFromBase(entry.base) : [entry.shadow, entry.mid, entry.highlight];
 }
 
 ClientEvents.generateAssets('after_mods', event => {
   GENERATED.forEach(entry => {
     event.texture(
       `kubejs:item/generated/${entry.id}`,
-      recolorTexture(event, entry.source, t => shade(entry, t))
+      recolorTexture(event, entry.source, entryPalette(entry))
     );
   });
 });

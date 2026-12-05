@@ -25,15 +25,19 @@ emi.json
 /config/*
 
 !config/almostunified/**
-!config/ceramicbucket-server.toml
 !config/silentgear-common.toml
 !config/remi/**
 !config/oritech-common.toml
 !config/oritech-startup.toml
 !config/modern_industrialization-client.toml
+!config/modern_industrialization-server.toml
+!config/nuclearcraftneohaul-common.toml
 !config/adv_rocketry-client.toml
+!config/adv_rocketry-server.toml
 !config/actuallyadditions-common.toml
 !config/custommachinery-common.toml
+!config/terralith.json
+!config/tectonic.json
 !config/reliable_replacer/**
 !config/ftbquests/**
 !config/spark/**

@@ -1,13 +1,13 @@
 name = "Nuclear Radiation"
-filename = "NuclearRadiation-1.21.1-1.0.22.jar"
+filename = "NuclearRadiation-1.21.1-1.0.24.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "2df57f3b07f3c5c3c05ece42f83f9f5c79a580ee"
+hash = "44c31317eadeaf8b10afd7297760770129b7c5f9"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9564623
+file-id = 9918028
 project-id = 1148833

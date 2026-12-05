@@ -41,6 +41,4 @@ ServerEvents.recipes(event => {
   });
 
   replaceRecipes(event, rewrites, []);
-
-  console.info(`[productive-metalworks] rewrote ${rewrites.length} melting recipes`);
 });

@@ -27,4 +27,12 @@ StartupEvents.registry('item', event => {
   event.create('quicklime').texture('kubejs:item/generated/quicklime');
   event.create('slaked_lime').texture('kubejs:item/generated/slaked_lime');
   event.create('mortar').texture('kubejs:item/generated/mortar');
+
+  ['beef', 'chicken', 'fish', 'mutton', 'pork', 'rabbit'].forEach(meat =>
+    event
+      .create(`salted_${meat}_strips`)
+      .displayName(`Raw Salted ${meat.charAt(0).toUpperCase() + meat.slice(1)} Strips`)
+      .texture(`kubejs:item/generated/salted_${meat}_strips`)
+      .food(food => food.nutrition(1).saturation(0.1).effect('minecraft:hunger', 600, 0, 0.3))
+  );
 });

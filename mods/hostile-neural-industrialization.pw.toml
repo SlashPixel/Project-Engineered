@@ -1,13 +1,13 @@
 name = "Hostile Neural Industrialization"
-filename = "hostile_neural_industrialization-1.0.16-1.21.1.jar"
+filename = "hostile_neural_industrialization-1.0.17-1.21.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "5bdd45187e8ff3a3c7433454905a43847c330bfe"
+hash = "a25f5d0684a8d16ae027400678911cdbc4e5e977"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8482224
+file-id = 9724755
 project-id = 1312953

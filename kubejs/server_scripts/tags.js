@@ -12,6 +12,24 @@ const C_ITEM_TAGS = [
   { tag: 'c:crops/linseed', values: ['pamhc2crops:flaxitem'] },
   { tag: 'c:crops/rice', values: ['actuallyadditions:rice_seeds'] },
   { tag: 'c:crops/wild_flax', values: ['supplementaries:flax'] },
+  { tag: 'c:dough', values: ['create:dough'] },
+  { tag: 'c:dusts/flour', values: ['create:wheat_flour'] },
+  { tag: 'c:flour', values: ['create:wheat_flour'] },
+  {
+    tag: 'c:flour_plants',
+    replace: true,
+    values: [
+      '#c:flour_plants/amaranth',
+      '#c:flour_plants/barley',
+      '#c:flour_plants/corn',
+      '#c:flour_plants/millet',
+      '#c:flour_plants/oat',
+      '#c:flour_plants/quinoa',
+      '#c:flour_plants/rice',
+      '#c:flour_plants/rye',
+      '#c:flour_plants/wheat'
+    ]
+  },
   { tag: 'c:flour_plants/rice', values: ['farmersdelight:rice'] },
   { tag: 'c:grain/rice', values: ['farmersdelight:rice'] },
   { tag: 'c:ingots/steel', remove: ['oritech:biosteel_ingot'] },
@@ -115,7 +133,18 @@ const MINECRAFT_ITEM_TAGS = [
 
 const NUTRITIONAL_ITEM_TAGS = [
   { tag: 'nutritional:nutrient/fruit', values: ['actuallyadditions:coffee_beans'] },
-  { tag: 'nutritional:nutrient/protein', values: ['actuallyadditions:coffee_beans'] },
+  {
+    tag: 'nutritional:nutrient/protein',
+    values: [
+      'actuallyadditions:coffee_beans',
+      'kubejs:salted_beef_strips',
+      'kubejs:salted_chicken_strips',
+      'kubejs:salted_fish_strips',
+      'kubejs:salted_mutton_strips',
+      'kubejs:salted_pork_strips',
+      'kubejs:salted_rabbit_strips'
+    ]
+  },
   { tag: 'nutritional:nutrient/vegetable', values: ['actuallyadditions:canola', 'actuallyadditions:coffee_beans'] }
 ];
 

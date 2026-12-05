@@ -48,6 +48,4 @@ ServerEvents.recipes(event => {
     return { id: id, json: json };
   });
   replaceRecipes(event, rewrites, []);
-
-  console.info(`[furnace-cores] rewrote ${rewrites.length}/${REWRITE_IDS.length} recipes by id`);
 });
