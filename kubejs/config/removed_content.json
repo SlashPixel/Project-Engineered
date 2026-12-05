@@ -19,14 +19,17 @@
         "actuallyadditions:reset/leaf_generator"
       ]
     },
-    "ad_astra": {
+    "adv_rocketry": {
       "items": [
-        "ad_astra:coal_generator"
+        "adv_rocketry:coal_generator",
+        "adv_rocketry:fuel_generator"
       ],
       "recipes": [
-        "ad_astra:coal_generator",
-        "ad_astra:alloying/steel_ingot_from_alloying_iron_ingot_and_barrier",
-        "ad_astra:steel_ingot"
+        "adv_rocketry:legacy/coalgenerator",
+        "adv_rocketry:fuel_generator",
+        "adv_rocketry:processing/ingotsteel",
+        "adv_rocketry:legacy/smelt_steel_dust",
+        "adv_rocketry:legacy/pack_nuggets_steel"
       ]
     },
     "ae2": {

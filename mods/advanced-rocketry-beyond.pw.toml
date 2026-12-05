@@ -1,0 +1,13 @@
+name = "Advanced Rocketry: Beyond"
+filename = "advancedrocketry-1.21.1-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9567cebac0eb042226c5e1b55b37f1516423003e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9879888
+project-id = 1838543

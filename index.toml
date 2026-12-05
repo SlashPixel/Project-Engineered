@@ -5,8 +5,8 @@ file = "config/actuallyadditions-common.toml"
 hash = "d2bd7eafd636987f5714418c5626517f3bcc717b2d60cb94c5165147ae12d74b"
 
 [[files]]
-file = "config/ad_astra.jsonc"
-hash = "fad4ca69e7da7c29736145c867bbe17eb414cf20cff2bbdd490dd32b78cafb08"
+file = "config/adv_rocketry-client.toml"
+hash = "2fe47089038c4fae5e0dca232b9e5a548adbc67087a8794f7b2997ea3ee03a27"
 
 [[files]]
 file = "config/almostunified/duplicates.json"
@@ -34,7 +34,7 @@ hash = "a75aa75ec708a95a02014bc326d5cf9874785c5f808689a8440b1a3bc5b8a1cf"
 
 [[files]]
 file = "config/ceramicbucket-server.toml"
-hash = "61ae9c5cbc3d29f811684d86ad19237886d0a695b97b30cc6081b67c64c112dd"
+hash = "58bfd636f3a720fa216d7cc534182f34b55f4d49f5f1925b080f0f73afa90f9e"
 
 [[files]]
 file = "config/custommachinery-common.toml"
@@ -42,23 +42,23 @@ hash = "675b627306f1de82f7254af99ddd55e106f8082fc7b616517d4684de5f31d878"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
-hash = "532c48369c9c1ac3782352a51cecb9363143df440f9034ce9586e4a9ed0eb9b0"
+hash = "c9663260ba871a1e07fa13b51756fe5221970e08d2a9ae1a275a3ba7196fdbb1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tier_1_the_stone_age.snbt"
-hash = "7695c10caef42c19e63cf064e8e0accd0c7d33642b667214267e344d5b0a005c"
+hash = "28c90ec796f7cc7763da253919878a4b1e528e1c44c40491008fdb397a36cfee"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tiers.snbt"
-hash = "998943a70c4a5fdef90d75c5ac947f05681cc05191a7d7279e94ed5d980ae950"
+hash = "cc7c68146eb066cfe415feb39ba9b2cfe0a76bd87066c8f9ad8483bea0f643d5"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
-hash = "fdc99aa4bb3ee5fd51a5a9f39b7a1d50d6d4d6b19b8526d23ba130e4d493310a"
+hash = "d0b8b2f3b7bf76d3dd086390a69d6acc1ac2b28c8f356bb086e2d9f7f087c536"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "7462f8801248efc74b5ac51e0f0e67864f686e58167ce1646f4ee813b1b72f27"
+hash = "f87215a3665713297a1ac3cb518893f4aca199e16531c0f843a4672316646fb4"
 
 [[files]]
 file = "config/modern_industrialization-client.toml"
@@ -94,7 +94,7 @@ hash = "f27f8498902e156f3a66a0f0e380031d863517bd8cc85ba02cbf5378fdcb03b7"
 
 [[files]]
 file = "config/silentgear-common.toml"
-hash = "27d71ad6a140c95dee57d18a2cf1d243275e804d412067c8e7e83c5da3ce3a13"
+hash = "891a36a7709700e3fd87d33b3420cbac4a8dd36b757017efd01f7c52a6beb6e3"
 
 [[files]]
 file = "config/spark/config.json"
@@ -133,14 +133,6 @@ file = "kubejs/assets/custommachinery/models/machine/rain_barrel_item.json"
 hash = "87915256ecf68b0347af0a53d5313939a405e56062505f440758755035a1e6f3"
 
 [[files]]
-file = "kubejs/assets/custommachinery/models/machine/stone_age_well.json"
-hash = "5111db5e81ada50541a79295b3d161474513c5cfee842d8c04b5cc6823d7d569"
-
-[[files]]
-file = "kubejs/assets/custommachinery/models/machine/stone_age_well_item.json"
-hash = "58a9c07874afead3f2a5540225f04fd110abdd39e9ae1217313cb76fec34469b"
-
-[[files]]
 file = "kubejs/assets/custommachinery/models/machine/stone_furnace.json"
 hash = "c603d556fa82eca6125da1af34537664153c9bb9d17cfc84abd1b00c54bbe8c4"
 
@@ -150,7 +142,7 @@ hash = "cacd6c8529578e22ebb29fbc567c30bed19da53d7b2deb587e58bf9858fd01a3"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/en_us.json"
-hash = "8257d28d6b0438dc4068f544e9408acfbd177a223bb47a60c5d3c585307aa8f7"
+hash = "a3521c328b4e08c3549f9bd658741260fdf77e4568f99002f4b359e569c2f40e"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/unfired_clay_kiln.json"
@@ -517,10 +509,6 @@ file = "kubejs/assets/supplementaries/lang/en_us.json"
 hash = "cf98f9239c056d1683c13fdb60cc5aaf6daa134e388f1e9e9d3d26b5fff0f150"
 
 [[files]]
-file = "kubejs/client_scripts/dump_registries.js"
-hash = "76bdcbc0dc1eaf18f25a525f63e1cc33817dc1ed3290a225a162d52e7470ab30"
-
-[[files]]
 file = "kubejs/client_scripts/hide.js"
 hash = "bd8e934985cf035c50fe4c93f474e470ba076771bc0d4449c7ca1e227ec912cc"
 
@@ -558,15 +546,11 @@ hash = "6b1f8e34adc9a83435ff9c62220b6141bd7dd7b7d1ec19944e6934d62432495f"
 
 [[files]]
 file = "kubejs/config/removed_content.json"
-hash = "5724ff1a5da6055ca74b33be5a7260e029d50feba9e4918c4b8a47d36862a796"
+hash = "7eb4e1289337f71588ade2f706b776b92f66e12b3b93c848a2773bb6792d4963"
 
 [[files]]
 file = "kubejs/data/actuallyadditions/worldgen/processor_list/engineer_house.json"
 hash = "8cbe5ac86bd56242cd3c40513185dbdeb0cbedc2885e5b47ad50416ba35a127a"
-
-[[files]]
-file = "kubejs/data/ad_astra/tags/worldgen/biome/has_structure/oil_well.json"
-hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
 
 [[files]]
 file = "kubejs/data/custommachinery/machine/clay_kiln.json"
@@ -579,10 +563,6 @@ hash = "c332616a8930419e8af9022b4b84bed6c2ffa8d4ffc4d79dd4ac8b73556568cc"
 [[files]]
 file = "kubejs/data/custommachinery/machine/rain_barrel.json"
 hash = "865bbdca543eac6cd76a4f3b76d2ad5279c77c7e6ddd696004fd83d5e02147d5"
-
-[[files]]
-file = "kubejs/data/custommachinery/machine/stone_age_well.json"
-hash = "bdec80cfbbec6160110cc673dc9d61aeabe514334edfa16256d2d7d29f7e1b50"
 
 [[files]]
 file = "kubejs/data/custommachinery/machine/stone_furnace.json"
@@ -753,10 +733,6 @@ file = "kubejs/server_scripts/tier0/steel_chain.js"
 hash = "9dbfbafc25b1ed3914ec8fae478a4f0bcb3402e5d4c6cc3ef66b5d564390353d"
 
 [[files]]
-file = "kubejs/server_scripts/tier0/stone_age_well.js"
-hash = "ef34af336ad8cc757fa6580b6382d97bae4cbd19691599653ee061e5d5a68ce0"
-
-[[files]]
 file = "kubejs/server_scripts/tier0/stone_furnace.js"
 hash = "2dfc316af68b304e01d3ccba8f9611c8c7ae77010d9962a456baf9f87fbd23b4"
 
@@ -774,7 +750,7 @@ hash = "74ab9bc53185e4f57abec387f4d3f21a28038d9164ba3c64f8dc98166fc22a67"
 
 [[files]]
 file = "kubejs/server_scripts/worldgen.js"
-hash = "ae4aa83a1277c737a55dd86c0ae0cc7a0df44fe92c693dcd7b693b1d4acd53e6"
+hash = "946ed27b0e4192289478b59d4cd2f7c6d6d5589d1c6b5b6b3b8b4e7040b3b385"
 
 [[files]]
 file = "kubejs/startup_scripts/cores.js"
@@ -813,18 +789,13 @@ file = "kubejs/startup_scripts/primitive_coke_oven.js"
 hash = "89de7875c51f4d4b7ce5ad274114765391996b74a76aef63d9c1dda73732b444"
 
 [[files]]
-file = "mods/aaron.pw.toml"
-hash = "b7606c564f618b3427a5e0d4fb5a834230f4ccdcb982b98574f923b84f97179e"
-metafile = true
-
-[[files]]
 file = "mods/actually-additions.pw.toml"
 hash = "7cd6286ad0975cce954e15e6611f4d592672db45fa52603161e8c3a9e338a4d8"
 metafile = true
 
 [[files]]
-file = "mods/ad-astra.pw.toml"
-hash = "b8e2705fef6e92a224508cd09a5e77f5600937e8f519d229bc7437156128faf3"
+file = "mods/advanced-rocketry-beyond.pw.toml"
+hash = "94af5e99624cd0d389dff10830529c1a51a684bbea54e8b2f25d7d7734e36e2a"
 metafile = true
 
 [[files]]
@@ -1080,6 +1051,11 @@ metafile = true
 [[files]]
 file = "mods/hide-experimental-warning.pw.toml"
 hash = "1c1fe0928325a9cd5d4f24d1f028d4acf1f86571c3423dc7f936e816f3838c97"
+metafile = true
+
+[[files]]
+file = "mods/horse-powered.pw.toml"
+hash = "b3b92b53f37ee26588aa2b4ea6b11b21e19f46c86a0023538614fd1678f8a001"
 metafile = true
 
 [[files]]
@@ -1383,16 +1359,6 @@ hash = "e0d3db92ec5e25b1dbfb8f62b3d5c21008b37e09b90516fc8b8249d52a508666"
 metafile = true
 
 [[files]]
-file = "mods/resourceful-config.pw.toml"
-hash = "89d21f5da7fea8b1197c6e8e5215d45f7400844560e0f7c179d3c6145bd36a95"
-metafile = true
-
-[[files]]
-file = "mods/resourceful-lib.pw.toml"
-hash = "aa83553db30adc47f86010f6443340251323a62ee3f9415a0c4332cb6d502419"
-metafile = true
-
-[[files]]
 file = "mods/rftools-base.pw.toml"
 hash = "5c88e5a574bdc0e8eddd82ed48ecf6204e269ef1e553cb10e2b9b9375ed5743e"
 metafile = true
@@ -1475,6 +1441,11 @@ metafile = true
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
 hash = "8dfb0b7c7546a01911daff294b76a15e1db958579dce15d71e0ef68e8594bd65"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-item-actions.pw.toml"
+hash = "e8f7fa4e87b78903a49d23d205176c1d9a5f925b28a601fb698352507af4ee82"
 metafile = true
 
 [[files]]
@@ -1566,10 +1537,6 @@ metafile = true
 file = "mods/zerocore.pw.toml"
 hash = "f60046584d023aaa0af0e8a1f3f021acb13121f2130f7c66b85e704da4d72643"
 metafile = true
-
-[[files]]
-file = "scripts/registry_dump_to_csv.py"
-hash = "9bf5035546f3c13b6412feb2a58176416202c5205393eb6120559c7a88f60c62"
 
 [[files]]
 file = "shaderpacks/complementary-reimagined.pw.toml"

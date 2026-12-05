@@ -1,29 +1,6 @@
 const REMOVE_ORES_ACTUALLYADDITIONS = ['ore_black_quartz'];
 
-const REMOVE_ORES_AD_ASTRA = [
-  'glacio_coal_ore',
-  'glacio_copper_ore',
-  'glacio_deepslate_coal_ore',
-  'glacio_deepslate_copper_ore',
-  'glacio_deepslate_iron_ore',
-  'glacio_deepslate_lapis_ore',
-  'glacio_ice_shard_ore',
-  'glacio_iron_ore',
-  'glacio_lapis_ore',
-  'mars_diamond_ore',
-  'mars_ice_shard_ore',
-  'mars_iron_ore',
-  'mars_ostrum_ore',
-  'mercury_iron_ore',
-  'moon_cheese_ore',
-  'moon_desh_ore',
-  'moon_ice_shard_ore',
-  'moon_iron_ore',
-  'venus_calorite_ore',
-  'venus_coal_ore',
-  'venus_diamond_ore',
-  'venus_gold_ore'
-];
+const REMOVE_ORES_ADV_ROCKETRY = ['aluminum_ore', 'iridium_ore', 'tin_ore', 'titanium_ore'];
 
 const REMOVE_ORES_CREATE = ['zinc_ore'];
 
@@ -100,7 +77,7 @@ const REMOVE_ORES_TERRALITH = ['cave/fungal/ore_coal_extra'];
 
 const REMOVE_ORES_BY_NAMESPACE = {
   actuallyadditions: REMOVE_ORES_ACTUALLYADDITIONS,
-  ad_astra: REMOVE_ORES_AD_ASTRA,
+  adv_rocketry: REMOVE_ORES_ADV_ROCKETRY,
   create: REMOVE_ORES_CREATE,
   immersiveengineering: REMOVE_ORES_IMMERSIVEENGINEERING,
   mekanism: REMOVE_ORES_MEKANISM,
@@ -116,15 +93,6 @@ const REMOVE_ORES_BY_NAMESPACE = {
 const REMOVE_ORES_BIOMES = {
   overworld: '#minecraft:is_overworld',
   extra: [
-    'ad_astra:glacio_ice_peaks',
-    'ad_astra:glacio_snowy_barrens',
-    'ad_astra:infernal_venus_barrens',
-    'ad_astra:lunar_wastelands',
-    'ad_astra:martian_canyon_creek',
-    'ad_astra:martian_polar_caps',
-    'ad_astra:martian_wastelands',
-    'ad_astra:mercury_deltas',
-    'ad_astra:venus_wastelands',
     'nuclearcraftneohaul:nuclear_wasteland',
     'terralith:deep_warm_ocean',
     'terralith:skylands_autumn',
