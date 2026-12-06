@@ -105,7 +105,10 @@
         "immersiveengineering:blastbrick_reinforced",
         "immersiveengineering:slab_blastbrick_reinforced",
         "immersiveengineering:cokebrick",
-        "immersiveengineering:slab_cokebrick"
+        "immersiveengineering:slab_cokebrick",
+        "immersiveengineering:blastbrick",
+        "immersiveengineering:slab_blastbrick",
+        "immersiveengineering:blastfurnace_preheater"
       ],
       "recipes": [
         "immersiveengineering:arc_recycling_list",
@@ -118,7 +121,17 @@
         "immersiveengineering:crafting/nugget_steel_to_ingot_steel",
         "immersiveengineering:crafting/cokebrick",
         "immersiveengineering:crafting/cokebrick_from_slab",
-        "immersiveengineering:crafting/cokebrick_to_slab"
+        "immersiveengineering:crafting/cokebrick_to_slab",
+        "immersiveengineering:crafting/blastbrick",
+        "immersiveengineering:crafting/blastbrick_from_slab",
+        "immersiveengineering:crafting/blastbrick_to_slab",
+        "immersiveengineering:crafting/blastfurnace_preheater",
+        "immersiveengineering:blastfurnace/steel",
+        "immersiveengineering:blastfurnace/steel_block",
+        "immersiveengineering:blastfurnace/fuel_charcoal",
+        "immersiveengineering:blastfurnace/fuel_charcoal_block",
+        "immersiveengineering:blastfurnace/fuel_coke",
+        "immersiveengineering:blastfurnace/fuel_coke_block"
       ]
     },
     "industrialforegoing": {
@@ -245,7 +258,9 @@
         "modern_industrialization:assembler_generated/electric_age/transformer/ev_supra/up",
         "modern_industrialization:materials/steel/smelting/dust_to_ingot_smelting",
         "modern_industrialization:materials/steel/smelting/dust_to_ingot_blasting",
-        "modern_industrialization:vanilla_recipes/packer/bricks"
+        "modern_industrialization:vanilla_recipes/packer/bricks",
+        "modern_industrialization:materials/packer/fire_bricks",
+        "modern_industrialization:materials/fire_clay_bricks"
       ]
     },
     "nuclearcraftneohaul": {
@@ -422,6 +437,8 @@
   "categories": [
     "create:automatic_shaped",
     "create:fan_blasting",
-    "create:fan_smoking"
+    "create:fan_smoking",
+    "immersiveengineering:blast_furnace",
+    "immersiveengineering:blast_furnace_fuel"
   ]
 }

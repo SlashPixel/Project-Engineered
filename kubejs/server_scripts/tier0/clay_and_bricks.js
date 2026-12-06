@@ -36,6 +36,22 @@ ServerEvents.recipes(() => {
     out: [['productivemetalworks:fire_clay', 4]]
   });
 
+  crafting.shapeless('crucible_clay', {
+    ingredients: [
+      'minecraft:water_bucket',
+      'modern_industrialization:fire_clay_dust',
+      'modern_industrialization:fire_clay_dust',
+      'modern_industrialization:fire_clay_dust',
+      'modern_industrialization:fire_clay_dust',
+      '#c:sands',
+      '#c:sands',
+      '#c:sands',
+      '#c:sands'
+    ],
+    out: ['productivemetalworks:fire_clay', 4],
+    category: 'misc'
+  });
+
   crafting.shapeless('modern_industrialization:materials/fire_clay_dust', {
     ingredients: [
       'minecraft:water_bucket',
@@ -70,10 +86,34 @@ ServerEvents.recipes(() => {
     category: 'misc'
   });
 
-  crafting.shaped('immersiveengineering:crafting/blastbrick', {
+  crafting.shaped('productivemetalworks:crafting/black_fire_bricks', {
     pattern: ['BBB', 'BMB', 'BBB'],
     key: { B: 'productivemetalworks:fire_brick', M: 'kubejs:mortar' },
-    out: ['immersiveengineering:blastbrick', 2],
-    category: 'misc'
+    out: ['productivemetalworks:black_fire_bricks', 4],
+    category: 'building'
+  });
+
+  [
+    { name: 'bricks', brick: 'minecraft:brick', block: 'minecraft:bricks', count: 2 },
+    {
+      name: 'fire_clay_bricks',
+      brick: 'modern_industrialization:fire_clay_brick',
+      block: 'modern_industrialization:fire_clay_bricks',
+      count: 2
+    },
+    {
+      name: 'black_fire_bricks',
+      brick: 'productivemetalworks:fire_brick',
+      block: 'productivemetalworks:black_fire_bricks',
+      count: 4
+    }
+  ].forEach(entry => {
+    mi.assembler(`assembler/${entry.name}`, {
+      eu: 8,
+      duration: 200,
+      items: [[entry.brick, 4]],
+      fluids: [['kubejs:liquid_mortar', 250]],
+      out: [[entry.block, entry.count]]
+    });
   });
 });

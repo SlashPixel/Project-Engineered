@@ -542,7 +542,7 @@ hash = "14591f04ef75ba2de137defb41e3fc7f98b2644d3b4cbdcbeead4b332c322ead"
 
 [[files]]
 file = "kubejs/client_scripts/recolor.js"
-hash = "e358eb31e003eb1feb91be4171539059357a48829f3703fecb80dc2ed1df32cc"
+hash = "be25be6cb26f7aa72168ddfedd032d23d19b5f979b5a648f5d9cf5e65f9e7101"
 
 [[files]]
 file = "kubejs/client_scripts/textures.js"
@@ -798,7 +798,7 @@ hash = "74ab9bc53185e4f57abec387f4d3f21a28038d9164ba3c64f8dc98166fc22a67"
 
 [[files]]
 file = "kubejs/server_scripts/worldgen.js"
-hash = "297660ef936d55d8feeb39acca3a1df104568d2ae24e4da3cf78d3d9525552b0"
+hash = "fd8efec912231edb74e5dc9f25d00641e435b7d5d490b8da048c11fbf626fa1b"
 
 [[files]]
 file = "kubejs/startup_scripts/cores.js"

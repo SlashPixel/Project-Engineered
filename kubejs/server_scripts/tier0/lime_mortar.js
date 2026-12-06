@@ -1,4 +1,12 @@
 ServerEvents.recipes(() => {
+  cooking.smelting('smelting/quicklime', {
+    in: 'create:limestone',
+    out: 'kubejs:quicklime',
+    xp: 0.1,
+    time: 200,
+    category: 'misc'
+  });
+
   crafting.shapeless('slaked_lime', {
     ingredients: ['kubejs:quicklime', 'minecraft:water_bucket'],
     out: ['kubejs:slaked_lime', 2],

@@ -76,7 +76,7 @@ function recolorPixels(pixels, include, stops) {
 
   for (let i = 0; i < pixels.length; i++) {
     if (!include[i]) continue;
-    const luminance = pixelLuminance(pixels[i]);
+    let luminance = pixelLuminance(pixels[i]);
     pixels[i] = withRgb(
       pixels[i],
       luminance <= outlineCut ? outline : ramp(stops, (luminance - low) / span).map(Math.round)
@@ -115,8 +115,8 @@ function recolorOreTexture(event, oreSource, hostSource, stops) {
 
   const include = [];
   for (let i = 0; i < pixels.length; i++) {
-    const luminance = pixelLuminance(pixels[i]);
-    const unlikeHost =
+    let luminance = pixelLuminance(pixels[i]);
+    let unlikeHost =
       pixelSaturation(pixels[i]) >= ORE_MIN_SATURATION || luminance < hostLow || luminance > hostHigh;
     include[i] = colorDistance(pixels[i], host[i]) > ORE_MASK_DISTANCE && unlikeHost;
   }

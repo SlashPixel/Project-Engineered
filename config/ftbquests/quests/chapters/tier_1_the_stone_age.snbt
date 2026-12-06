@@ -106,7 +106,136 @@
 					type: "item"
 				}
 			]
+			x: 8.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["0685B558BC4CF3C1"]
+			id: "6B182414FC0BE01F"
+			tasks: [{
+				id: "3D19EB02A0CC7E64"
+				item: { components: { "custommachinery:machine": "custommachinery:stone_furnace" }, count: 1, id: "custommachinery:custom_machine_item" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["667B01B1CBE34D73"]
+			id: "01B3452978C6F0D9"
+			tasks: [{
+				id: "42F47D924ED37CF3"
+				item: { count: 1, id: "create:limestone" }
+				type: "item"
+			}]
 			x: 6.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["01B3452978C6F0D9"]
+			id: "6AAA3CC6AB0748B8"
+			tasks: [{
+				id: "1163308E6F22F613"
+				item: { count: 1, id: "kubejs:mortar" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["6B182414FC0BE01F"]
+			id: "52EF606D64119DAF"
+			tasks: [{
+				id: "4A5589C7CD702060"
+				item: { count: 1, id: "productivemetalworks:fire_brick" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["52EF606D64119DAF"]
+			id: "6EF55570EB909543"
+			tasks: [{
+				id: "3D4DA9D01E3B4E25"
+				item: { count: 1, id: "productivemetalworks:black_foundry_controller" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["6EF55570EB909543"]
+			id: "2315892E7A8C3A53"
+			tasks: [{
+				id: "19D6D8D03F869B43"
+				item: { count: 1, id: "sgearmetalworks:pickaxe_cast" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"3CA5E8DC35C5994F"
+				"0685B558BC4CF3C1"
+			]
+			id: "72EEA507AFE398CD"
+			tasks: [{
+				id: "458FDD3333105B57"
+				item: { count: 1, id: "modern_industrialization:fire_clay_brick" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["72EEA507AFE398CD"]
+			id: "517845C4EC3CDDF3"
+			tasks: [{
+				id: "0D94CE6253D018A0"
+				item: { count: 1, id: "mi_tweaks:primitive_coke_oven" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"3CA5E8DC35C5994F"
+				"0685B558BC4CF3C1"
+			]
+			dependency_requirement: "all_started"
+			id: "654B72FAEC0B9C27"
+			shape: "hexagon"
+			tasks: [{
+				id: "29473A84069E992E"
+				item: { components: { "custommachinery:machine": "custommachinery:rain_barrel" }, count: 1, id: "custommachinery:custom_machine_item" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["0685B558BC4CF3C1"]
+			id: "451924847D6907B2"
+			tasks: [{
+				id: "4B41467756526E78"
+				item: { count: 1, id: "immersiveengineering:alloybrick" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["451924847D6907B2"]
+			id: "5B7D9D916A43EECF"
+			tasks: [{
+				id: "54606567E90DCAE0"
+				item: { count: 1, id: "ftbmaterials:bronze_ingot" }
+				type: "item"
+			}]
+			x: 12.5d
 			y: 2.5d
 		}
 	]
