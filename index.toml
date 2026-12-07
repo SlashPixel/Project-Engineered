@@ -10,7 +10,7 @@ hash = "8bab49ea9a4ff611f14c02b0e8792cb5cfd6f1c92625a8c555dc3bc6e570041b"
 
 [[files]]
 file = "config/adv_rocketry-server.toml"
-hash = "37b3c7fd22845181a848d0dfc864c9d0d1cd9fc15a18ba9d3302ab4662bc9659"
+hash = "e9449c5b6f5936dfa14440a5951856512506b29acdc1bef9fb54b802d3895c54"
 
 [[files]]
 file = "config/almostunified/duplicates.json"
@@ -46,19 +46,19 @@ hash = "675b627306f1de82f7254af99ddd55e106f8082fc7b616517d4684de5f31d878"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
-hash = "532c48369c9c1ac3782352a51cecb9363143df440f9034ce9586e4a9ed0eb9b0"
+hash = "c9663260ba871a1e07fa13b51756fe5221970e08d2a9ae1a275a3ba7196fdbb1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tier_1_the_stone_age.snbt"
-hash = "4dfb6dbcf52052d5e1e71135ffbd1ad7888f09338d069039de6f2bce1631cae2"
+hash = "c220094aab103bfe9184fd1ca381761380d8958a44efbb62f0858410bb730759"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tiers.snbt"
-hash = "998943a70c4a5fdef90d75c5ac947f05681cc05191a7d7279e94ed5d980ae950"
+hash = "cc7c68146eb066cfe415feb39ba9b2cfe0a76bd87066c8f9ad8483bea0f643d5"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
-hash = "fdc99aa4bb3ee5fd51a5a9f39b7a1d50d6d4d6b19b8526d23ba130e4d493310a"
+hash = "d0b8b2f3b7bf76d3dd086390a69d6acc1ac2b28c8f356bb086e2d9f7f087c536"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
@@ -70,11 +70,11 @@ hash = "7c42cae48c574ecd32a201b3ed8c09babe28b86366b3dca4bc64d2f7c46bc157"
 
 [[files]]
 file = "config/modern_industrialization-server.toml"
-hash = "d21373b0159ab943d54bc8c18ed28d7c16ffab6bb606d4720b40d0f397287e08"
+hash = "e9f49c74fc7f223a5e97faefbd4a7274cc63b7a5aaf4b35b3265996446033cb2"
 
 [[files]]
 file = "config/nuclearcraftneohaul-common.toml"
-hash = "cfc72f5df52fb6dfd1cbde70f6e8205254bca07fc428e0c135f9c12b0ac3c454"
+hash = "7284b65a31e2e99e80119918080e9db1f24f749cbe4cc65369c42cfdbd2e10ce"
 
 [[files]]
 file = "config/oritech-common.toml"
@@ -542,7 +542,7 @@ hash = "cf98f9239c056d1683c13fdb60cc5aaf6daa134e388f1e9e9d3d26b5fff0f150"
 
 [[files]]
 file = "kubejs/client_scripts/hide.js"
-hash = "9d7a629e0f298ed931e26f353531bac188450823271752a5a36f5b5c520f1f82"
+hash = "33a888fa0a62704e234dd6b476ce3df18591400908ca90e0624716bcc831052e"
 
 [[files]]
 file = "kubejs/client_scripts/mi_tier_textures.js"
@@ -550,11 +550,7 @@ hash = "1209a3943e021b1260d1691fe25586db585e512ad3a8b1092b08aec79db80ecf"
 
 [[files]]
 file = "kubejs/client_scripts/ore_textures.js"
-hash = "14591f04ef75ba2de137defb41e3fc7f98b2644d3b4cbdcbeead4b332c322ead"
-
-[[files]]
-file = "kubejs/client_scripts/ponder.js"
-hash = "bae570128134ab2c2a9e89584bf4581bb757c1d48d97f9d1f3c8b3534178a436"
+hash = "5b75f038788b83eb4956096e0c8ed761d42afaf2fbbcf4936a5ecc1fe52e3468"
 
 [[files]]
 file = "kubejs/client_scripts/ponder_stone_furnace.js"
@@ -562,15 +558,15 @@ hash = "c30c83196d545c8891e85b64dc6083113eae4708283adc705a8813f92c05cd40"
 
 [[files]]
 file = "kubejs/client_scripts/recolor.js"
-hash = "be25be6cb26f7aa72168ddfedd032d23d19b5f979b5a648f5d9cf5e65f9e7101"
+hash = "1d38f244a1fe1378c6e398e5d669cbabb23857f70a386227cfdc52721f2bd7f5"
 
 [[files]]
 file = "kubejs/client_scripts/textures.js"
-hash = "e701e311148cb13eda4c73d60abb0650088aec261f62cf9cc7b5063b717b67cc"
+hash = "2156d23037e440aea71a801951c2544dc78740068ba81f6f57771bab458c22f8"
 
 [[files]]
 file = "kubejs/client_scripts/tooltips.js"
-hash = "5d911b19db7ac69e7a64caaff4bfdda44c3a8dadf26668d62c113da5edb59e96"
+hash = "03cfed76214e31556114ef10818a2e4938d5fbdc7cd8604ef2f0a8d6c3cbb8a7"
 
 [[files]]
 file = "kubejs/config/client.json"
@@ -666,7 +662,7 @@ hash = "2d5b6a91435c482f8df1d4a98ff4404c0e6feb37b87e0a65726562fc04b102e5"
 
 [[files]]
 file = "kubejs/server_scripts/backports.js"
-hash = "8dd572f1a238750e988f624bce3a6b0b2709f88615bdb233e8507d5e1364b95c"
+hash = "6b9943d96097aefe1d923467fffac91b90631d1a14084ba079f6161b5ec307c6"
 
 [[files]]
 file = "kubejs/server_scripts/gamerules.js"
@@ -686,7 +682,7 @@ hash = "cf61fdf5c4b29ff71ff4d62bc62c4637d78ac602a0a5feacd9ffaa8b6e9a38bc"
 
 [[files]]
 file = "kubejs/server_scripts/removals.js"
-hash = "bdc5a4b498049cc871459c0b3b8bfcec950ab492b5e5e428f284fd2e601dfb9c"
+hash = "7673bcd77aa5ec1a3440165544c1e391c277708ffb9756612f54f2a3b2263d3a"
 
 [[files]]
 file = "kubejs/server_scripts/solcarrot_food_count.js"
@@ -710,7 +706,7 @@ hash = "fd4ad7965f05bd6a0414595e40056f902256d0104d947db1fe316a33844952a1"
 
 [[files]]
 file = "kubejs/server_scripts/tier0/baking.js"
-hash = "65b291b9f032c1329f3493dd2be8855f1aec5409de342fbb99f8f2c0cedaf3ef"
+hash = "adf87d2aef3a891b8a79fd9c6c980093fb78b630301b76ec3b46982eccd37a6a"
 
 [[files]]
 file = "kubejs/server_scripts/tier0/brick_blocks.js"
@@ -870,7 +866,7 @@ hash = "a84142f97deb9e6aee59f564e5cbe38c964a018806107822cadb0d949ca17375"
 
 [[files]]
 file = "kubejs/server_scripts/tier0/steam_quarry.js"
-hash = "bc34a5c01570463da161cdcf2743254a2ea8b0cd8a66b4e252052ea920e3b7f9"
+hash = "569c5441ccb92ce106aecfbad2d846754dd9f2cbf36f792b14c5aecbaced1251"
 
 [[files]]
 file = "kubejs/server_scripts/tier0/steel_chain.js"
@@ -922,7 +918,7 @@ hash = "158f864b2ae28b6a9530ccaf71c7e7ed5723ea8952359d1f810137372a7246bc"
 
 [[files]]
 file = "kubejs/startup_scripts/dusts.js"
-hash = "f7f9bc60f286d7a419a23e231e9d0b75649dc2de2d9f6feface0c6cfa82629bf"
+hash = "a13825464ef7ada00ce36df9a84d02b04bb31d491c8fd8c2fad19033a3543bd6"
 
 [[files]]
 file = "kubejs/startup_scripts/fluids.js"
@@ -930,7 +926,7 @@ hash = "47017b1b12cba108e51fc476c4588429eff3422de96cc367e185cf8b51e80187"
 
 [[files]]
 file = "kubejs/startup_scripts/items.js"
-hash = "ae8a454198efd95a95488b48fba033c25b702021a9857435b260b6be42af13d4"
+hash = "5c4512681997549c3289a87b2a78417cd74e39469538485b03d528e102fb5d36"
 
 [[files]]
 file = "kubejs/startup_scripts/mi_cable_tiers.js"
@@ -942,7 +938,7 @@ hash = "f655de73ae4aec7723c4e6bcacb1f3d40beb60ff1d3cc3b179cfe40d386547ca"
 
 [[files]]
 file = "kubejs/startup_scripts/ores.js"
-hash = "3db92f38886c4508502061b49bbe23d4eda5b672728a090fa8bc2e670ff5dc45"
+hash = "a627cf44ea66ebe476e64903fba01d75a77c26aace3128aa002b151afa433a15"
 
 [[files]]
 file = "kubejs/startup_scripts/primitive_coke_oven.js"
@@ -950,7 +946,7 @@ hash = "89de7875c51f4d4b7ce5ad274114765391996b74a76aef63d9c1dda73732b444"
 
 [[files]]
 file = "kubejs/startup_scripts/stone_furnace.js"
-hash = "758f42618f490d0e2a231d3790deec1419384a8a3983e5aaea2289d2e7110de7"
+hash = "218fdca6df2eed5c8e3759699fe9fd864d98d148e96039105bf13e8f79b83270"
 
 [[files]]
 file = "mods/actually-additions.pw.toml"
@@ -1758,11 +1754,6 @@ hash = "e520ad446364dff7dd50896108a96140f3f5598b72003dade5b17308fa9ef2a9"
 metafile = true
 
 [[files]]
-file = "mods/structory.pw.toml"
-hash = "ad278104876f2e043fa466b90be7b71c1ad4f53710e30f3c43a52ab4cbeb24a6"
-metafile = true
-
-[[files]]
 file = "mods/supermartijn642s-config-lib.pw.toml"
 hash = "2e42245826ce70d4ad673addb0e5244da388841f1484f03ee5a9426ee33b2229"
 metafile = true
@@ -1825,6 +1816,11 @@ metafile = true
 [[files]]
 file = "mods/village-spawn-point.pw.toml"
 hash = "546fbccc70b309b88535d2c3d4086ab8fcd2ada4d9f21c83066733b2106cd227"
+metafile = true
+
+[[files]]
+file = "mods/wits.pw.toml"
+hash = "47768fb5ae0d0df1dba7d0cce3dfe9b2143142b0e8eda2317ade440d3246944c"
 metafile = true
 
 [[files]]
