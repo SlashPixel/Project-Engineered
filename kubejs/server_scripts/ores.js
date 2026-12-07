@@ -2,6 +2,8 @@ const CUSTOM_ORES = JSON.parse(JsonIO.toString(JsonIO.read('kubejs/config/custom
 
 const ORE_VEIN_SIZE = 8;
 
+const ORES_WITHOUT_WORLDGEN = ['beryl', 'gypsum', 'potash', 'pyrolusite', 'vanadinite'];
+
 const ORE_HOSTS = {
   stone: {
     replaceable: 'minecraft:stone_ore_replaceables',
@@ -66,7 +68,7 @@ LootJS.lootTables(event => {
 });
 
 ServerEvents.generateData('after_mods', event => {
-  CUSTOM_ORES.forEach(ore => {
+  CUSTOM_ORES.filter(ore => !ORES_WITHOUT_WORLDGEN.includes(ore.id)).forEach(ore => {
     const host = ORE_HOSTS[ore.host];
     const feature = `ore_${oreBlockId(ore)}`;
 

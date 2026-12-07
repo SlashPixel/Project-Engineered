@@ -10,7 +10,6 @@ StartupEvents.registry('block', event => {
   MI_CABLE_TIERS.forEach(tier => {
     event
       .create(`${tier.id}_machine_hull`)
-      .displayName(`${tier.short} Machine Hull`)
       .texture(`kubejs:block/generated/${tier.id}_machine_hull`)
       .hardness(5)
       .resistance(6)

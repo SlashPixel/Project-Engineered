@@ -14,16 +14,13 @@ function oreFaces(texture) {
 }
 
 StartupEvents.registry('item', event => {
-  CUSTOM_ORES.forEach(ore =>
-    event.create(`raw_${ore.id}`).displayName(`Raw ${ore.name}`).texture(`kubejs:item/generated/raw_${ore.id}`)
-  );
+  CUSTOM_ORES.forEach(ore => event.create(`raw_${ore.id}`).texture(`kubejs:item/generated/raw_${ore.id}`));
 });
 
 StartupEvents.registry('block', event => {
   CUSTOM_ORES.forEach(ore =>
     event
       .create(oreBlockId(ore))
-      .displayName(`${ore.host === 'deepslate' ? 'Deepslate ' : ''}${ore.name} Ore`)
       .textures(oreFaces(`kubejs:block/generated/${oreBlockId(ore)}`))
       .hardness(ore.host === 'deepslate' ? DEEPSLATE_ORE_HARDNESS : STONE_ORE_HARDNESS)
       .resistance(STONE_ORE_HARDNESS)

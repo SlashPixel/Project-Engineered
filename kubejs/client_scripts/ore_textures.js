@@ -25,9 +25,6 @@ ClientEvents.generateAssets('after_mods', event => {
       `kubejs:block/generated/${blockId}`,
       recolorOreTexture(event, textures.source(ore.shape), textures.host, stops)
     );
-    event.texture(
-      `kubejs:item/generated/raw_${ore.id}`,
-      recolorTexture(event, 'minecraft:item/raw_iron', stops)
-    );
+    event.texture(`kubejs:item/generated/raw_${ore.id}`, recolorTexture(event, 'minecraft:item/raw_iron', stops));
   });
 });

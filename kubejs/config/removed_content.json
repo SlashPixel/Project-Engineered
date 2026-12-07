@@ -7,9 +7,54 @@
         "actuallyadditions:bio_reactor",
         "actuallyadditions:leaf_generator",
         "actuallyadditions:rice",
-        "actuallyadditions:rice_seeds"
+        "actuallyadditions:rice_seeds",
+        "actuallyadditions:drill_black",
+        "actuallyadditions:drill_blue",
+        "actuallyadditions:drill_brown",
+        "actuallyadditions:drill_core",
+        "actuallyadditions:drill_cyan",
+        "actuallyadditions:drill_gray",
+        "actuallyadditions:drill_green",
+        "actuallyadditions:drill_light_blue",
+        "actuallyadditions:drill_light_gray",
+        "actuallyadditions:drill_lime",
+        "actuallyadditions:drill_magenta",
+        "actuallyadditions:drill_orange",
+        "actuallyadditions:drill_pattern",
+        "actuallyadditions:drill_pink",
+        "actuallyadditions:drill_purple",
+        "actuallyadditions:drill_red",
+        "actuallyadditions:drill_white",
+        "actuallyadditions:drill_yellow",
+        "actuallyadditions:drill_upgrade_block_placing",
+        "actuallyadditions:drill_upgrade_five_by_five",
+        "actuallyadditions:drill_upgrade_fortune",
+        "actuallyadditions:drill_upgrade_fortune_ii",
+        "actuallyadditions:drill_upgrade_silk_touch",
+        "actuallyadditions:drill_upgrade_speed",
+        "actuallyadditions:drill_upgrade_speed_ii",
+        "actuallyadditions:drill_upgrade_speed_iii",
+        "actuallyadditions:drill_upgrade_three_by_three",
+        "actuallyadditions:wooden_aiot",
+        "actuallyadditions:stone_aiot",
+        "actuallyadditions:iron_aiot",
+        "actuallyadditions:gold_aiot",
+        "actuallyadditions:diamond_aiot",
+        "actuallyadditions:netherite_aiot",
+        "actuallyadditions:paxel_crystal_red",
+        "actuallyadditions:paxel_crystal_blue",
+        "actuallyadditions:paxel_crystal_light_blue",
+        "actuallyadditions:paxel_crystal_black",
+        "actuallyadditions:paxel_crystal_white",
+        "actuallyadditions:paxel_crystal_green",
+        "actuallyadditions:crusher",
+        "actuallyadditions:crusher_double"
       ],
       "recipes": [
+        "actuallyadditions:crusher",
+        "actuallyadditions:reset/crusher",
+        "actuallyadditions:crusher_double",
+        "actuallyadditions:reset/crusher_double",
         "actuallyadditions:coal_generator",
         "actuallyadditions:reset/coal_generator",
         "actuallyadditions:oil_generator",
@@ -17,30 +62,96 @@
         "actuallyadditions:bio_reactor",
         "actuallyadditions:leaf_generator",
         "actuallyadditions:reset/leaf_generator",
-        "actuallyadditions:rice_dough_smelting"
+        "actuallyadditions:rice_dough_smelting",
+        "actuallyadditions:diamond_aiot",
+        "actuallyadditions:drill_coloring/dye_drill_black",
+        "actuallyadditions:drill_coloring/dye_drill_blue",
+        "actuallyadditions:drill_coloring/dye_drill_brown",
+        "actuallyadditions:drill_coloring/dye_drill_cyan",
+        "actuallyadditions:drill_coloring/dye_drill_gray",
+        "actuallyadditions:drill_coloring/dye_drill_green",
+        "actuallyadditions:drill_coloring/dye_drill_light_blue",
+        "actuallyadditions:drill_coloring/dye_drill_light_gray",
+        "actuallyadditions:drill_coloring/dye_drill_lime",
+        "actuallyadditions:drill_coloring/dye_drill_magenta",
+        "actuallyadditions:drill_coloring/dye_drill_orange",
+        "actuallyadditions:drill_coloring/dye_drill_pink",
+        "actuallyadditions:drill_coloring/dye_drill_purple",
+        "actuallyadditions:drill_coloring/dye_drill_red",
+        "actuallyadditions:drill_coloring/dye_drill_white",
+        "actuallyadditions:drill_coloring/dye_drill_yellow",
+        "actuallyadditions:drill_core",
+        "actuallyadditions:drill_light_blue",
+        "actuallyadditions:drill_pattern",
+        "actuallyadditions:drill_upgrade_block_placing",
+        "actuallyadditions:drill_upgrade_five_by_five",
+        "actuallyadditions:drill_upgrade_fortune",
+        "actuallyadditions:drill_upgrade_fortune_ii",
+        "actuallyadditions:drill_upgrade_silk_touch",
+        "actuallyadditions:drill_upgrade_speed",
+        "actuallyadditions:drill_upgrade_speed_ii",
+        "actuallyadditions:drill_upgrade_speed_iii",
+        "actuallyadditions:drill_upgrade_three_by_three",
+        "actuallyadditions:gold_aiot",
+        "actuallyadditions:iron_aiot",
+        "actuallyadditions:netherite_aiot",
+        "actuallyadditions:stone_aiot",
+        "actuallyadditions:wooden_aiot"
       ]
     },
     "adv_rocketry": {
       "items": [
         "adv_rocketry:coal_generator",
-        "adv_rocketry:fuel_generator"
+        "adv_rocketry:fuel_generator",
+        "adv_rocketry:plate_press"
       ],
       "recipes": [
         "adv_rocketry:legacy/coalgenerator",
         "adv_rocketry:fuel_generator",
         "adv_rocketry:processing/ingotsteel",
         "adv_rocketry:legacy/smelt_steel_dust",
-        "adv_rocketry:legacy/pack_nuggets_steel"
+        "adv_rocketry:legacy/pack_nuggets_steel",
+        "adv_rocketry:biomes/charcoal_from_bluewood",
+        "adv_rocketry:charcoal_from_rootwood_log",
+        "adv_rocketry:charcoal_from_stripped_rootwood_log",
+        "adv_rocketry:legacy/platepress",
+        "adv_rocketry:processing/press_dust_aluminum",
+        "adv_rocketry:processing/press_dust_copper",
+        "adv_rocketry:processing/press_dust_gold",
+        "adv_rocketry:processing/press_dust_iridium",
+        "adv_rocketry:processing/press_dust_iron",
+        "adv_rocketry:processing/press_dust_silicon_from_ingot",
+        "adv_rocketry:processing/press_dust_steel_from_ingot",
+        "adv_rocketry:processing/press_dust_tin",
+        "adv_rocketry:processing/press_dust_titanium_aluminide_from_ingot",
+        "adv_rocketry:processing/press_dust_titanium_from_ingot",
+        "adv_rocketry:processing/press_dust_titanium_iridium_from_ingot",
+        "adv_rocketry:processing/press_plates_aluminum",
+        "adv_rocketry:processing/press_plates_copper",
+        "adv_rocketry:processing/press_plates_gold",
+        "adv_rocketry:processing/press_plates_iridium",
+        "adv_rocketry:processing/press_plates_iron",
+        "adv_rocketry:processing/press_plates_steel",
+        "adv_rocketry:processing/press_plates_tin",
+        "adv_rocketry:processing/press_plates_titanium",
+        "adv_rocketry:processing/press_plates_titanium_aluminide",
+        "adv_rocketry:processing/press_plates_titanium_iridium"
       ]
     },
     "ae2": {
       "items": [
         "ae2:crank",
-        "ae2:vibration_chamber"
+        "ae2:vibration_chamber",
+        "ae2:certus_quartz_pickaxe",
+        "ae2:nether_quartz_pickaxe",
+        "ae2:fluix_pickaxe"
       ],
       "recipes": [
         "ae2:network/blocks/crank",
-        "ae2:network/blocks/energy_vibration_chamber"
+        "ae2:network/blocks/energy_vibration_chamber",
+        "ae2:tools/certus_quartz_pickaxe",
+        "ae2:tools/nether_quartz_pickaxe",
+        "ae2:tools/fluix_pickaxe"
       ]
     },
     "ceramicbucket": {
@@ -115,7 +226,15 @@
         "immersiveengineering:slab_cokebrick",
         "immersiveengineering:blastbrick",
         "immersiveengineering:slab_blastbrick",
-        "immersiveengineering:blastfurnace_preheater"
+        "immersiveengineering:blastfurnace_preheater",
+        "immersiveengineering:mold_rod",
+        "immersiveengineering:pickaxe_steel",
+        "immersiveengineering:drill",
+        "immersiveengineering:drillhead_iron",
+        "immersiveengineering:drillhead_steel",
+        "immersiveengineering:toolupgrade_drill_damage",
+        "immersiveengineering:toolupgrade_drill_fortune",
+        "immersiveengineering:toolupgrade_drill_lube"
       ],
       "recipes": [
         "immersiveengineering:arc_recycling_list",
@@ -142,7 +261,42 @@
         "immersiveengineering:cokeoven/charcoal",
         "immersiveengineering:cokeoven/coke",
         "immersiveengineering:cokeoven/coke_block",
-        "immersiveengineering:crafting/string"
+        "immersiveengineering:crafting/string",
+        "immersiveengineering:metalpress/blaze_rod",
+        "immersiveengineering:metalpress/rod_aluminum",
+        "immersiveengineering:metalpress/rod_ardite",
+        "immersiveengineering:metalpress/rod_brass",
+        "immersiveengineering:metalpress/rod_bronze",
+        "immersiveengineering:metalpress/rod_cobalt",
+        "immersiveengineering:metalpress/rod_constantan",
+        "immersiveengineering:metalpress/rod_copper",
+        "immersiveengineering:metalpress/rod_electrum",
+        "immersiveengineering:metalpress/rod_gold",
+        "immersiveengineering:metalpress/rod_invar",
+        "immersiveengineering:metalpress/rod_iron",
+        "immersiveengineering:metalpress/rod_lead",
+        "immersiveengineering:metalpress/rod_manyullyn",
+        "immersiveengineering:metalpress/rod_netherite",
+        "immersiveengineering:metalpress/rod_nickel",
+        "immersiveengineering:metalpress/rod_osmium",
+        "immersiveengineering:metalpress/rod_platinum",
+        "immersiveengineering:metalpress/rod_rose_gold",
+        "immersiveengineering:metalpress/rod_silver",
+        "immersiveengineering:metalpress/rod_steel",
+        "immersiveengineering:metalpress/rod_tin",
+        "immersiveengineering:metalpress/rod_tungsten",
+        "immersiveengineering:metalpress/rod_uranium",
+        "immersiveengineering:metalpress/rod_zinc",
+        "immersiveengineering:blueprint/mold_rod",
+        "immersiveengineering:crafting/pickaxe_steel",
+        "immersiveengineering:crafting/drill",
+        "immersiveengineering:crafting/drillhead_iron",
+        "immersiveengineering:crafting/drillhead_steel",
+        "immersiveengineering:crafting/toolupgrade_drill_damage",
+        "immersiveengineering:crafting/toolupgrade_drill_fortune",
+        "immersiveengineering:crafting/toolupgrade_drill_lube",
+        "immersiveengineering:smelting/nugget_steel_recycle_pick",
+        "immersiveengineering:smelting/nugget_steel_recycle_pick_from_blasting"
       ]
     },
     "industrialforegoing": {
@@ -164,7 +318,9 @@
         "industrialforegoing:mycelial_reactor",
         "industrialforegoing:mycelial_rocket",
         "industrialforegoing:mycelial_slimey",
-        "industrialforegoing:pitiful_generator"
+        "industrialforegoing:pitiful_generator",
+        "industrialforegoing:infinity_drill",
+        "industrialforegoing:infinity_saw"
       ],
       "recipes": [
         "industrialforegoing:mycelial_crimed",
@@ -184,21 +340,47 @@
         "industrialforegoing:mycelial_culinary",
         "industrialforegoing:mycelial_netherstar",
         "industrialforegoing:dissolution_chamber/mycelial_reactor",
-        "industrialforegoing:pitiful_generator"
+        "industrialforegoing:pitiful_generator",
+        "industrialforegoing:dissolution_chamber/infinity_drill",
+        "industrialforegoing:dissolution_chamber/infinity_saw"
       ]
     },
     "justdirethings": {
       "items": [
         "justdirethings:generatort1",
         "justdirethings:generatorfluidt1",
-        "justdirethings:pocket_generator"
+        "justdirethings:pocket_generator",
+        "justdirethings:celestigem_paxel",
+        "justdirethings:eclipsealloy_paxel"
       ],
       "recipes": [
         "justdirethings:generatort1",
         "justdirethings:generatort1_nbtclear",
         "justdirethings:generatorfluidt1",
         "justdirethings:generatorfluidt1_nbtclear",
-        "justdirethings:pocket_generator"
+        "justdirethings:pocket_generator",
+        "justdirethings:celestigem_paxel",
+        "justdirethings:celestigem_paxel-dropteleport",
+        "justdirethings:celestigem_paxel-hammer",
+        "justdirethings:celestigem_paxel-lawnmower",
+        "justdirethings:celestigem_paxel-leafbreaker",
+        "justdirethings:celestigem_paxel-oreminer",
+        "justdirethings:celestigem_paxel-orescanner",
+        "justdirethings:celestigem_paxel-skysweeper",
+        "justdirethings:celestigem_paxel-smelter",
+        "justdirethings:celestigem_paxel-treefeller",
+        "justdirethings:eclipsealloy_paxel",
+        "justdirethings:eclipsealloy_paxel-dropteleport",
+        "justdirethings:eclipsealloy_paxel-hammer",
+        "justdirethings:eclipsealloy_paxel-instabreak",
+        "justdirethings:eclipsealloy_paxel-lawnmower",
+        "justdirethings:eclipsealloy_paxel-leafbreaker",
+        "justdirethings:eclipsealloy_paxel-oreminer",
+        "justdirethings:eclipsealloy_paxel-orexray",
+        "justdirethings:eclipsealloy_paxel-skysweeper",
+        "justdirethings:eclipsealloy_paxel-smelter",
+        "justdirethings:eclipsealloy_paxel-templateupgrade",
+        "justdirethings:eclipsealloy_paxel-treefeller"
       ]
     },
     "mekanism": {
@@ -216,7 +398,16 @@
         "mekanism:elite_logistical_transporter",
         "mekanism:ultimate_logistical_transporter",
         "mekanism:diversion_transporter",
-        "mekanism:restrictive_transporter"
+        "mekanism:restrictive_transporter",
+        "mekanism:meka_tool",
+        "mekanism:module_attack_amplification_unit",
+        "mekanism:module_blasting_unit",
+        "mekanism:module_excavation_escalation_unit",
+        "mekanism:module_farming_unit",
+        "mekanism:module_shearing_unit",
+        "mekanism:module_silk_touch_unit",
+        "mekanism:module_teleportation_unit",
+        "mekanism:module_vein_mining_unit"
       ],
       "recipes": [
         "mekanism:transmitter/universal_cable/basic",
@@ -236,7 +427,16 @@
         "mekanism:processing/steel/enriched_iron_to_dust",
         "mekanism:processing/steel/ingot/from_dust_smelting",
         "mekanism:processing/steel/ingot/from_dust_blasting",
-        "mekanism:processing/steel/ingot/from_nuggets"
+        "mekanism:processing/steel/ingot/from_nuggets",
+        "mekanism:meka_tool",
+        "mekanism:module_attack_amplification_unit",
+        "mekanism:module_blasting_unit",
+        "mekanism:module_excavation_escalation_unit",
+        "mekanism:module_farming_unit",
+        "mekanism:module_shearing_unit",
+        "mekanism:module_silk_touch_unit",
+        "mekanism:module_teleportation_unit",
+        "mekanism:module_vein_mining_unit"
       ]
     },
     "mekanismgenerators": {
@@ -251,14 +451,18 @@
       "items": [],
       "recipes": [
         "minecraft:stone_bricks_from_stone_stonecutting",
-        "minecraft:bread"
+        "minecraft:bread",
+        "minecraft:charcoal"
       ]
     },
     "modern_industrialization": {
       "items": [
         "modern_industrialization:coke",
         "modern_industrialization:coke_dust",
-        "modern_industrialization:coke_block"
+        "modern_industrialization:coke_block",
+        "modern_industrialization:bronze_macerator",
+        "modern_industrialization:bronze_furnace",
+        "modern_industrialization:steam_mining_drill"
       ],
       "recipes": [
         "modern_industrialization:electric_age/transformer/ev_supra/down_asbl",
@@ -271,15 +475,90 @@
         "modern_industrialization:materials/steel/smelting/dust_to_ingot_blasting",
         "modern_industrialization:vanilla_recipes/packer/bricks",
         "modern_industrialization:materials/packer/fire_bricks",
-        "modern_industrialization:materials/fire_clay_bricks"
+        "modern_industrialization:materials/fire_clay_bricks",
+        "modern_industrialization:steam_age/bronze/macerator_asbl",
+        "modern_industrialization:steam_age/bronze/furnace_asbl",
+        "modern_industrialization:assembler_generated/steam_age/bronze/macerator",
+        "modern_industrialization:assembler_generated/steam_age/bronze/furnace",
+        "modern_industrialization:upgrade/craft/steel/macerator",
+        "modern_industrialization:upgrade/craft/steel/furnace",
+        "modern_industrialization:upgrade/packer/steel/macerator",
+        "modern_industrialization:upgrade/packer/steel/furnace",
+        "modern_industrialization:upgrade/unpacker/steel/macerator",
+        "modern_industrialization:upgrade/unpacker/steel/furnace",
+        "extended_industrialization:materials/silver/compressor/curved_plate",
+        "modern_industrialization:materials/aluminum/compressor/main",
+        "modern_industrialization:materials/aluminum/compressor/plate",
+        "modern_industrialization:materials/aluminum/compressor/ring",
+        "modern_industrialization:materials/annealed_copper/compressor/main",
+        "modern_industrialization:materials/battery_alloy/compressor/main",
+        "modern_industrialization:materials/battery_alloy/compressor/plate",
+        "modern_industrialization:materials/beryllium/compressor/main",
+        "modern_industrialization:materials/blastproof_alloy/compressor/main",
+        "modern_industrialization:materials/blastproof_alloy/compressor/plate",
+        "modern_industrialization:materials/bronze/compressor/main",
+        "modern_industrialization:materials/bronze/compressor/plate",
+        "modern_industrialization:materials/bronze/compressor/ring",
+        "modern_industrialization:materials/cadmium/compressor/main",
+        "modern_industrialization:materials/chromium/compressor/main",
+        "modern_industrialization:materials/copper/compressor/main",
+        "modern_industrialization:materials/copper/compressor/plate",
+        "modern_industrialization:materials/copper/compressor/ring",
+        "modern_industrialization:materials/cupronickel/compressor/main",
+        "modern_industrialization:materials/electrum/compressor/main",
+        "modern_industrialization:materials/gold/compressor/main",
+        "modern_industrialization:materials/gold/compressor/plate",
+        "modern_industrialization:materials/gold/compressor/ring",
+        "modern_industrialization:materials/invar/compressor/main",
+        "modern_industrialization:materials/invar/compressor/ring",
+        "modern_industrialization:materials/iridium/compressor/plate",
+        "modern_industrialization:materials/iron/compressor/main",
+        "modern_industrialization:materials/iron/compressor/ring",
+        "modern_industrialization:materials/kanthal/compressor/main",
+        "modern_industrialization:materials/lead/compressor/main",
+        "modern_industrialization:materials/nickel/compressor/main",
+        "modern_industrialization:materials/platinum/compressor/main",
+        "modern_industrialization:materials/silicon/compressor/main",
+        "modern_industrialization:materials/silver/compressor/main",
+        "modern_industrialization:materials/stainless_steel/compressor/main",
+        "modern_industrialization:materials/stainless_steel/compressor/plate",
+        "modern_industrialization:materials/stainless_steel/compressor/ring",
+        "modern_industrialization:materials/steel/compressor/main",
+        "modern_industrialization:materials/steel/compressor/plate",
+        "modern_industrialization:materials/steel/compressor/ring",
+        "modern_industrialization:materials/superconductor/compressor/main",
+        "modern_industrialization:materials/tin/compressor/main",
+        "modern_industrialization:materials/tin/compressor/plate",
+        "modern_industrialization:materials/tin/compressor/ring",
+        "modern_industrialization:materials/titanium/compressor/main",
+        "modern_industrialization:materials/titanium/compressor/plate",
+        "modern_industrialization:materials/titanium/compressor/ring",
+        "modern_industrialization:materials/tungsten/compressor/main",
+        "modern_industrialization:tools/steam_mining_drill"
       ]
     },
     "nuclearcraftneohaul": {
       "items": [
-        "nuclearcraftneohaul:flour"
+        "nuclearcraftneohaul:flour",
+        "nuclearcraftneohaul:boron_nitride_pickaxe",
+        "nuclearcraftneohaul:boron_nitride_spaxelhoe",
+        "nuclearcraftneohaul:boron_pickaxe",
+        "nuclearcraftneohaul:boron_spaxelhoe",
+        "nuclearcraftneohaul:hard_carbon_pickaxe",
+        "nuclearcraftneohaul:hard_carbon_spaxelhoe",
+        "nuclearcraftneohaul:tough_pickaxe",
+        "nuclearcraftneohaul:tough_spaxelhoe"
       ],
       "recipes": [
-        "nuclearcraftneohaul:alloy_furnace/steel_alloy"
+        "nuclearcraftneohaul:alloy_furnace/steel_alloy",
+        "nuclearcraftneohaul:boron_nitride_pickaxe",
+        "nuclearcraftneohaul:boron_nitride_spaxelhoe",
+        "nuclearcraftneohaul:boron_pickaxe",
+        "nuclearcraftneohaul:boron_spaxelhoe",
+        "nuclearcraftneohaul:hard_carbon_pickaxe",
+        "nuclearcraftneohaul:hard_carbon_spaxelhoe",
+        "nuclearcraftneohaul:tough_pickaxe",
+        "nuclearcraftneohaul:tough_spaxelhoe"
       ]
     },
     "oritech": {
@@ -299,7 +578,10 @@
         "oritech:framed_energy_pipe",
         "oritech:framed_superconductor",
         "oritech:transparent_item_pipe",
-        "oritech:pipe_booster"
+        "oritech:pipe_booster",
+        "oritech:hand_drill",
+        "oritech:chainsaw",
+        "oritech:promethium_pickaxe"
       ],
       "recipes": [
         "oritech:crafting/lavagen",
@@ -330,7 +612,10 @@
         "oritech:steel_ingot_from_smelting_steel_dust",
         "oritech:steel_ingot_from_blasting_steel_dust",
         "oritech:compat/productivemetalworks/casting/ingot/steel",
-        "oritech:compat/productivemetalworks/casting/block/steel"
+        "oritech:compat/productivemetalworks/casting/block/steel",
+        "oritech:crafting/handdrill",
+        "oritech:crafting/chainsaw",
+        "oritech:crafting/prompick"
       ]
     },
     "pamhc2crops": {
@@ -395,7 +680,9 @@
       ]
     },
     "productivemetalworks": {
-      "items": [],
+      "items": [
+        "productivemetalworks:gear_cast"
+      ],
       "recipes": [
         "productivemetalworks:casting/ingots/alltheores/steel",
         "productivemetalworks:casting/ingots/ftbmaterials/steel",
@@ -416,16 +703,82 @@
         "productivemetalworks:casting/create_ironworks/steel_nugget",
         "productivemetalworks:casting/create_ironworks/steel_block",
         "productivemetalworks:casting/magistuarmory/steel_ingot",
-        "productivemetalworks:casting/magistuarmory/steel_nugget"
+        "productivemetalworks:casting/magistuarmory/steel_nugget",
+        "productivemetalworks:casting/atm/allthemodium_gear",
+        "productivemetalworks:casting/atm/unobtainium_gear",
+        "productivemetalworks:casting/atm/vibranium_gear",
+        "productivemetalworks:casting/cast/gear",
+        "productivemetalworks:casting/gears/alltheores/aluminum",
+        "productivemetalworks:casting/gears/alltheores/brass",
+        "productivemetalworks:casting/gears/alltheores/bronze",
+        "productivemetalworks:casting/gears/alltheores/constantan",
+        "productivemetalworks:casting/gears/alltheores/copper",
+        "productivemetalworks:casting/gears/alltheores/electrum",
+        "productivemetalworks:casting/gears/alltheores/enderium",
+        "productivemetalworks:casting/gears/alltheores/gold",
+        "productivemetalworks:casting/gears/alltheores/invar",
+        "productivemetalworks:casting/gears/alltheores/iridium",
+        "productivemetalworks:casting/gears/alltheores/iron",
+        "productivemetalworks:casting/gears/alltheores/lead",
+        "productivemetalworks:casting/gears/alltheores/lumium",
+        "productivemetalworks:casting/gears/alltheores/netherite",
+        "productivemetalworks:casting/gears/alltheores/nickel",
+        "productivemetalworks:casting/gears/alltheores/osmium",
+        "productivemetalworks:casting/gears/alltheores/platinum",
+        "productivemetalworks:casting/gears/alltheores/signalum",
+        "productivemetalworks:casting/gears/alltheores/silver",
+        "productivemetalworks:casting/gears/alltheores/steel",
+        "productivemetalworks:casting/gears/alltheores/tin",
+        "productivemetalworks:casting/gears/alltheores/uranium",
+        "productivemetalworks:casting/gears/alltheores/zinc",
+        "productivemetalworks:casting/gears/ftbmaterials/aluminum",
+        "productivemetalworks:casting/gears/ftbmaterials/brass",
+        "productivemetalworks:casting/gears/ftbmaterials/bronze",
+        "productivemetalworks:casting/gears/ftbmaterials/constantan",
+        "productivemetalworks:casting/gears/ftbmaterials/copper",
+        "productivemetalworks:casting/gears/ftbmaterials/electrum",
+        "productivemetalworks:casting/gears/ftbmaterials/gold",
+        "productivemetalworks:casting/gears/ftbmaterials/invar",
+        "productivemetalworks:casting/gears/ftbmaterials/iron",
+        "productivemetalworks:casting/gears/ftbmaterials/lead",
+        "productivemetalworks:casting/gears/ftbmaterials/lumium",
+        "productivemetalworks:casting/gears/ftbmaterials/netherite",
+        "productivemetalworks:casting/gears/ftbmaterials/nickel",
+        "productivemetalworks:casting/gears/ftbmaterials/obsidian",
+        "productivemetalworks:casting/gears/ftbmaterials/osmium",
+        "productivemetalworks:casting/gears/ftbmaterials/platinum",
+        "productivemetalworks:casting/gears/ftbmaterials/refined_glowstone",
+        "productivemetalworks:casting/gears/ftbmaterials/silver",
+        "productivemetalworks:casting/gears/ftbmaterials/steel",
+        "productivemetalworks:casting/gears/ftbmaterials/tin",
+        "productivemetalworks:casting/gears/ftbmaterials/uranium",
+        "productivemetalworks:casting/gears/ftbmaterials/zinc",
+        "productivemetalworks:casting/gears/modern_industrialization/aluminum",
+        "productivemetalworks:casting/gears/modern_industrialization/bronze",
+        "productivemetalworks:casting/gears/modern_industrialization/invar",
+        "productivemetalworks:casting/gears/modern_industrialization/steel",
+        "productivemetalworks:casting/gears/modern_industrialization/tin"
       ]
     },
     "silentgear": {
       "items": [
         "silentgear:flax_seeds",
-        "silentgear:stone_anvil"
+        "silentgear:stone_anvil",
+        "silentgear:paxel",
+        "silentgear:paxel_head",
+        "silentgear:paxel_blueprint",
+        "silentgear:paxel_template"
       ],
       "recipes": [
-        "silentgear:stone_anvil"
+        "silentgear:stone_anvil",
+        "silentgear:gear/paxel",
+        "silentgear:gear/paxel_head",
+        "silentgear:gear/paxel_quick",
+        "silentgear:paxel_blueprint",
+        "silentgear:paxel_template",
+        "silentgear:salvaging/gear/paxel",
+        "silentgear:smithing/coating/paxel",
+        "silentgear:smithing/upgrade/paxel"
       ]
     },
     "treetap": {
@@ -442,6 +795,51 @@
       "recipes": [
         "yet_another_industrialization:assembler/numismatic_generator",
         "yet_another_industrialization:craft/numismatic_generator"
+      ]
+    },
+    "extended_industrialization": {
+      "items": [
+        "extended_industrialization:steam_chainsaw"
+      ],
+      "recipes": [
+        "extended_industrialization:tool/craft/steam_chainsaw"
+      ]
+    },
+    "sgearmetalworks": {
+      "items": [
+        "sgearmetalworks:paxel_cast"
+      ],
+      "recipes": [
+        "sgearmetalworks:casting/paxel_cast",
+        "sgearmetalworks:casting/silentgear/paxel_head",
+        "sgearmetalworks:casting/uru/paxel_head",
+        "sgearmetalworks:gear/paxel_head"
+      ]
+    },
+    "immersivepetroleum": {
+      "items": [],
+      "recipes": [
+        "immersivepetroleum:toolupgrade_drill_lube"
+      ]
+    },
+    "aquaculture": {
+      "items": [
+        "aquaculture:neptunes_bounty",
+        "aquaculture:neptunium_axe",
+        "aquaculture:neptunium_pickaxe",
+        "aquaculture:neptunium_shovel",
+        "aquaculture:neptunium_hoe",
+        "aquaculture:neptunium_sword",
+        "aquaculture:neptunium_bow",
+        "aquaculture:neptunium_fishing_rod",
+        "aquaculture:neptunium_fillet_knife",
+        "aquaculture:neptunium_helmet",
+        "aquaculture:neptunium_chestplate",
+        "aquaculture:neptunium_leggings",
+        "aquaculture:neptunium_boots"
+      ],
+      "recipes": [
+        "aquaculture:neptunium_ingot_from_blasting"
       ]
     }
   },

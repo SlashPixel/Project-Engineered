@@ -70,7 +70,10 @@ ServerEvents.recipes(event => {
       eu: 2,
       duration: 100,
       items: [['#c:flour_plants/' + cereal, 1]],
-      out: [[FLOUR, 1], [FLOUR, 2, 0.25]]
+      out: [
+        [FLOUR, 1],
+        [FLOUR, 2, 0.25]
+      ]
     })
   );
 

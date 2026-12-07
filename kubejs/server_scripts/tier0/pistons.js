@@ -1,6 +1,4 @@
 ServerEvents.recipes(event => {
-  event.remove({ id: 'terralith:piston_alt' });
-
   const piston = (id, gear, count) =>
     crafting.shaped(id, {
       category: 'redstone',

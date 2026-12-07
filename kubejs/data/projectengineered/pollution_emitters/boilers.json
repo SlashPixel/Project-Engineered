@@ -1,0 +1,26 @@
+[
+  {
+    "block": "modern_industrialization:bronze_boiler",
+    "pollutant": "particulate",
+    "amount": 2,
+    "condition": "active"
+  },
+  {
+    "block": "modern_industrialization:bronze_boiler",
+    "pollutant": "carbon",
+    "amount": 1,
+    "condition": "active"
+  },
+  {
+    "block": "modern_industrialization:steel_boiler",
+    "pollutant": "particulate",
+    "amount": 1,
+    "condition": "active"
+  },
+  {
+    "block": "modern_industrialization:steel_boiler",
+    "pollutant": "carbon",
+    "amount": 2,
+    "condition": "active"
+  }
+]

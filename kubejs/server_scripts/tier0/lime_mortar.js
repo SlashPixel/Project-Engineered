@@ -8,7 +8,7 @@ ServerEvents.recipes(() => {
   });
 
   crafting.shapeless('slaked_lime', {
-    ingredients: ['kubejs:quicklime', 'minecraft:water_bucket'],
+    ingredients: ['kubejs:quicklime', WATER_BUCKET],
     out: ['kubejs:slaked_lime', 2],
     category: 'misc'
   });

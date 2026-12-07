@@ -48,7 +48,15 @@ function percentile(sorted, fraction) {
 }
 
 function paletteFromBase(base) {
-  return [mixColors(base.map(c => c * 0.5), SHADOW_TINT, 0.2), base, mixColors(base, HIGHLIGHT_TINT, 0.45)];
+  return [
+    mixColors(
+      base.map(c => c * 0.5),
+      SHADOW_TINT,
+      0.2
+    ),
+    base,
+    mixColors(base, HIGHLIGHT_TINT, 0.45)
+  ];
 }
 
 function ramp(stops, t) {
@@ -116,8 +124,7 @@ function recolorOreTexture(event, oreSource, hostSource, stops) {
   const include = [];
   for (let i = 0; i < pixels.length; i++) {
     let luminance = pixelLuminance(pixels[i]);
-    let unlikeHost =
-      pixelSaturation(pixels[i]) >= ORE_MIN_SATURATION || luminance < hostLow || luminance > hostHigh;
+    let unlikeHost = pixelSaturation(pixels[i]) >= ORE_MIN_SATURATION || luminance < hostLow || luminance > hostHigh;
     include[i] = colorDistance(pixels[i], host[i]) > ORE_MASK_DISTANCE && unlikeHost;
   }
 

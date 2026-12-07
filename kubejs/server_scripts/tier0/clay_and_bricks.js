@@ -38,7 +38,7 @@ ServerEvents.recipes(() => {
 
   crafting.shapeless('crucible_clay', {
     ingredients: [
-      'minecraft:water_bucket',
+      WATER_BUCKET,
       'modern_industrialization:fire_clay_dust',
       'modern_industrialization:fire_clay_dust',
       'modern_industrialization:fire_clay_dust',
@@ -54,7 +54,7 @@ ServerEvents.recipes(() => {
 
   crafting.shapeless('modern_industrialization:materials/fire_clay_dust', {
     ingredients: [
-      'minecraft:water_bucket',
+      WATER_BUCKET,
       'minecraft:clay_ball',
       'minecraft:clay_ball',
       'minecraft:clay_ball',

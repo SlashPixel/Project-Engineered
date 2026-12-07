@@ -87,6 +87,7 @@ const MI_MACHINES = [
   'blast_furnace',
   'centrifuge',
   'chemical_reactor',
+  'coke_oven',
   'compressor',
   'cutting_machine',
   'distillery',
@@ -97,6 +98,7 @@ const MI_MACHINES = [
   'mixer',
   'packer',
   'polarizer',
+  'primitive_coke_oven',
   'unpacker',
   'vacuum_freezer',
   'wiremill'
@@ -132,6 +134,8 @@ mi.forge_hammer = (id, o) =>
     },
     o
   );
+
+const WATER_BUCKET = { type: 'bucketlib:fluid', fluid: 'minecraft:water' };
 
 const crafting = {
   shaped: (id, o) =>

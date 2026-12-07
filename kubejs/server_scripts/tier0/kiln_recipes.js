@@ -12,7 +12,6 @@ ServerEvents.recipes(event => {
 
   kiln('kubejs:unfired_brick', 'minecraft:brick');
   kiln('kubejs:unfired_nether_brick', 'minecraft:nether_brick');
-  kiln('#minecraft:logs_that_burn', 'minecraft:charcoal');
   kiln('kubejs:unfired_fire_clay_brick', 'modern_industrialization:fire_clay_brick');
   kiln('kubejs:unfired_fire_brick', 'productivemetalworks:fire_brick');
   kiln('kubejs:unfired_stone_brick', 'kubejs:stone_brick');

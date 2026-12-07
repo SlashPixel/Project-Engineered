@@ -6,6 +6,16 @@ ServerEvents.recipes(() => {
     out: [['modern_industrialization:steel_ingot', 1]]
   });
 
+  mi.blast_furnace('blast_furnace/steel_from_wrought_iron', {
+    eu: 32,
+    duration: 600,
+    items: [
+      ['#c:ingots/wrought_iron', 4],
+      ['immersiveengineering:coal_coke', 1]
+    ],
+    out: [['modern_industrialization:steel_ingot', 4]]
+  });
+
   pnc.pressureChamber('pneumaticcraft:pressure_chamber/compressed_iron_ingot', {
     in: [['#c:ingots/steel', 1]],
     pressure: 2,

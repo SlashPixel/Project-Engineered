@@ -174,9 +174,6 @@ function entryPalette(entry) {
 
 ClientEvents.generateAssets('after_mods', event => {
   GENERATED.forEach(entry => {
-    event.texture(
-      `kubejs:item/generated/${entry.id}`,
-      recolorTexture(event, entry.source, entryPalette(entry))
-    );
+    event.texture(`kubejs:item/generated/${entry.id}`, recolorTexture(event, entry.source, entryPalette(entry)));
   });
 });

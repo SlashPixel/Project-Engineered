@@ -78,13 +78,6 @@
       "main": "#F4F1EA"
     },
     {
-      "id": "kaolin",
-      "name": "Kaolin",
-      "host": "stone",
-      "shape": "copper",
-      "main": "#EDE6D6"
-    },
-    {
       "id": "cobaltite",
       "name": "Cobaltite",
       "host": "netherrack",

@@ -14,6 +14,7 @@ const C_ITEM_TAGS = [
   { tag: 'c:crops/wild_flax', values: ['supplementaries:flax'] },
   { tag: 'c:dough', values: ['create:dough'] },
   { tag: 'c:dusts/flour', values: ['create:wheat_flour'] },
+  { tag: 'c:fishes', values: ['#c:foods/raw_fish'] },
   { tag: 'c:flour', values: ['create:wheat_flour'] },
   {
     tag: 'c:flour_plants',

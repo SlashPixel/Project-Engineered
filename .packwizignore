@@ -36,6 +36,7 @@ emi.json
 !config/adv_rocketry-server.toml
 !config/actuallyadditions-common.toml
 !config/custommachinery-common.toml
+!config/create-server.toml
 !config/terralith.json
 !config/tectonic.json
 !config/reliable_replacer/**
@@ -62,7 +63,6 @@ dynamic-resource-pack-cache/
 
 
 .*/
-kubejs/config/probe-settings.json
 servers.dat
 servers.dat_old
 hotbar.nbt
@@ -86,3 +86,4 @@ pnpm-lock.yaml
 eslint.config.mjs
 .prettierignore
 node_modules/
+scripts/
