@@ -4,6 +4,7 @@ const DEFAULT_DAMAGE = 20;
 
 ServerEvents.recipes(event => {
   event.remove({ id: FORGE_HAMMER });
+  event.remove({ id: /^immersiveengineering:crafting\/plate_.+_hammering$/ });
   event
     .shaped(FORGE_HAMMER, ['___', ' i ', 'iBi'], {
       _: 'minecraft:heavy_weighted_pressure_plate',
@@ -28,8 +29,8 @@ ServerEvents.recipes(event => {
       json.damage = DEFAULT_DAMAGE;
       rewrites.push({ id: toolId, json: json });
     } else {
-      toolJson.result = json.result;
-      rewrites.push({ id: toolId, json: toolJson });
+      json.damage = toolJson.damage !== undefined ? toolJson.damage : DEFAULT_DAMAGE;
+      rewrites.push({ id: toolId, json: json });
     }
   });
 

@@ -46,7 +46,7 @@ hash = "c9663260ba871a1e07fa13b51756fe5221970e08d2a9ae1a275a3ba7196fdbb1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tier_1_the_stone_age.snbt"
-hash = "28c90ec796f7cc7763da253919878a4b1e528e1c44c40491008fdb397a36cfee"
+hash = "c220094aab103bfe9184fd1ca381761380d8958a44efbb62f0858410bb730759"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tiers.snbt"
@@ -162,7 +162,7 @@ hash = "cacd6c8529578e22ebb29fbc567c30bed19da53d7b2deb587e58bf9858fd01a3"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/en_us.json"
-hash = "a3521c328b4e08c3549f9bd658741260fdf77e4568f99002f4b359e569c2f40e"
+hash = "aec7f94947294f38db295a642c8e45ff95cf72305c42d61f910379582029056d"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/unfired_clay_kiln.json"
@@ -541,6 +541,10 @@ file = "kubejs/client_scripts/ore_textures.js"
 hash = "14591f04ef75ba2de137defb41e3fc7f98b2644d3b4cbdcbeead4b332c322ead"
 
 [[files]]
+file = "kubejs/client_scripts/ponder_stone_furnace.js"
+hash = "c30c83196d545c8891e85b64dc6083113eae4708283adc705a8813f92c05cd40"
+
+[[files]]
 file = "kubejs/client_scripts/recolor.js"
 hash = "be25be6cb26f7aa72168ddfedd032d23d19b5f979b5a648f5d9cf5e65f9e7101"
 
@@ -550,7 +554,7 @@ hash = "e701e311148cb13eda4c73d60abb0650088aec261f62cf9cc7b5063b717b67cc"
 
 [[files]]
 file = "kubejs/client_scripts/tooltips.js"
-hash = "5d7078486414fe519b520103d831baa7fb6153a2c201b06c768c69fb0c9f750b"
+hash = "24d7dee74f5d2aab1f40c4cbc44ad152a90fa507ddd511474212d7f69708282b"
 
 [[files]]
 file = "kubejs/config/client.json"
@@ -566,7 +570,7 @@ hash = "b31490f247b9dcbbe9f08600ae713b808a26a8d805d53e0778106ae8e5996b06"
 
 [[files]]
 file = "kubejs/config/removed_content.json"
-hash = "844a6f4e2a3168121e7f8e2e309cb5a57a6f4155b7a3467ebd35a26ac2ea0b99"
+hash = "9abbbd5ac32d9397139560d42f3bfde8e7158710905a6881ca163879d0b82f0a"
 
 [[files]]
 file = "kubejs/data/actuallyadditions/worldgen/processor_list/engineer_house.json"
@@ -642,7 +646,7 @@ hash = "e01ca03c2c015e794cac73dfd8d017d03a9f65cc0e0a5c129424ddb2dc97e96c"
 
 [[files]]
 file = "kubejs/server_scripts/removals.js"
-hash = "6f2199708b2bc20a6c17304152dc3551bc7897c985ea4fdaf6ca1ea5997204dd"
+hash = "bdc5a4b498049cc871459c0b3b8bfcec950ab492b5e5e428f284fd2e601dfb9c"
 
 [[files]]
 file = "kubejs/server_scripts/solcarrot_food_count.js"
@@ -677,8 +681,12 @@ file = "kubejs/server_scripts/tier0/bricks.js"
 hash = "7827363ba5fedcfb87d3255180f87783862156a82eb2deeb1cc29197e3959d80"
 
 [[files]]
+file = "kubejs/server_scripts/tier0/chains.js"
+hash = "8ec83c124ac23d8860da8bba72210714f6b1c1c767708ce2ecdcf42434a1eadf"
+
+[[files]]
 file = "kubejs/server_scripts/tier0/clay_and_bricks.js"
-hash = "39da368b880026e7ab179712d3c4925e0e268bac959a8533a13aace9ec88c2c7"
+hash = "4edd7e11a224518e7cf06b445f7d97883e123aee136d57cbe8f30a0fa51b439c"
 
 [[files]]
 file = "kubejs/server_scripts/tier0/coal_coke.js"
@@ -706,11 +714,11 @@ hash = "a20f4681597badbd96fd2579b7734a1b3ed64b590c740c96a54b99569ef26094"
 
 [[files]]
 file = "kubejs/server_scripts/tier0/forge_hammer.js"
-hash = "792ce45a56d769f8653e8a7fa6da5af23c7873d445fa6123f60686df1eca4be0"
+hash = "1429260de860f2fdedf7006f2ec47b5b9a97d79a543ce4200e996e30f22cfefd"
 
 [[files]]
 file = "kubejs/server_scripts/tier0/furnace_core_inputs.js"
-hash = "26ed7c01b98eb92c4cbe796cb1be952dcc6788892c69d14f06c084246e08de94"
+hash = "c0f7f5652828da4c801593e09945d68654db665e48de5ec3370cfb81a93376cf"
 
 [[files]]
 file = "kubejs/server_scripts/tier0/furnace_cores.js"
@@ -721,8 +729,16 @@ file = "kubejs/server_scripts/tier0/glass.js"
 hash = "ba5eb09359c94528f1623d6c6d44105ff1baf25f360fdb8e1b9a8f118cf3fa89"
 
 [[files]]
+file = "kubejs/server_scripts/tier0/glass_panes.js"
+hash = "0c608f6a09a27c0dfb41853f3cbcd46774de45f64c90baf279d215f0914e0ca0"
+
+[[files]]
 file = "kubejs/server_scripts/tier0/grafting_table.js"
 hash = "5bf7064f8482d296c124adc7855c56b58d5552566333c0970e1856a5982a7a5e"
+
+[[files]]
+file = "kubejs/server_scripts/tier0/immersive_aircraft.js"
+hash = "346f49851c0c35e53d15630588d5e3a68109df254156924259aedd496ded5568"
 
 [[files]]
 file = "kubejs/server_scripts/tier0/jerky.js"
@@ -734,7 +750,7 @@ hash = "5d22e36eecd9ccaf3f2a3e494cc853709fda0c86e878490ff106e806d109757e"
 
 [[files]]
 file = "kubejs/server_scripts/tier0/lime_mortar.js"
-hash = "713e6a3a4fe402d7bf96a095d2c033f53d61ce5be817a7e569f49e0a37d9ca1e"
+hash = "e4c8fa946405ee07a18f7b487e96546d4f1f1d777c56041bcb2a952ccc2fd962"
 
 [[files]]
 file = "kubejs/server_scripts/tier0/limestone_silica.js"
@@ -751,6 +767,10 @@ hash = "4e3131e71ccc475483a332d0ffe3baadd315e1bb5fbebcf80cd4a35383fed034"
 [[files]]
 file = "kubejs/server_scripts/tier0/ore_smelting.js"
 hash = "4bd40a241f596207dc9ef0b0fe67ba932b8e6d65dce9c393e1bb3d1e3783663e"
+
+[[files]]
+file = "kubejs/server_scripts/tier0/pistons.js"
+hash = "2d774ae0846ed98b8c8a63b96dee551dc07d19bb15771f5d57e9c84baa555ff6"
 
 [[files]]
 file = "kubejs/server_scripts/tier0/pnc_tanks.js"
@@ -782,11 +802,15 @@ hash = "9dbfbafc25b1ed3914ec8fae478a4f0bcb3402e5d4c6cc3ef66b5d564390353d"
 
 [[files]]
 file = "kubejs/server_scripts/tier0/stone_furnace.js"
-hash = "2dfc316af68b304e01d3ccba8f9611c8c7ae77010d9962a456baf9f87fbd23b4"
+hash = "fee092f9496470aa6b24334ca3ada0d99bd390d6830b5f6f86b8e1c52a230cec"
 
 [[files]]
 file = "kubejs/server_scripts/tier0/treetap.js"
 hash = "b8b1c5f1ce7185fd40b54e8fd2c2b904278d7b923462524830f6bd15f34ee6bb"
+
+[[files]]
+file = "kubejs/server_scripts/tier0/weathered_iron.js"
+hash = "edda582a5af6506637163fae3b51c4e2386ef3fa44547fe71f618c6dc0e38584"
 
 [[files]]
 file = "kubejs/server_scripts/tier0/wood_yields.js"
@@ -818,7 +842,7 @@ hash = "7e8f5ca347617c41af511ddb51fa1af70f6c593ee93d0cda3a503e0d576015d7"
 
 [[files]]
 file = "kubejs/startup_scripts/fluids.js"
-hash = "6a3c4b7c227d160c5045910474ff378e2707fa524570faf55345a7ea675231ad"
+hash = "bb76fe48c14941174fd607338fca020a8903d53887d45859d7baa6f1e15f9258"
 
 [[files]]
 file = "kubejs/startup_scripts/items.js"
@@ -839,6 +863,10 @@ hash = "89b3c50baf804d2ab4a47672746cf697521316b2d51d93231ca825c8df61e417"
 [[files]]
 file = "kubejs/startup_scripts/primitive_coke_oven.js"
 hash = "89de7875c51f4d4b7ce5ad274114765391996b74a76aef63d9c1dda73732b444"
+
+[[files]]
+file = "kubejs/startup_scripts/stone_furnace.js"
+hash = "758f42618f490d0e2a231d3790deec1419384a8a3983e5aaea2289d2e7110de7"
 
 [[files]]
 file = "mods/actually-additions.pw.toml"

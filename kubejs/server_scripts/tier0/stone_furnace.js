@@ -1,6 +1,5 @@
 const STONE_FURNACE = 'custommachinery:stone_furnace';
-const STONE_FURNACE_ITEM =
-  'custommachinery:custom_machine_item[custommachinery:machine="custommachinery:stone_furnace"]';
+const STONE_FURNACE_ITEM = 'custommachinery:stone_furnace';
 const CLAY_KILN_ITEM = 'custommachinery:custom_machine_item[custommachinery:machine="custommachinery:clay_kiln"]';
 
 const STONE_FURNACE_SHELL = [

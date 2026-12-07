@@ -1,6 +1,7 @@
 {
   "kubejs.machine.grafting_table": "Grafting Table",
   "tooltip.kubejs.decor_furnace": "Purely decorative. Light with a flint and steel.",
+  "tooltip.kubejs.no_functionality": "No functionality in this pack.",
   "item.kubejs.unfired_stone_brick": "Unfired Stone Brick",
   "item.kubejs.stone_brick": "Stone Brick",
   "item.kubejs.quicklime": "Quicklime",

@@ -90,14 +90,21 @@
         "horsepowered:flint_and_tinder",
         "horsepowered:flour",
         "horsepowered:dough",
-        "horsepowered:horse_engine"
+        "horsepowered:horse_engine",
+        "horsepowered:hand_grindstone",
+        "horsepowered:generator",
+        "horsepowered:chopping_block",
+        "horsepowered:creative_battery"
       ],
       "recipes": [
         "horsepowered:crafting/flint_and_tinder",
         "horsepowered:grinding/wheat_to_flour",
         "horsepowered:crafting/dough",
         "horsepowered:smelting/dough_to_bread",
-        "horsepowered:crafting/horse_engine"
+        "horsepowered:crafting/horse_engine",
+        "horsepowered:crafting/hand_grindstone",
+        "horsepowered:crafting/generator",
+        "horsepowered:crafting/chopping_block"
       ]
     },
     "immersiveengineering": {
@@ -131,7 +138,11 @@
         "immersiveengineering:blastfurnace/fuel_charcoal",
         "immersiveengineering:blastfurnace/fuel_charcoal_block",
         "immersiveengineering:blastfurnace/fuel_coke",
-        "immersiveengineering:blastfurnace/fuel_coke_block"
+        "immersiveengineering:blastfurnace/fuel_coke_block",
+        "immersiveengineering:cokeoven/charcoal",
+        "immersiveengineering:cokeoven/coke",
+        "immersiveengineering:cokeoven/coke_block",
+        "immersiveengineering:crafting/string"
       ]
     },
     "industrialforegoing": {
@@ -439,6 +450,7 @@
     "create:fan_blasting",
     "create:fan_smoking",
     "immersiveengineering:blast_furnace",
-    "immersiveengineering:blast_furnace_fuel"
+    "immersiveengineering:blast_furnace_fuel",
+    "immersiveengineering:coke_oven"
   ]
 }

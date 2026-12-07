@@ -8,8 +8,6 @@ const FURNACE_TAG = 'c:player_workstations/furnaces';
 
 const REWRITE_IDS = [
   'immersive_aircraft:engine',
-  'immersive_aircraft:steel_boiler',
-  'immersive_aircraft:boiler',
   'industrialforegoing:dissolution_chamber/processing_addon_tier_1',
   'industrialforegoing:dissolution_chamber/processing_addon_tier_2',
   'industrialforegoing:dissolution_chamber/industrialforegoing.processing_addon_tier_2',
