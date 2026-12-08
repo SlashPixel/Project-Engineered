@@ -25,15 +25,10 @@ const STONE_FURNACE_METALS = [
   'silver',
   'nickel',
   'zinc',
-  'aluminum',
   'osmium',
-  'uranium',
-  'platinum',
-  'titanium',
-  'tungsten',
-  'antimony',
-  'iridium'
+  'antimony'
 ];
+const STONE_FURNACE_EXCLUDED = ['aluminum', 'uranium', 'platinum', 'titanium', 'tungsten', 'iridium'];
 
 ServerEvents.recipes(event => {
   event
@@ -99,6 +94,10 @@ ServerEvents.recipes(event => {
 
   smelting.forEach(entry => {
     if (!entry.input) return;
+    const excluded = STONE_FURNACE_EXCLUDED.some(metal =>
+      ['ingots', 'nuggets'].some(part => Ingredient.of(`#c:${part}/${metal}`).test(Item.of(entry.result)))
+    );
+    if (excluded) return;
     furnace(`smelting/${entry.id}`, entry.input, [{ item: entry.result, count: entry.count }], entry.time);
   });
 });

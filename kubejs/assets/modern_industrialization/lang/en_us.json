@@ -37,5 +37,13 @@
   "block.modern_industrialization.superconductor_t_viii_transformer": "SV to T-VIII Transformer",
   "block.modern_industrialization.t_viii_superconductor_transformer": "T-VIII to SV Transformer",
   "block.modern_industrialization.steam": "Low Pressure Steam",
-  "item.modern_industrialization.steam_bucket": "Low Pressure Steam Bucket"
+  "item.modern_industrialization.steam_bucket": "Low Pressure Steam Bucket",
+  "item.modern_industrialization.iron_hammer": "Iron Forging Hammer",
+  "item.modern_industrialization.steel_hammer": "Steel Forging Hammer",
+  "item.modern_industrialization.diamond_hammer": "Diamond Forging Hammer",
+  "item.modern_industrialization.netherite_hammer": "Netherite Forging Hammer",
+  "ebf_tier.modern_industrialization.nichrome_coil": "Nichrome",
+  "ebf_tier.modern_industrialization.tungsten_coil": "Tungsten",
+  "rei_categories.modern_industrialization.electric_blast_furnace_nichrome_coil": "EBF (Nichrome Tier)",
+  "rei_categories.modern_industrialization.electric_blast_furnace_tungsten_coil": "EBF (Tungsten Tier)"
 }
