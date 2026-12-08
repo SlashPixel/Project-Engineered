@@ -22,5 +22,75 @@
     "pollutant": "carbon",
     "amount": 2,
     "condition": "active"
+  },
+  {
+    "block": "modern_industrialization:medium_steam_boiler",
+    "pollutant": "particulate",
+    "amount": 3,
+    "condition": "active",
+    "outlets": [[0, 1, 1]]
+  },
+  {
+    "block": "modern_industrialization:medium_steam_boiler",
+    "pollutant": "carbon",
+    "amount": 2,
+    "condition": "active",
+    "outlets": [[0, 1, 1]]
+  },
+  {
+    "block": "modern_industrialization:large_steam_boiler",
+    "pollutant": "particulate",
+    "amount": 4,
+    "condition": "active",
+    "outlets": [[0, 2, 1]]
+  },
+  {
+    "block": "modern_industrialization:large_steam_boiler",
+    "pollutant": "carbon",
+    "amount": 4,
+    "condition": "active",
+    "outlets": [[0, 2, 1]]
+  },
+  {
+    "block": "modern_industrialization:advanced_large_steam_boiler",
+    "pollutant": "particulate",
+    "amount": 6,
+    "condition": "active",
+    "outlets": [[0, 2, 1]]
+  },
+  {
+    "block": "modern_industrialization:advanced_large_steam_boiler",
+    "pollutant": "carbon",
+    "amount": 10,
+    "condition": "active",
+    "outlets": [[0, 2, 1]]
+  },
+  {
+    "block": "modern_industrialization:high_pressure_large_steam_boiler",
+    "pollutant": "particulate",
+    "amount": 5,
+    "condition": "active",
+    "outlets": [[0, 2, 1]]
+  },
+  {
+    "block": "modern_industrialization:high_pressure_large_steam_boiler",
+    "pollutant": "carbon",
+    "amount": 14,
+    "condition": "active",
+    "outlets": [[0, 2, 1]]
+  },
+  {
+    "block": "modern_industrialization:high_pressure_advanced_large_steam_boiler",
+    "pollutant": "particulate",
+    "amount": 8,
+    "condition": "active",
+    "outlets": [[0, 2, 1]]
+  },
+  {
+    "block": "modern_industrialization:high_pressure_advanced_large_steam_boiler",
+    "pollutant": "carbon",
+    "amount": 24,
+    "condition": "active",
+    "outlets": [[0, 2, 1]]
   }
 ]
