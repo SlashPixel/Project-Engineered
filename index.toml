@@ -145,6 +145,10 @@ file = "defaultconfigs/ceramicbucket-server.toml"
 hash = "61ae9c5cbc3d29f811684d86ad19237886d0a695b97b30cc6081b67c64c112dd"
 
 [[files]]
+file = "defaultconfigs/justdirethings-server.toml"
+hash = "3915539b3be16d0ade8f25d3ddefb04136c2ed5e3444787acac375a2e66f3178"
+
+[[files]]
 file = "defaultconfigs/projectengineered-server.toml"
 hash = "bd7bd0b03aef248f917c9f85fa0990112d4579050967eda4967dbca591904486"
 
@@ -183,6 +187,10 @@ hash = "c603d556fa82eca6125da1af34537664153c9bb9d17cfc84abd1b00c54bbe8c4"
 [[files]]
 file = "kubejs/assets/custommachinery/models/machine/stone_furnace_item.json"
 hash = "cacd6c8529578e22ebb29fbc567c30bed19da53d7b2deb587e58bf9858fd01a3"
+
+[[files]]
+file = "kubejs/assets/dysoncubeproject/lang/en_us.json"
+hash = "b2f26b15ab8b80e2eec28e8d25ade4a85edb1f4511583a5211b5e351a2913b82"
 
 [[files]]
 file = "kubejs/assets/immersiveengineering/lang/en_us.json"
@@ -634,7 +642,7 @@ hash = "735599ec2db216a8fd145d32b565d990936fbb9bcc1aa10225cc065280f5611b"
 
 [[files]]
 file = "kubejs/config/removed_content.json"
-hash = "99667e0e349c6453c429535eb5f78817ff600224c2df17a7a534bf4153581d7a"
+hash = "60d702d457421bca5a7f231c8e9a425264627cda94712ee9f54b188b1eb90cb2"
 
 [[files]]
 file = "kubejs/data/actuallyadditions/loot_table/engineer_house.json"
@@ -1124,11 +1132,6 @@ hash = "7be63eaec6a70605f2f21cc30f0889fb27978c2e2fe62ee4584210502289e77d"
 metafile = true
 
 [[files]]
-file = "mods/civilian-aviation.pw.toml"
-hash = "10b53734a194b0c43a27a37a34a810db0e6638a07474300002b71ba63e5bfb26"
-metafile = true
-
-[[files]]
 file = "mods/clumps.pw.toml"
 hash = "2e6a2f8c477128a76ef059dfef7ca8a1befa2ae0ebe7ae2171e716f0c905cd00"
 metafile = true
@@ -1201,6 +1204,11 @@ metafile = true
 [[files]]
 file = "mods/dungeon-and-taverns.pw.toml"
 hash = "042ff6bd1253a58e93d7ee172a2d565b0c8dedb1b88d0cb5ff7d2c9e73a04141"
+metafile = true
+
+[[files]]
+file = "mods/dyson-cube-project.pw.toml"
+hash = "1c8bced0d438028749bdae28d96647825ff469ec9780fb269e0ee421012aec64"
 metafile = true
 
 [[files]]
@@ -1326,11 +1334,6 @@ metafile = true
 [[files]]
 file = "mods/functional-storage.pw.toml"
 hash = "55c21e0159f5509b84d1e1fa42c2e478a3600c43007ede829cad5839aaa1b8da"
-metafile = true
-
-[[files]]
-file = "mods/fzzy-config.pw.toml"
-hash = "0431771ba664f762587b1d876b0cd0ef4ca0751aed1a5604dfb5f4190f29d409"
 metafile = true
 
 [[files]]
@@ -1776,11 +1779,6 @@ metafile = true
 [[files]]
 file = "mods/smithing-template-viewer.pw.toml"
 hash = "a7a9447d9d70093d54e1854fd66746df13495f96b948de37a34835266f873184"
-metafile = true
-
-[[files]]
-file = "mods/snassets-library-particles.pw.toml"
-hash = "04a6d8d6170e29cf5e8bbd59e285f535f069b666e7740d12e9937a347d70b52e"
 metafile = true
 
 [[files]]
