@@ -110,6 +110,18 @@ ServerEvents.tags('worldgen/biome', event => {
   event.add('ae2:has_meteorites', ['adv_rocketry:moon', 'adv_rocketry:moondark']);
 });
 
+ServerEvents.generateData('after_mods', event => {
+  event.json('artifacts:neoforge/biome_modifier/add_campsite', { type: 'neoforge:none' });
+});
+
+ServerEvents.generateData('after_mods', event => {
+  event.json('pe:neoforge/biome_modifier/remove_silentgear_wild_flax', {
+    type: 'neoforge:remove_features',
+    biomes: '#minecraft:is_overworld',
+    features: 'silentgear:wild_flax'
+  });
+});
+
 const LIMESTONE_BLOBS = { size: 48, count: 3, minY: 32, maxY: 112 };
 
 ServerEvents.generateData('after_mods', event => {

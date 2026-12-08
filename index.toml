@@ -722,7 +722,7 @@ hash = "af1371adb55e7874912c3fc639d25548093111b27d8ebaa52e4736643e30e7c8"
 
 [[files]]
 file = "kubejs/server_scripts/loot.js"
-hash = "61c924ed21f805703e2af59ad38eeec442715150861fca12412c4df6532511fa"
+hash = "ac97dab98210e2077b5854d41cd003fcc69ae0ece404f12ad81e04e41dae73c9"
 
 [[files]]
 file = "kubejs/server_scripts/ores.js"
@@ -954,7 +954,7 @@ hash = "661dfeee060e2c8954c26fe7d26d2543109e3177986937b6a7113cd898dfe390"
 
 [[files]]
 file = "kubejs/server_scripts/worldgen.js"
-hash = "44f18cd7ebf442cf1b8a8530073d2d42de0d1b4e8a36d9f47eafdf2c4e0fb0bd"
+hash = "c3830f72cd93b76ad61393b8947f286ab6872b01c8a5bd7a580b1aae00032f29"
 
 [[files]]
 file = "kubejs/startup_scripts/bronze_machines.js"
@@ -1011,6 +1011,16 @@ hash = "218fdca6df2eed5c8e3759699fe9fd864d98d148e96039105bf13e8f79b83270"
 [[files]]
 file = "mods/actually-additions.pw.toml"
 hash = "7cd6286ad0975cce954e15e6611f4d592672db45fa52603161e8c3a9e338a4d8"
+metafile = true
+
+[[files]]
+file = "mods/advanced-core-info.pw.toml"
+hash = "f33400a5680925d19243bdf1d4a384d400b6e82d12c44c9f4e8275a42d7fa04c"
+metafile = true
+
+[[files]]
+file = "mods/advanced-loot-info.pw.toml"
+hash = "b09c7ab7f444942bb3de1b8ff8ea4d83b30e19928a268c189eba9722e44059a5"
 metafile = true
 
 [[files]]
@@ -1201,11 +1211,6 @@ metafile = true
 [[files]]
 file = "mods/emi-enchanting.pw.toml"
 hash = "e5fc842d500bcfc7b82c631150c26a011ee40588676fe85235dba3d009459d3f"
-metafile = true
-
-[[files]]
-file = "mods/emi-loot.pw.toml"
-hash = "35758c0b3e04476d1ff8fb30a46d5beb2ad0634c062f753cfb02531c684c9134"
 metafile = true
 
 [[files]]

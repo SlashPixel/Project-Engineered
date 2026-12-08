@@ -70,6 +70,31 @@ const KUBEJS_LIT_DROPS = {
   'kubejs:blocks/decor_smoker_lit': 'kubejs:decor_smoker'
 };
 
+const ARTIFACTS_EQUIPPED_MOBS = [
+  'blaze',
+  'bogged',
+  'drowned',
+  'enderman',
+  'ghast',
+  'husk',
+  'piglin',
+  'piglin_brute',
+  'skeleton',
+  'stray',
+  'wither_skeleton',
+  'zombie',
+  'zombified_piglin'
+];
+
+ServerEvents.generateData('after_mods', event => {
+  ARTIFACTS_EQUIPPED_MOBS.forEach(mob => event.json(`artifacts:loot_table/entity_equipment/${mob}`, {}));
+});
+
+LootJS.modifiers(event => {
+  event.removeGlobalModifiers(/^artifacts:.*/);
+  event.addTableModifier(/.*/).removeLoot('@artifacts');
+});
+
 LootJS.lootTables(event => {
   [MINECRAFT, PAMHC2CROPS, FARMERSDELIGHT].forEach(rules =>
     rules.forEach(rule => {
