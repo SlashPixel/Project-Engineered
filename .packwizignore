@@ -37,6 +37,12 @@ emi.json
 !config/actuallyadditions-common.toml
 !config/custommachinery-common.toml
 !config/create-server.toml
+!config/solcarrot-server.toml
+!config/nutritional-server.toml
+!config/pamhc2crops.toml
+!config/immersiveengineering-server.toml
+!config/geolosys-common.toml
+config/projectengineered-client.toml
 !config/terralith.json
 !config/tectonic.json
 !config/reliable_replacer/**

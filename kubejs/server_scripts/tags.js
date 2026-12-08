@@ -132,8 +132,76 @@ const MINECRAFT_ITEM_TAGS = [
   }
 ];
 
+const SG_KNIVES = ['silentgear:knife', 'silentgear:dagger', 'silentgear:crude_knife'];
+
+const KNIFE_ITEM_TAGS = [
+  { tag: 'farmersdelight:tools/knives', values: SG_KNIVES },
+  { tag: 'cookingforblockheads:utensils', values: SG_KNIVES }
+];
+
+const FOOD_ITEM_TAGS = [
+  { tag: 'c:bread', values: ['pneumaticcraft:sourdough_bread'] },
+  { tag: 'c:chocolatebar', values: ['create:bar_of_chocolate', 'nuclearcraftneohaul:milk_chocolate'] },
+  { tag: 'c:drinks/milk', values: ['pamhc2foodcore:freshmilkitem'] },
+  { tag: 'c:foods/raw_beef', values: ['pamhc2foodcore:groundbeefitem'], remove: ['farmersdelight:minced_beef'] },
+  { tag: 'c:groundmeats/groundbeef', values: ['farmersdelight:minced_beef'] },
+  { tag: 'c:marshmallow', values: ['pamhc2foodcore:marshmellowsitem', 'nuclearcraftneohaul:marshmallow'] },
+  { tag: 'c:milk', values: ['farmersdelight:milk_bottle'] },
+  { tag: 'c:pasta', values: ['farmersdelight:raw_pasta'] },
+  { tag: 'c:salt', values: ['#c:dusts/salt'] },
+  { tag: 'c:stock', values: ['farmersdelight:bone_broth'] }
+];
+
 const NUTRITIONAL_ITEM_TAGS = [
-  { tag: 'nutritional:nutrient/fruit', values: ['actuallyadditions:coffee_beans'] },
+  {
+    tag: 'nutritional:nutrient/fruit',
+    values: [
+      'actuallyadditions:coffee_beans',
+      'pamhc2trees:apricotitem',
+      'pamhc2trees:avocadoitem',
+      'pamhc2trees:bananaitem',
+      'pamhc2trees:cherryitem',
+      'pamhc2trees:coconutitem',
+      'pamhc2trees:dateitem',
+      'pamhc2trees:dragonfruititem',
+      'pamhc2trees:durianitem',
+      'pamhc2trees:figitem',
+      'pamhc2trees:gooseberryitem',
+      'pamhc2trees:grapefruititem',
+      'pamhc2trees:guavaitem',
+      'pamhc2trees:jackfruititem',
+      'pamhc2trees:lemonitem',
+      'pamhc2trees:limeitem',
+      'pamhc2trees:lycheeitem',
+      'pamhc2trees:mangoitem',
+      'pamhc2trees:oliveitem',
+      'pamhc2trees:orangeitem',
+      'pamhc2trees:papayaitem',
+      'pamhc2trees:passionfruititem',
+      'pamhc2trees:pawpawitem',
+      'pamhc2trees:peachitem',
+      'pamhc2trees:pearitem',
+      'pamhc2trees:persimmonitem',
+      'pamhc2trees:plumitem',
+      'pamhc2trees:pomegranateitem',
+      'pamhc2trees:rambutanitem',
+      'pamhc2trees:soursopitem',
+      'pamhc2trees:starfruititem',
+      'pamhc2trees:tamarinditem'
+    ],
+    remove: ['pamhc2crops:tealeafitem']
+  },
+  {
+    tag: 'nutritional:nutrient/grain',
+    values: [
+      'pamhc2trees:acornitem',
+      'pamhc2trees:chestnutitem',
+      'pamhc2trees:breadfruititem',
+      'pamhc2trees:roastedacornitem',
+      'pamhc2trees:roastedchestnutitem'
+    ],
+    remove: ['pamhc2foodcore:groundchickenitem']
+  },
   {
     tag: 'nutritional:nutrient/protein',
     values: [
@@ -143,10 +211,40 @@ const NUTRITIONAL_ITEM_TAGS = [
       'kubejs:salted_fish_strips',
       'kubejs:salted_mutton_strips',
       'kubejs:salted_pork_strips',
-      'kubejs:salted_rabbit_strips'
+      'kubejs:salted_rabbit_strips',
+      'pamhc2trees:almonditem',
+      'pamhc2trees:cashewitem',
+      'pamhc2trees:hazelnutitem',
+      'pamhc2trees:pecanitem',
+      'pamhc2trees:pinenutitem',
+      'pamhc2trees:pistachioitem',
+      'pamhc2trees:walnutitem',
+      'pamhc2trees:roastedalmonditem',
+      'pamhc2trees:roastedcashewitem',
+      'pamhc2trees:roastedhazelnutitem',
+      'pamhc2trees:roastedpecanitem',
+      'pamhc2trees:roastedpinenutitem',
+      'pamhc2trees:roastedpistachioitem',
+      'pamhc2trees:roastedwalnutitem'
+    ],
+    remove: [
+      'pamhc2crops:waterchestnutitem',
+      'pamhc2foodcore:butteritem',
+      'pamhc2foodcore:creamitem',
+      'pamhc2foodcore:yogurtitem',
+      'pamhc2crops:bakedwaterchestnutitem'
     ]
   },
-  { tag: 'nutritional:nutrient/vegetable', values: ['actuallyadditions:canola', 'actuallyadditions:coffee_beans'] }
+  {
+    tag: 'nutritional:nutrient/vegetable',
+    values: [
+      'actuallyadditions:canola',
+      'actuallyadditions:coffee_beans',
+      'pamhc2crops:waterchestnutitem',
+      'pamhc2crops:bakedwaterchestnutitem'
+    ],
+    remove: ['pamhc2foodcore:groundbeefitem', 'pamhc2foodcore:groundmuttonitem']
+  }
 ];
 
 function applyTag(event, entry) {
@@ -166,7 +264,16 @@ ServerEvents.tags('fluid', event => {
 });
 
 ServerEvents.tags('item', event => {
-  [C_ITEM_TAGS, MINECRAFT_ITEM_TAGS, NUTRITIONAL_ITEM_TAGS].forEach(tags =>
+  [C_ITEM_TAGS, MINECRAFT_ITEM_TAGS, KNIFE_ITEM_TAGS, FOOD_ITEM_TAGS, NUTRITIONAL_ITEM_TAGS].forEach(tags =>
     tags.forEach(entry => applyTag(event, entry))
+  );
+
+  const overrides = JSON.parse(JsonIO.toString(JsonIO.read('kubejs/config/nutrient_overrides.json')));
+  ['dairy', 'fruit', 'grain', 'protein', 'vegetable'].forEach(group =>
+    applyTag(event, {
+      tag: 'nutritional:nutrient/' + group,
+      values: overrides.add[group],
+      remove: overrides.remove[group]
+    })
   );
 });

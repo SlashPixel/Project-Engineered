@@ -20,6 +20,34 @@ const PAMHC2CROPS = [
   { table: 'pamhc2crops:blocks/windygarden', remove: ['pamhc2crops:canolaitem', 'pamhc2crops:onionitem'] }
 ];
 
+const FARMERSDELIGHT = [
+  {
+    table: 'farmersdelight:chests/fd_abandoned_mineshaft',
+    remove: ['farmersdelight:cooking_pot', 'farmersdelight:skillet']
+  },
+  {
+    table: 'farmersdelight:chests/fd_bastion_hoglin_stable',
+    remove: ['farmersdelight:diamond_knife', 'farmersdelight:golden_knife']
+  },
+  {
+    table: 'farmersdelight:chests/fd_village_butcher',
+    remove: ['farmersdelight:flint_knife', 'farmersdelight:iron_knife'],
+    replace: { 'farmersdelight:minced_beef': 'pamhc2foodcore:groundbeefitem' }
+  },
+  {
+    table: 'farmersdelight:chests/fd_bastion_treasure',
+    remove: ['farmersdelight:diamond_knife']
+  },
+  {
+    table: 'farmersdelight:chests/fd_end_city_treasure',
+    remove: ['farmersdelight:diamond_knife', 'farmersdelight:iron_knife']
+  },
+  {
+    table: 'farmersdelight:chests/fd_ruined_portal',
+    remove: ['farmersdelight:golden_knife']
+  }
+];
+
 const FTBMATERIALS_DIMENSIONS = ['end', 'nether'];
 
 const FTBMATERIALS_DROPS = {
@@ -41,7 +69,7 @@ const KUBEJS_LIT_DROPS = {
 };
 
 LootJS.lootTables(event => {
-  [MINECRAFT, PAMHC2CROPS].forEach(rules =>
+  [MINECRAFT, PAMHC2CROPS, FARMERSDELIGHT].forEach(rules =>
     rules.forEach(rule => {
       const table = event.getLootTable(rule.table);
 

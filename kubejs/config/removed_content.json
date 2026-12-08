@@ -175,13 +175,36 @@
     },
     "farmersdelight": {
       "items": [
-        "farmersdelight:wheat_dough"
+        "farmersdelight:wheat_dough",
+        "farmersdelight:flint_knife",
+        "farmersdelight:iron_knife",
+        "farmersdelight:golden_knife",
+        "farmersdelight:diamond_knife",
+        "farmersdelight:netherite_knife",
+        "farmersdelight:cooking_pot",
+        "farmersdelight:skillet",
+        "farmersdelight:stove",
+        "farmersdelight:cutting_board",
+        "farmersdelight:minced_beef"
       ],
       "recipes": [
         "farmersdelight:wheat_dough_from_egg",
         "farmersdelight:wheat_dough_from_water",
         "farmersdelight:bread_from_smelting",
-        "farmersdelight:bread_from_smoking"
+        "farmersdelight:bread_from_smoking",
+        "farmersdelight:flint_knife",
+        "farmersdelight:iron_knife",
+        "farmersdelight:golden_knife",
+        "farmersdelight:diamond_knife",
+        "farmersdelight:netherite_knife_smithing",
+        "farmersdelight:iron_nugget_from_smelting_knife",
+        "farmersdelight:iron_nugget_from_blasting_knife",
+        "farmersdelight:gold_nugget_from_smelting_knife",
+        "farmersdelight:gold_nugget_from_blasting_knife",
+        "farmersdelight:cooking_pot",
+        "farmersdelight:skillet",
+        "farmersdelight:stove",
+        "farmersdelight:cutting_board"
       ]
     },
     "ftbmaterials": {
@@ -215,7 +238,8 @@
         "horsepowered:crafting/horse_engine",
         "horsepowered:crafting/hand_grindstone",
         "horsepowered:crafting/generator",
-        "horsepowered:crafting/chopping_block"
+        "horsepowered:crafting/chopping_block",
+        "horsepowered:compat/farmersdelight/chopping/beef_to_minced"
       ]
     },
     "immersiveengineering": {
@@ -547,7 +571,9 @@
         "nuclearcraftneohaul:hard_carbon_pickaxe",
         "nuclearcraftneohaul:hard_carbon_spaxelhoe",
         "nuclearcraftneohaul:tough_pickaxe",
-        "nuclearcraftneohaul:tough_spaxelhoe"
+        "nuclearcraftneohaul:tough_spaxelhoe",
+        "nuclearcraftneohaul:milk_chocolate",
+        "nuclearcraftneohaul:marshmallow"
       ],
       "recipes": [
         "nuclearcraftneohaul:alloy_furnace/steel_alloy",
@@ -644,7 +670,16 @@
       "items": [
         "pamhc2foodcore:grinderitem",
         "pamhc2foodcore:flouritem",
-        "pamhc2foodcore:doughitem"
+        "pamhc2foodcore:doughitem",
+        "pamhc2foodcore:cookedgroundbeefitem",
+        "pamhc2foodcore:pastaitem",
+        "pamhc2foodcore:noodlesoupitem",
+        "pamhc2foodcore:pumpkinsoupitem",
+        "pamhc2foodcore:friedeggitem",
+        "pamhc2foodcore:baconandeggsitem",
+        "pamhc2foodcore:melonpopsicleitem",
+        "pamhc2foodcore:fruitsaladitem",
+        "pamhc2foodcore:smoresitem"
       ],
       "recipes": [
         "pamhc2foodcore:tool_grinder",
@@ -655,7 +690,18 @@
         "pamhc2foodcore:groundfishitem",
         "pamhc2foodcore:groundmuttonitem",
         "pamhc2foodcore:groundporkitem",
-        "pamhc2foodcore:groundrabbititem"
+        "pamhc2foodcore:groundrabbititem",
+        "minecraft:campfire_cookedgroundbeefitem",
+        "minecraft:smelting_cookedgroundbeefitem",
+        "minecraft:smoking_cookedgroundbeefitem",
+        "pamhc2foodcore:baconandeggsitem",
+        "pamhc2foodcore:friedeggitem",
+        "pamhc2foodcore:fruitsaladitem",
+        "pamhc2foodcore:melonpopsicleitem",
+        "pamhc2foodcore:noodlesoupitem",
+        "pamhc2foodcore:pastaitem",
+        "pamhc2foodcore:pumpkinsoupitem",
+        "pamhc2foodcore:smoresitem"
       ]
     },
     "pneumaticcraft": {
@@ -841,6 +887,56 @@
       "recipes": [
         "aquaculture:neptunium_ingot_from_blasting"
       ]
+    },
+    "create": {
+      "items": [
+        "create:bar_of_chocolate"
+      ],
+      "recipes": []
+    },
+    "geolosys": {
+      "items": [
+        "geolosys:aluminum_cluster",
+        "geolosys:copper_cluster",
+        "geolosys:gold_cluster",
+        "geolosys:iron_cluster",
+        "geolosys:lead_cluster",
+        "geolosys:nickel_cluster",
+        "geolosys:osmium_cluster",
+        "geolosys:platinum_cluster",
+        "geolosys:silver_cluster",
+        "geolosys:tin_cluster",
+        "geolosys:uranium_cluster",
+        "geolosys:zinc_cluster",
+        "geolosys:ancient_debris_cluster",
+        "geolosys:nether_gold_cluster"
+      ],
+      "recipes": [
+        "geolosys:blasting/aluminum_ingot_from_cluster_blasting",
+        "geolosys:blasting/copper_ingot_from_cluster_blasting",
+        "geolosys:blasting/gold_ingot_from_cluster_blasting",
+        "geolosys:blasting/iron_ingot_from_cluster_blasting",
+        "geolosys:blasting/lead_ingot_from_cluster_blasting",
+        "geolosys:blasting/nickel_ingot_from_cluster_blasting",
+        "geolosys:blasting/platinum_ingot_from_cluster_blasting",
+        "geolosys:blasting/silver_ingot_from_cluster_blasting",
+        "geolosys:blasting/tin_ingot_from_cluster_blasting",
+        "geolosys:blasting/zinc_ingot_from_cluster_blasting",
+        "geolosys:smelting/aluminum_ingot_from_cluster_smelting",
+        "geolosys:smelting/copper_ingot_from_cluster_smelting",
+        "geolosys:smelting/gold_ingot_from_cluster_smelting",
+        "geolosys:smelting/iron_ingot_from_cluster_smelting",
+        "geolosys:smelting/lead_ingot_from_cluster_smelting",
+        "geolosys:smelting/nickel_ingot_from_cluster_smelting",
+        "geolosys:smelting/platinum_ingot_from_cluster_smelting",
+        "geolosys:smelting/silver_ingot_from_cluster_smelting",
+        "geolosys:smelting/tin_ingot_from_cluster_smelting",
+        "geolosys:smelting/zinc_ingot_from_cluster_smelting",
+        "geolosys:blasting/gold_nugget_from_poor_cluster_blasting",
+        "geolosys:blasting/netherite_scrap_from_cluster_blasting",
+        "geolosys:smelting/gold_nugget_from_poor_cluster_smelting",
+        "geolosys:smelting/netherite_scrap_from_cluster_smelting"
+      ]
     }
   },
   "categories": [
@@ -849,6 +945,8 @@
     "create:fan_smoking",
     "immersiveengineering:blast_furnace",
     "immersiveengineering:blast_furnace_fuel",
-    "immersiveengineering:coke_oven"
+    "immersiveengineering:coke_oven",
+    "farmersdelight:cooking",
+    "farmersdelight:cutting"
   ]
 }

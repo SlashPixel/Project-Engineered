@@ -34,5 +34,22 @@ ServerEvents.recipes(event => {
       K: '#c:tools/knife'
     })
     .damageIngredient('#c:tools/knife')
+    .modifyResult('template_board_spare_knife')
     .id('kubejs:template_board');
+
+  event
+    .shaped('silentgear:crude_knife', ['F', 'S'], {
+      F: 'minecraft:flint',
+      S: 'minecraft:stick'
+    })
+    .id('kubejs:flint_crude_knife');
+});
+
+ServerEvents.modifyRecipeResult('template_board_spare_knife', event => {
+  let output = event.item;
+  for (let slot = 0; slot < event.grid.size(); slot++) {
+    let item = event.grid.getItem(slot);
+    if (item.isDamageableItem() && item.getMaxDamage() - item.getDamageValue() <= 1) output = Item.of('minecraft:air');
+  }
+  event.success(output);
 });
