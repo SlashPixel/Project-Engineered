@@ -144,14 +144,34 @@
         "ae2:vibration_chamber",
         "ae2:certus_quartz_pickaxe",
         "ae2:nether_quartz_pickaxe",
-        "ae2:fluix_pickaxe"
+        "ae2:fluix_pickaxe",
+        "ae2:certus_quartz_axe",
+        "ae2:fluix_axe",
+        "ae2:nether_quartz_sword",
+        "ae2:nether_quartz_axe",
+        "ae2:certus_quartz_shovel",
+        "ae2:nether_quartz_hoe",
+        "ae2:certus_quartz_hoe",
+        "ae2:fluix_shovel",
+        "ae2:nether_quartz_shovel",
+        "ae2:fluix_hoe"
       ],
       "recipes": [
         "ae2:network/blocks/crank",
         "ae2:network/blocks/energy_vibration_chamber",
         "ae2:tools/certus_quartz_pickaxe",
         "ae2:tools/nether_quartz_pickaxe",
-        "ae2:tools/fluix_pickaxe"
+        "ae2:tools/fluix_pickaxe",
+        "ae2:tools/certus_quartz_axe",
+        "ae2:tools/fluix_axe",
+        "ae2:tools/nether_quartz_sword",
+        "ae2:tools/nether_quartz_axe",
+        "ae2:tools/certus_quartz_spade",
+        "ae2:tools/nether_quartz_hoe",
+        "ae2:tools/certus_quartz_hoe",
+        "ae2:tools/fluix_shovel",
+        "ae2:tools/nether_quartz_spade",
+        "ae2:tools/fluix_hoe"
       ]
     },
     "ceramicbucket": {
@@ -258,7 +278,14 @@
         "immersiveengineering:drillhead_steel",
         "immersiveengineering:toolupgrade_drill_damage",
         "immersiveengineering:toolupgrade_drill_fortune",
-        "immersiveengineering:toolupgrade_drill_lube"
+        "immersiveengineering:toolupgrade_drill_lube",
+        "immersiveengineering:armor_steel_boots",
+        "immersiveengineering:armor_steel_chestplate",
+        "immersiveengineering:armor_steel_helmet",
+        "immersiveengineering:armor_steel_leggings",
+        "immersiveengineering:axe_steel",
+        "immersiveengineering:hoe_steel",
+        "immersiveengineering:shovel_steel"
       ],
       "recipes": [
         "immersiveengineering:arc_recycling_list",
@@ -320,7 +347,28 @@
         "immersiveengineering:crafting/toolupgrade_drill_fortune",
         "immersiveengineering:crafting/toolupgrade_drill_lube",
         "immersiveengineering:smelting/nugget_steel_recycle_pick",
-        "immersiveengineering:smelting/nugget_steel_recycle_pick_from_blasting"
+        "immersiveengineering:smelting/nugget_steel_recycle_pick_from_blasting",
+        "immersiveengineering:crafting/armor_steel_boots",
+        "immersiveengineering:crafting/armor_steel_chestplate",
+        "immersiveengineering:crafting/armor_steel_helmet",
+        "immersiveengineering:crafting/armor_steel_leggings",
+        "immersiveengineering:crafting/axe_steel",
+        "immersiveengineering:crafting/hoe_steel",
+        "immersiveengineering:crafting/shovel_steel",
+        "immersiveengineering:smelting/nugget_steel_recycle_axe",
+        "immersiveengineering:smelting/nugget_steel_recycle_axe_from_blasting",
+        "immersiveengineering:smelting/nugget_steel_recycle_shovel",
+        "immersiveengineering:smelting/nugget_steel_recycle_shovel_from_blasting",
+        "immersiveengineering:smelting/nugget_steel_recycle_hoe",
+        "immersiveengineering:smelting/nugget_steel_recycle_hoe_from_blasting",
+        "immersiveengineering:smelting/nugget_steel_recycle_steel_helmet",
+        "immersiveengineering:smelting/nugget_steel_recycle_steel_helmet_from_blasting",
+        "immersiveengineering:smelting/nugget_steel_recycle_steel_chestplate",
+        "immersiveengineering:smelting/nugget_steel_recycle_steel_chestplate_from_blasting",
+        "immersiveengineering:smelting/nugget_steel_recycle_steel_leggings",
+        "immersiveengineering:smelting/nugget_steel_recycle_steel_leggings_from_blasting",
+        "immersiveengineering:smelting/nugget_steel_recycle_steel_boots",
+        "immersiveengineering:smelting/nugget_steel_recycle_steel_boots_from_blasting"
       ]
     },
     "industrialforegoing": {
@@ -919,7 +967,39 @@
         "nuclearcraftneohaul:tough_pickaxe",
         "nuclearcraftneohaul:tough_spaxelhoe",
         "nuclearcraftneohaul:milk_chocolate",
-        "nuclearcraftneohaul:marshmallow"
+        "nuclearcraftneohaul:marshmallow",
+        "nuclearcraftneohaul:boron_axe",
+        "nuclearcraftneohaul:boron_boots",
+        "nuclearcraftneohaul:boron_chestplate",
+        "nuclearcraftneohaul:boron_helmet",
+        "nuclearcraftneohaul:boron_hoe",
+        "nuclearcraftneohaul:boron_leggings",
+        "nuclearcraftneohaul:boron_nitride_axe",
+        "nuclearcraftneohaul:boron_nitride_boots",
+        "nuclearcraftneohaul:boron_nitride_chestplate",
+        "nuclearcraftneohaul:boron_nitride_helmet",
+        "nuclearcraftneohaul:boron_nitride_hoe",
+        "nuclearcraftneohaul:boron_nitride_leggings",
+        "nuclearcraftneohaul:boron_nitride_shovel",
+        "nuclearcraftneohaul:boron_nitride_sword",
+        "nuclearcraftneohaul:boron_shovel",
+        "nuclearcraftneohaul:boron_sword",
+        "nuclearcraftneohaul:hard_carbon_axe",
+        "nuclearcraftneohaul:hard_carbon_boots",
+        "nuclearcraftneohaul:hard_carbon_chestplate",
+        "nuclearcraftneohaul:hard_carbon_helmet",
+        "nuclearcraftneohaul:hard_carbon_hoe",
+        "nuclearcraftneohaul:hard_carbon_leggings",
+        "nuclearcraftneohaul:hard_carbon_shovel",
+        "nuclearcraftneohaul:hard_carbon_sword",
+        "nuclearcraftneohaul:tough_axe",
+        "nuclearcraftneohaul:tough_boots",
+        "nuclearcraftneohaul:tough_chestplate",
+        "nuclearcraftneohaul:tough_helmet",
+        "nuclearcraftneohaul:tough_hoe",
+        "nuclearcraftneohaul:tough_leggings",
+        "nuclearcraftneohaul:tough_shovel",
+        "nuclearcraftneohaul:tough_sword"
       ],
       "recipes": [
         "nuclearcraftneohaul:alloy_furnace/steel_alloy",
@@ -930,7 +1010,39 @@
         "nuclearcraftneohaul:hard_carbon_pickaxe",
         "nuclearcraftneohaul:hard_carbon_spaxelhoe",
         "nuclearcraftneohaul:tough_pickaxe",
-        "nuclearcraftneohaul:tough_spaxelhoe"
+        "nuclearcraftneohaul:tough_spaxelhoe",
+        "nuclearcraftneohaul:boron_axe",
+        "nuclearcraftneohaul:boron_boots",
+        "nuclearcraftneohaul:boron_chestplate",
+        "nuclearcraftneohaul:boron_helmet",
+        "nuclearcraftneohaul:boron_hoe",
+        "nuclearcraftneohaul:boron_leggings",
+        "nuclearcraftneohaul:boron_nitride_axe",
+        "nuclearcraftneohaul:boron_nitride_boots",
+        "nuclearcraftneohaul:boron_nitride_chestplate",
+        "nuclearcraftneohaul:boron_nitride_helmet",
+        "nuclearcraftneohaul:boron_nitride_hoe",
+        "nuclearcraftneohaul:boron_nitride_leggings",
+        "nuclearcraftneohaul:boron_nitride_shovel",
+        "nuclearcraftneohaul:boron_nitride_sword",
+        "nuclearcraftneohaul:boron_shovel",
+        "nuclearcraftneohaul:boron_sword",
+        "nuclearcraftneohaul:hard_carbon_axe",
+        "nuclearcraftneohaul:hard_carbon_boots",
+        "nuclearcraftneohaul:hard_carbon_chestplate",
+        "nuclearcraftneohaul:hard_carbon_helmet",
+        "nuclearcraftneohaul:hard_carbon_hoe",
+        "nuclearcraftneohaul:hard_carbon_leggings",
+        "nuclearcraftneohaul:hard_carbon_shovel",
+        "nuclearcraftneohaul:hard_carbon_sword",
+        "nuclearcraftneohaul:tough_axe",
+        "nuclearcraftneohaul:tough_boots",
+        "nuclearcraftneohaul:tough_chestplate",
+        "nuclearcraftneohaul:tough_helmet",
+        "nuclearcraftneohaul:tough_hoe",
+        "nuclearcraftneohaul:tough_leggings",
+        "nuclearcraftneohaul:tough_shovel",
+        "nuclearcraftneohaul:tough_sword"
       ]
     },
     "oritech": {
@@ -987,7 +1099,14 @@
         "oritech:compat/productivemetalworks/casting/block/steel",
         "oritech:crafting/handdrill",
         "oritech:crafting/chainsaw",
-        "oritech:crafting/prompick"
+        "oritech:crafting/prompick",
+        "oritech:crafting/alloy/electrum",
+        "oritech:foundry/alloy/electrum",
+        "oritech:mixing/compat/create/electrum",
+        "oritech:compat/immersiveengineering/alloying/electrum",
+        "oritech:compat/immersiveengineering/arcalloying/electrum",
+        "oritech:compat/mekanism/infusing/electrum_dust",
+        "oritech:foundry/alloy/compat/create/brass"
       ]
     },
     "pamhc2crops": {
@@ -1159,7 +1278,11 @@
         "silentgear:paxel",
         "silentgear:paxel_head",
         "silentgear:paxel_blueprint",
-        "silentgear:paxel_template"
+        "silentgear:paxel_template",
+        "silentgear:prospector_hammer",
+        "silentgear:prospector_hammer_head",
+        "silentgear:prospector_hammer_blueprint",
+        "silentgear:prospector_hammer_template"
       ],
       "recipes": [
         "silentgear:stone_anvil",
@@ -1170,7 +1293,15 @@
         "silentgear:paxel_template",
         "silentgear:salvaging/gear/paxel",
         "silentgear:smithing/coating/paxel",
-        "silentgear:smithing/upgrade/paxel"
+        "silentgear:smithing/upgrade/paxel",
+        "silentgear:gear/prospector_hammer",
+        "silentgear:gear/prospector_hammer_head",
+        "silentgear:gear/prospector_hammer_quick",
+        "silentgear:prospector_hammer_blueprint",
+        "silentgear:prospector_hammer_template",
+        "silentgear:salvaging/gear/prospector_hammer",
+        "silentgear:smithing/coating/prospector_hammer",
+        "silentgear:smithing/upgrade/prospector_hammer"
       ]
     },
     "treetap": {
@@ -1194,18 +1325,25 @@
         "extended_industrialization:steam_chainsaw"
       ],
       "recipes": [
-        "extended_industrialization:tool/craft/steam_chainsaw"
+        "extended_industrialization:tool/craft/steam_chainsaw",
+        "extended_industrialization:materials/battery_alloy/alloy_smelter/nugget",
+        "extended_industrialization:materials/battery_alloy/alloy_smelter/block"
       ]
     },
     "sgearmetalworks": {
       "items": [
-        "sgearmetalworks:paxel_cast"
+        "sgearmetalworks:paxel_cast",
+        "sgearmetalworks:prospector_hammer_cast"
       ],
       "recipes": [
         "sgearmetalworks:casting/paxel_cast",
         "sgearmetalworks:casting/silentgear/paxel_head",
         "sgearmetalworks:casting/uru/paxel_head",
-        "sgearmetalworks:gear/paxel_head"
+        "sgearmetalworks:gear/paxel_head",
+        "sgearmetalworks:casting/prospector_hammer_cast",
+        "sgearmetalworks:casting/silentgear/prospector_hammer_head",
+        "sgearmetalworks:casting/uru/prospector_hammer_head",
+        "sgearmetalworks:gear/prospector_hammer_head"
       ]
     },
     "immersivepetroleum": {

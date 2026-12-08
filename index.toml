@@ -642,7 +642,7 @@ hash = "735599ec2db216a8fd145d32b565d990936fbb9bcc1aa10225cc065280f5611b"
 
 [[files]]
 file = "kubejs/config/removed_content.json"
-hash = "60d702d457421bca5a7f231c8e9a425264627cda94712ee9f54b188b1eb90cb2"
+hash = "3cd1cc6bfce2c23f155a15269acb8aef2dd78253cf1590805e1d91b3f16eb84e"
 
 [[files]]
 file = "kubejs/data/actuallyadditions/loot_table/engineer_house.json"
@@ -758,7 +758,7 @@ hash = "59934ebed83706315f226647c60a55fb91d0241d6b7076972f737d8997c54657"
 
 [[files]]
 file = "kubejs/server_scripts/tier0/alloys.js"
-hash = "3f8a09aba34a47c2e5d92c17d477a287a4f67e2bc293382f29d08604a68e2d0d"
+hash = "77c15552087a6de4236c42bbcabb3315fffc04e8207818f0efa15f6cdd146022"
 
 [[files]]
 file = "kubejs/server_scripts/tier0/animal_trap.js"
@@ -954,7 +954,7 @@ hash = "74ab9bc53185e4f57abec387f4d3f21a28038d9164ba3c64f8dc98166fc22a67"
 
 [[files]]
 file = "kubejs/server_scripts/vein_definitions.js"
-hash = "95f8a7a08e5d0bc8772740bb31de03aaf29609e7eda6acec14cf63a35405cc75"
+hash = "780ee6b12bc4843e2a4a04270892891b432ca31b01966d2b4e9d339b3180c115"
 
 [[files]]
 file = "kubejs/server_scripts/veins.js"
@@ -1169,11 +1169,6 @@ metafile = true
 [[files]]
 file = "mods/critters-and-companions.pw.toml"
 hash = "e16341547a7e580456c1ec30e0b220ee6db94f40293b839e15d09d793468c0df"
-metafile = true
-
-[[files]]
-file = "mods/cucumber.pw.toml"
-hash = "a1e99e73f9b3d71358832896d6a08d45c55b7a0037e00df69f98ba6880994341"
 metafile = true
 
 [[files]]
@@ -1424,11 +1419,6 @@ metafile = true
 [[files]]
 file = "mods/irisshaders.pw.toml"
 hash = "bc0ed43619af3b5e453ccb36412d72aef8d066594946a927155d2fbd440e4b40"
-metafile = true
-
-[[files]]
-file = "mods/iron-jetpacks.pw.toml"
-hash = "396254c3cd156fa0bfd06d1fef4af115c21e7222e3c2fa13450e89f50bc7df40"
 metafile = true
 
 [[files]]

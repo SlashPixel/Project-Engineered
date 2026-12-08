@@ -572,6 +572,32 @@ function veinMix(name) {
   };
 }
 
+function veinInfo(name) {
+  const vein = VEIN_DEFINITIONS[name];
+  const extent = {};
+  ['size', 'baseRadius', 'radius', 'depth'].forEach(field => {
+    if (vein[field] !== undefined) extent[field] = vein[field];
+  });
+  return {
+    type: 'projectengineered:vein_info',
+    sample: vein.sample,
+    ores: vein.ores.map(ore => ({
+      block: VEIN_KINDS[ore[0]].block,
+      deepslate: VEIN_KINDS[ore[0]].deepslate,
+      drop: VEIN_KINDS[ore[0]].drop,
+      chance: ore[1]
+    })),
+    y_min: vein.y[0],
+    y_max: vein.y[1],
+    shape: vein.type,
+    extent: extent,
+    weight: vein.weight,
+    nether: vein.nether === true,
+    biomes: vein.biomes || (vein.biomeTag ? [`#${vein.biomeTag}`] : []),
+    fail_chance: VEIN_FAIL_CHANCE
+  };
+}
+
 ServerEvents.generateData('after_mods', event => {
   const links = {};
   Object.keys(VEIN_DEFINITIONS).forEach(name => {
@@ -589,5 +615,8 @@ ServerEvents.generateData('after_mods', event => {
 });
 
 ServerEvents.recipes(() => {
-  Object.keys(VEIN_DEFINITIONS).forEach(name => addRecipe(`projectengineered:mineral/${name}`, veinMix(name)));
+  Object.keys(VEIN_DEFINITIONS).forEach(name => {
+    addRecipe(`projectengineered:mineral/${name}`, veinMix(name));
+    addRecipe(`projectengineered:vein_info/${name}`, veinInfo(name));
+  });
 });
