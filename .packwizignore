@@ -42,6 +42,8 @@ emi.json
 !config/pamhc2crops.toml
 !config/immersiveengineering-server.toml
 !config/geolosys-common.toml
+!config/regions_unexplored/**
+config/regions_unexplored/client.json
 config/projectengineered-client.toml
 !config/terralith.json
 !config/tectonic.json

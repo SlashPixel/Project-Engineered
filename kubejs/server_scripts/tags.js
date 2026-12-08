@@ -277,3 +277,16 @@ ServerEvents.tags('item', event => {
     })
   );
 });
+
+ServerEvents.tags('block', event => {
+  event.add('snowrealmagic:plants', [
+    '#regions_unexplored:grass',
+    'regions_unexplored:ashen_grass',
+    'regions_unexplored:barley',
+    'regions_unexplored:short_dead_grass',
+    'regions_unexplored:tall_dead_grass',
+    'regions_unexplored:steppe_grass',
+    'regions_unexplored:steppe_tall_grass',
+    'regions_unexplored:steppe_shrub'
+  ]);
+});
