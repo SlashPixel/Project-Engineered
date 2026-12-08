@@ -7,6 +7,8 @@ const REMOVE_ORES_CREATE = ['zinc_ore', 'striated_ores_nether', 'striated_ores_o
 const REMOVE_ORES_IMMERSIVEENGINEERING = ['bauxite', 'deep_nickel', 'lead', 'nickel', 'silver', 'uranium'];
 
 const REMOVE_ORES_MEKANISM = [
+  'ore_fluorite_buried',
+  'ore_fluorite_normal',
   'ore_lead_normal',
   'ore_osmium_middle',
   'ore_osmium_small',
@@ -22,15 +24,21 @@ const REMOVE_ORES_MODERN_INDUSTRIALIZATION = [
   'deepslate_ore_generator_antimony',
   'deepslate_ore_generator_bauxite',
   'deepslate_ore_generator_lead',
+  'deepslate_ore_generator_lignite_coal',
   'deepslate_ore_generator_monazite',
   'deepslate_ore_generator_nickel',
+  'deepslate_ore_generator_salt',
+  'deepslate_ore_generator_tin',
   'deepslate_ore_generator_tungsten',
   'deepslate_ore_generator_uranium',
   'ore_generator_antimony',
   'ore_generator_bauxite',
   'ore_generator_lead',
+  'ore_generator_lignite_coal',
   'ore_generator_monazite',
   'ore_generator_nickel',
+  'ore_generator_salt',
+  'ore_generator_tin',
   'ore_generator_tungsten',
   'ore_generator_uranium'
 ];
@@ -141,5 +149,72 @@ ServerEvents.generateData('after_mods', event => {
     biomes: '#minecraft:is_overworld',
     features: 'pe:limestone_blob',
     step: 'underground_ores'
+  });
+});
+
+const GEOLOSYS_DISABLED_DEPOSITS = [
+  'ancient_debris',
+  'anthracitic_coal',
+  'assorted_quartz',
+  'autunite',
+  'azurite',
+  'bauxite',
+  'beryl',
+  'bituminous_coal',
+  'cassiterite',
+  'cinnabar',
+  'coal',
+  'galena',
+  'gold',
+  'gold_nether',
+  'hematite',
+  'kimberlite',
+  'lapis',
+  'lignite',
+  'limonite',
+  'malachite',
+  'platinum',
+  'sphalerite',
+  'teallite_and_emerald'
+];
+
+const GEOLOSYS_REMOVED_FEATURES = [
+  'ore_andesite_lower',
+  'ore_andesite_upper',
+  'ore_coal_lower',
+  'ore_coal_upper',
+  'ore_copper_large',
+  'ore_copper',
+  'ore_diamond_buried',
+  'ore_diamond_large',
+  'ore_diamond_medium',
+  'ore_diamond',
+  'ore_diorite_lower',
+  'ore_diorite_upper',
+  'ore_emerald',
+  'ore_gold_deltas',
+  'ore_gold_extra',
+  'ore_gold_lower',
+  'ore_gold_nether',
+  'ore_gold',
+  'ore_granite_lower',
+  'ore_granite_upper',
+  'ore_iron_middle',
+  'ore_iron_small',
+  'ore_iron_upper',
+  'ore_lapis_buried',
+  'ore_lapis',
+  'ore_quartz_deltas',
+  'ore_quartz_nether',
+  'ore_redstone_lower',
+  'ore_redstone'
+];
+
+ServerEvents.generateData('after_mods', event => {
+  GEOLOSYS_DISABLED_DEPOSITS.forEach(name => event.json(`geolosys:deposits/ore/${name}`, {}));
+  event.json('geolosys:neoforge/biome_modifier/remove_vanilla_ores', {
+    type: 'neoforge:remove_features',
+    biomes: '#geolosys:all_dimensions',
+    features: GEOLOSYS_REMOVED_FEATURES
   });
 });

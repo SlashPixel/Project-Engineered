@@ -1,27 +1,6 @@
 {
   "ores": [
     {
-      "id": "galena",
-      "name": "Galena",
-      "host": "deepslate",
-      "shape": "iron",
-      "main": "#7A7F87"
-    },
-    {
-      "id": "barite",
-      "name": "Barite",
-      "host": "netherrack",
-      "shape": "nether_quartz",
-      "main": "#E8E2D4"
-    },
-    {
-      "id": "magnetite",
-      "name": "Magnetite",
-      "host": "deepslate",
-      "shape": "coal",
-      "main": "#2C3038"
-    },
-    {
       "id": "pyrolusite",
       "name": "Pyrolusite",
       "host": "stone",
@@ -34,27 +13,6 @@
       "host": "stone",
       "shape": "diamond",
       "main": "#D9441F"
-    },
-    {
-      "id": "sphalerite",
-      "name": "Sphalerite",
-      "host": "deepslate",
-      "shape": "gold",
-      "main": "#8B5A2B"
-    },
-    {
-      "id": "chalcopyrite",
-      "name": "Chalcopyrite",
-      "host": "deepslate",
-      "shape": "copper",
-      "main": "#C9A23C"
-    },
-    {
-      "id": "pentlandite",
-      "name": "Pentlandite",
-      "host": "deepslate",
-      "shape": "iron",
-      "main": "#B8964A"
     },
     {
       "id": "beryl",
@@ -76,13 +34,6 @@
       "host": "stone",
       "shape": "diamond",
       "main": "#F4F1EA"
-    },
-    {
-      "id": "cobaltite",
-      "name": "Cobaltite",
-      "host": "netherrack",
-      "shape": "nether_gold",
-      "main": "#C9C3C6"
     }
   ]
 }

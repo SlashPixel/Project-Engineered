@@ -50,6 +50,8 @@ const FARMERSDELIGHT = [
 
 const FTBMATERIALS_DIMENSIONS = ['end', 'nether'];
 
+const FTBMATERIALS_VEIN_ORES = ['ftbmaterials:antimony_nether_ore'];
+
 const FTBMATERIALS_DROPS = {
   antimony: 'modern_industrialization:raw_antimony',
   bauxite: 'modern_industrialization:bauxite_dust',
@@ -96,6 +98,7 @@ LootJS.lootTables(event => {
   FTBMATERIALS_DIMENSIONS.forEach(dimension =>
     Object.keys(FTBMATERIALS_DROPS).forEach(ore => {
       const block = `ftbmaterials:${ore}_${dimension}_ore`;
+      if (FTBMATERIALS_VEIN_ORES.indexOf(block) >= 0) return;
       const id = `ftbmaterials:blocks/${ore}_${dimension}_ore`;
       const table = event.hasLootTable(id) ? event.getLootTable(id).clear() : event.create(id, 'block');
 

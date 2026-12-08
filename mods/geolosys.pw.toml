@@ -1,0 +1,13 @@
+name = "Geolosys"
+filename = "Geolosys-1.21.1-8.0.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a32322f985589d3c55cfe2413bae208298865ab5"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9358572
+project-id = 271856
