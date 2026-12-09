@@ -1,0 +1,24 @@
+{
+  "rainBarrel": {
+    "clear": 20,
+    "rain": 200
+  },
+  "stoneAgeWell": [
+    {
+      "depth": 4,
+      "rate": 25
+    },
+    {
+      "depth": 8,
+      "rate": 50
+    },
+    {
+      "depth": 12,
+      "rate": 75
+    },
+    {
+      "depth": 16,
+      "rate": 100
+    }
+  ]
+}

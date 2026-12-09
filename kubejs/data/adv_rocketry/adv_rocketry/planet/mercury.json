@@ -1,0 +1,16 @@
+{
+  "name": "Mercury",
+  "star": "adv_rocketry:sol",
+  "terrain": "moon",
+  "atmosphere": 0,
+  "oxygen": false,
+  "temperature": 440,
+  "gravity": 0.38,
+  "orbital_distance": 39,
+  "rotation_period": 96000,
+  "ocean_block": "minecraft:air",
+  "sky_color": "#000000",
+  "fog_color": "#000000",
+  "craters": true,
+  "biomes": ["adv_rocketry:moon", "adv_rocketry:moondark"]
+}

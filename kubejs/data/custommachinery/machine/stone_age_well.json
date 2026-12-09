@@ -1,0 +1,46 @@
+{
+  "name": {
+    "text": {
+      "translate": "kubejs.machine.stone_age_well"
+    }
+  },
+  "appearance": {
+    "custommachinery:mining_level": "minecraft:needs_stone_tool",
+    "custommachinery:tool_type": [
+      "minecraft:mineable/pickaxe"
+    ],
+    "custommachinery:block": "custommachinery:machine/stone_age_well",
+    "custommachinery:item": "custommachinery:machine/stone_age_well_item"
+  },
+  "components": [
+    {
+      "type": "custommachinery:fluid",
+      "id": "output",
+      "mode": "output",
+      "capacity": 4000,
+      "max_input": 0,
+      "config": {
+        "TOP": "OUTPUT",
+        "BOTTOM": "NONE",
+        "FRONT": "OUTPUT",
+        "RIGHT": "NONE",
+        "BACK": "NONE",
+        "LEFT": "NONE",
+        "enabled": false
+      }
+    }
+  ],
+  "gui": [
+    {
+      "type": "custommachinery:background",
+      "width": 256,
+      "height": 192
+    },
+    {
+      "type": "custommachinery:fluid",
+      "id": "output",
+      "x": 119,
+      "y": 74
+    }
+  ]
+}

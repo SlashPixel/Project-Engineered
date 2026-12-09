@@ -1,0 +1,12 @@
+{
+  "name": "Uranus",
+  "star": "adv_rocketry:sol",
+  "gas_giant": true,
+  "oxygen": false,
+  "temperature": 76,
+  "gravity": 0.89,
+  "orbital_distance": 1919,
+  "sky_color": "#9fd8e0",
+  "rings": true,
+  "ring_color": "#8fa8ad"
+}

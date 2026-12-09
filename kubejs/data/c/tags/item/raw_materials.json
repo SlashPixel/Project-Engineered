@@ -1,0 +1,29 @@
+{
+  "values": [
+    "#c:raw_materials/beryl",
+    "#c:raw_materials/gypsum",
+    "#c:raw_materials/potash",
+    "#c:raw_materials/pyrolusite",
+    "#c:raw_materials/vanadinite",
+    "#c:raw_materials/ancient_debris",
+    "#c:raw_materials/autunite",
+    "#c:raw_materials/azurite",
+    "#c:raw_materials/barite",
+    "#c:raw_materials/bauxite",
+    "#c:raw_materials/cassiterite",
+    "#c:raw_materials/chalcopyrite",
+    "#c:raw_materials/cobaltite",
+    "#c:raw_materials/galena",
+    "#c:raw_materials/hematite",
+    "#c:raw_materials/limonite",
+    "#c:raw_materials/magnetite",
+    "#c:raw_materials/malachite",
+    "#c:raw_materials/nether_gold",
+    "#c:raw_materials/pentlandite",
+    "#c:raw_materials/pyrite",
+    "#c:raw_materials/realgar",
+    "#c:raw_materials/sphalerite",
+    "#c:raw_materials/stibnite",
+    "#c:raw_materials/teallite"
+  ]
+}

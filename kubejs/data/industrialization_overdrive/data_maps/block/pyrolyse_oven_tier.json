@@ -1,0 +1,12 @@
+{
+  "values": {
+    "modern_industrialization:nichrome_coil": {
+      "batch_size": 16,
+      "eu_cost_multiplier": 0.875
+    },
+    "modern_industrialization:tungsten_coil": {
+      "batch_size": 64,
+      "eu_cost_multiplier": 0.625
+    }
+  }
+}

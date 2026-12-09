@@ -1,12 +1,28 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/Mekanism/generators.toml"
+hash = "4c37ef4c4d541417aa617a7c68ce87c3ed10e91cf9554e7cc1429b0688074741"
+
+[[files]]
+file = "config/actuallyadditions-common.toml"
+hash = "f97c61d4cad6050e77ac8e865dae63aaf83e69ed33669adebe81741fa4108949"
+
+[[files]]
+file = "config/adv_rocketry-client.toml"
+hash = "8bab49ea9a4ff611f14c02b0e8792cb5cfd6f1c92625a8c555dc3bc6e570041b"
+
+[[files]]
+file = "config/adv_rocketry-server.toml"
+hash = "e9449c5b6f5936dfa14440a5951856512506b29acdc1bef9fb54b802d3895c54"
+
+[[files]]
 file = "config/almostunified/duplicates.json"
 hash = "b70f57eadf6eec0ce43acd4c441f08feac1432826e04cb8e2736a73997c20c08"
 
 [[files]]
 file = "config/almostunified/placeholders.json"
-hash = "43733b207b9f0238c7a5bec47f19e8fd5bec80499b286e0ac4994671702dfed9"
+hash = "a52494f388e9d280b6f3b158aa05cfb1b6c0d5e10eb80e0ac5a90c56328ffdfe"
 
 [[files]]
 file = "config/almostunified/startup.json"
@@ -17,12 +33,96 @@ file = "config/almostunified/tags.json"
 hash = "2512b9c947342813ee667013941f07c3be8323ac4cb8d3d1686dd8530c7c66b1"
 
 [[files]]
+file = "config/almostunified/unification/crops.json"
+hash = "9779974591ac064eff4ebd5388a97841d7098696f4b7f1d249f636432b5f77c4"
+
+[[files]]
+file = "config/almostunified/unification/food.json"
+hash = "7bdebc4f354de68f1108d3884f76f013f873599ca312b9970fcda9360255ae06"
+
+[[files]]
 file = "config/almostunified/unification/materials.json"
-hash = "0498dac69375ecf905470d4005adaed3900dd22ac0c576e593f4360254814b31"
+hash = "33c830b7afca7e9351e159627d3fc796ed27c507b1376dbed52f84036a1ca9de"
 
 [[files]]
 file = "config/ceramicbucket-server.toml"
-hash = "58bfd636f3a720fa216d7cc534182f34b55f4d49f5f1925b080f0f73afa90f9e"
+hash = "61ae9c5cbc3d29f811684d86ad19237886d0a695b97b30cc6081b67c64c112dd"
+
+[[files]]
+file = "config/create-server.toml"
+hash = "70c5c5d944d7774066b970add57b3d1eb27ec315c2a38c81544486ddc89fcf21"
+
+[[files]]
+file = "config/custommachinery-common.toml"
+hash = "675b627306f1de82f7254af99ddd55e106f8082fc7b616517d4684de5f31d878"
+
+[[files]]
+file = "config/ftbquests/quests/chapter_groups.snbt"
+hash = "c9663260ba871a1e07fa13b51756fe5221970e08d2a9ae1a275a3ba7196fdbb1"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/tier_1_the_stone_age.snbt"
+hash = "952e4efa72414d86688ab35f473fc903902f873c966fc45a22256f6f6d3d4f45"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/tiers.snbt"
+hash = "cc7c68146eb066cfe415feb39ba9b2cfe0a76bd87066c8f9ad8483bea0f643d5"
+
+[[files]]
+file = "config/ftbquests/quests/data.snbt"
+hash = "d0b8b2f3b7bf76d3dd086390a69d6acc1ac2b28c8f356bb086e2d9f7f087c536"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us.snbt"
+hash = "7462f8801248efc74b5ac51e0f0e67864f686e58167ce1646f4ee813b1b72f27"
+
+[[files]]
+file = "config/geolosys-common.toml"
+hash = "34e3d2a461c93c4cf32613b0c836eec012d4b9bd4d05da7d06b9f94ca2ed8b07"
+
+[[files]]
+file = "config/immersiveengineering-server.toml"
+hash = "5c3e86a12b03b79650f90dd8c24694ee19791a6460e77e67fb5b24f0151b49e6"
+
+[[files]]
+file = "config/modern_industrialization-client.toml"
+hash = "7c42cae48c574ecd32a201b3ed8c09babe28b86366b3dca4bc64d2f7c46bc157"
+
+[[files]]
+file = "config/modern_industrialization-server.toml"
+hash = "e9f49c74fc7f223a5e97faefbd4a7274cc63b7a5aaf4b35b3265996446033cb2"
+
+[[files]]
+file = "config/nuclearcraftneohaul-common.toml"
+hash = "7284b65a31e2e99e80119918080e9db1f24f749cbe4cc65369c42cfdbd2e10ce"
+
+[[files]]
+file = "config/nutritional-server.toml"
+hash = "db3388dcc36cfccc7f7717eab338b41fdb462a51322ad8e25598512c6fba178c"
+
+[[files]]
+file = "config/oritech-common.toml"
+hash = "a7ccc17c944ed30aa167dc463ee91da2f90913ae770aab3f1eb41aee4e535db2"
+
+[[files]]
+file = "config/oritech-startup.toml"
+hash = "eb5b17c2b17acc99383268c8a74a8c2601bd94fcbf60b6583104ab9e53b2950a"
+
+[[files]]
+file = "config/pamhc2crops.toml"
+hash = "47a61400e31353296234e46dc41c51e675a20528d8af5dbdbabb84f01f1c96cd"
+
+[[files]]
+file = "config/projectengineered-server.toml"
+hash = "5fdc5df7a4e6970b3570549ab0cb527eedf5d5d898dcf895c3e050c2df2c219d"
+
+[[files]]
+file = "config/regions_unexplored/common.json"
+hash = "56924f76f673080113cf57cf223cd71fd95ff9571863c9708bb902af748a572c"
+
+[[files]]
+file = "config/reliable_replacer/decor_furnaces.json"
+hash = "a8113e6e767cc77e847db79533f31e9dc1bee529740961afe7fb86c13cae12c5"
 
 [[files]]
 file = "config/remi/stack_groups/buckets.json"
@@ -33,12 +133,32 @@ file = "config/remi/stack_groups/ceramic_buckets.json"
 hash = "4c4cc3a1eec24dba0a2daa066040c5daafb01744e154cd6d4fd802aa887467ef"
 
 [[files]]
-file = "config/silentgear-common.toml"
-hash = "891a36a7709700e3fd87d33b3420cbac4a8dd36b757017efd01f7c52a6beb6e3"
+file = "config/remi/stack_groups/dyed_foundry_components.json"
+hash = "5fe7624866e0ac76da5c962fcb436a3fc37d174239cec0dabfdb0ea4e99b5462"
 
 [[files]]
-file = "icon.png"
-hash = "931039132a4278f56deb79b0071e363faeb9b302d427fb8a7d2c964de1d0302c"
+file = "config/remi/stack_groups/mekanism_creative_tanks.json"
+hash = "f27f8498902e156f3a66a0f0e380031d863517bd8cc85ba02cbf5378fdcb03b7"
+
+[[files]]
+file = "config/silentgear-common.toml"
+hash = "3d29c198ea45de24f1c2581a6c504e32ba0a4d8afefc88dfcf6af16514395858"
+
+[[files]]
+file = "config/solcarrot-server.toml"
+hash = "0adff2ef17b8912e92dd2e9970cc56b8bd54643ec0851f6947d8b53ea844c782"
+
+[[files]]
+file = "config/spark/config.json"
+hash = "230ef74f58b4ebfb809cc474e881be3462ede61d56a86437e935b4a3a1ac99f3"
+
+[[files]]
+file = "config/tectonic.json"
+hash = "4b64d296b2caf287fe03067eb7a17fec10ba08aa1f17a6563bfba17012e3adce"
+
+[[files]]
+file = "kubejs/assets/actuallyadditions/lang/en_us.json"
+hash = "8c85d08a2a3fc698bf0069749d87c8fb881b577b7ac9b615f6f2c9fce0e4cb0f"
 
 [[files]]
 file = "kubejs/assets/custommachinery/models/machine/clay_kiln.json"
@@ -49,65 +169,2748 @@ file = "kubejs/assets/custommachinery/models/machine/clay_kiln_item.json"
 hash = "e313cf7c14558f5ac9f842ec6fed43282e184a28ebb1e459cf8d9a189a84ca76"
 
 [[files]]
-file = "kubejs/assets/emi/recipe/filters/hide_automated_shaped_crafting.json"
-hash = "9175a46a6718567e60498abb4478541afd6b8cf2b3d65aede15d24212a171d65"
+file = "kubejs/assets/custommachinery/models/machine/rain_barrel.json"
+hash = "ca909015adbbde9f7469954e24a42d4d12b2a95b6a90d69efc7d351f39bdbaa6"
+
+[[files]]
+file = "kubejs/assets/custommachinery/models/machine/rain_barrel_item.json"
+hash = "87915256ecf68b0347af0a53d5313939a405e56062505f440758755035a1e6f3"
+
+[[files]]
+file = "kubejs/assets/custommachinery/models/machine/stone_age_well.json"
+hash = "5111db5e81ada50541a79295b3d161474513c5cfee842d8c04b5cc6823d7d569"
+
+[[files]]
+file = "kubejs/assets/custommachinery/models/machine/stone_age_well_item.json"
+hash = "58a9c07874afead3f2a5540225f04fd110abdd39e9ae1217313cb76fec34469b"
+
+[[files]]
+file = "kubejs/assets/custommachinery/models/machine/stone_furnace.json"
+hash = "c603d556fa82eca6125da1af34537664153c9bb9d17cfc84abd1b00c54bbe8c4"
+
+[[files]]
+file = "kubejs/assets/custommachinery/models/machine/stone_furnace_item.json"
+hash = "cacd6c8529578e22ebb29fbc567c30bed19da53d7b2deb587e58bf9858fd01a3"
+
+[[files]]
+file = "kubejs/assets/dysoncubeproject/lang/en_us.json"
+hash = "b2f26b15ab8b80e2eec28e8d25ade4a85edb1f4511583a5211b5e351a2913b82"
+
+[[files]]
+file = "kubejs/assets/extended_industrialization/blockstates/t_iv_tesla_receiver_hatch.json"
+hash = "a2a50efc08f81ffe6c92ee8d50b5339528089245b92c1ae3e53480bb4fd49051"
+
+[[files]]
+file = "kubejs/assets/extended_industrialization/blockstates/t_v_tesla_receiver_hatch.json"
+hash = "ef37114cd0ed7dfb5fa82f57c71d34e5b374d901f5a28e54df0e16847d6adf4b"
+
+[[files]]
+file = "kubejs/assets/extended_industrialization/blockstates/t_vi_tesla_receiver_hatch.json"
+hash = "21a9f561902efa422c34f223c258bc4669cca158516a51faddfcde6ff1152e43"
+
+[[files]]
+file = "kubejs/assets/extended_industrialization/blockstates/t_vii_tesla_receiver_hatch.json"
+hash = "cc99a72465529f8969949ae650eb8f4e5a9489707c5b090912e48b834f0e28f3"
+
+[[files]]
+file = "kubejs/assets/extended_industrialization/blockstates/t_viii_tesla_receiver_hatch.json"
+hash = "ec5931dd0435b295adc81e0744a3a2be180bfa548ddb8f1929417d29ada71f63"
+
+[[files]]
+file = "kubejs/assets/extended_industrialization/models/block/t_iv_tesla_receiver_hatch.json"
+hash = "6b9a480441ecf09d848d08028f12179df48846716a2043e1f149a6f594b5513a"
+
+[[files]]
+file = "kubejs/assets/extended_industrialization/models/block/t_v_tesla_receiver_hatch.json"
+hash = "61774a6399f5492db19b7deb6e6769c9085a41b0acc07c607039e31082a1f327"
+
+[[files]]
+file = "kubejs/assets/extended_industrialization/models/block/t_vi_tesla_receiver_hatch.json"
+hash = "6ff6d8171ef7ad94880201eec53864b65fe2b93bda6b1662f5f9afc6dbb705bd"
+
+[[files]]
+file = "kubejs/assets/extended_industrialization/models/block/t_vii_tesla_receiver_hatch.json"
+hash = "62c4003ac75b1018e1f01a2294ef62ccb53b65a23e86fa54d4a9f466dc66ccc0"
+
+[[files]]
+file = "kubejs/assets/extended_industrialization/models/block/t_viii_tesla_receiver_hatch.json"
+hash = "c053c8eafb054a8b8e558c7d85d7b94ed1660c57b15654513247aec4765f282f"
+
+[[files]]
+file = "kubejs/assets/extended_industrialization/models/item/t_iv_tesla_receiver_hatch.json"
+hash = "e36c4c702c43667518f2cd4078c774529dc49aa91e143264522df608a121c22f"
+
+[[files]]
+file = "kubejs/assets/extended_industrialization/models/item/t_v_tesla_receiver_hatch.json"
+hash = "5c8637301d26d0eb1e924f2aef5e0d36f0ebda23c247f4d7e88e1e71d78017a1"
+
+[[files]]
+file = "kubejs/assets/extended_industrialization/models/item/t_vi_tesla_receiver_hatch.json"
+hash = "cd0325961ef616d4e4e8bf3320ca0490bba988f4174b32e536f9dbcf77aeba04"
+
+[[files]]
+file = "kubejs/assets/extended_industrialization/models/item/t_vii_tesla_receiver_hatch.json"
+hash = "aa7f9de8120e88f392f74edd903717d9cf613f55a56ac28d010003cfb0172cb1"
+
+[[files]]
+file = "kubejs/assets/extended_industrialization/models/item/t_viii_tesla_receiver_hatch.json"
+hash = "6af5c67f99e196e3813ce426f4ef9e945595b39ec37be3bc63e1515d2765b99a"
+
+[[files]]
+file = "kubejs/assets/immersiveengineering/lang/en_us.json"
+hash = "06c145eeeeaadb74a46b7ec249586a53b349e22fa68c6ee9fce86091b6d8799b"
+
+[[files]]
+file = "kubejs/assets/industrialization_overdrive/lang/en_us.json"
+hash = "0415affb019dee8bf9e394d56429cef4c6bcd8cfd7e7af22c99f93676f74e38a"
+
+[[files]]
+file = "kubejs/assets/kubejs/lang/en_us.json"
+hash = "c55235614d4d85f800a15ae8479a02e421a134e332c4c5607879dea09548e5e4"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/stone_age_well.json"
+hash = "154db9c971b9fa83d856261e1ba998662cf2aaf0abd790b19890246cba864fc1"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/unfired_clay_kiln.json"
 hash = "b889c002bae808f8c43bafec09f0325a390fdc7ec6194c5e8c3a3d892f6890cf"
 
 [[files]]
+file = "kubejs/assets/kubejs/ponder/stone_age_well.nbt"
+hash = "e94fee83b0bf51d59ea65e90a771426fa2113b5d75c3d346f2a4b0ed9eaf0151"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/glass_small_dust.png"
+hash = "155332862218e5d07ce9bd6c8cf651d6ea2c7b538155647c774e3b7b06cfb1f2"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/mortar.png"
+hash = "1368fcb9e524daab70ad629eaf911e0383e69f12485dc48f5e8a961850cbf7c3"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/quicklime.png"
+hash = "ffaf0c35933f3191f937d1ec709f37cc52860954a00454b2735efadbb826497e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/slaked_lime.png"
+hash = "4fbc9b7bf17c9a6a5b12a31bf42a1f757321fb2749cff63cdd6f58b8413adc1a"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/stone_brick.png"
+hash = "6c459f474eb5d3eb0942692341cb2e72c882c372e456f0e6115c3fa293c054b8"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/unfired_brick.png"
+hash = "000f5e0ca591f06584ba93e6d63c442413414cbd080dec5b928391162db0563c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/unfired_fire_brick.png"
+hash = "6bb3e6bd06a121cdd3e1d30e7d0a4e219cf9786ef5c1bc5860638b1f9fe3a1ac"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/unfired_fire_clay_brick.png"
+hash = "385216555b92ed30c2bfe9a3c5273494df512d99433505ff5c4e127e096b41e1"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/unfired_nether_brick.png"
+hash = "ba5c16d3babfd7685e2f985020670d227aca6ef0add05bcc6d3fb94948d2849c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/unfired_stone_brick.png"
+hash = "a3713301bec9f98162bfc1f28df9aa391a3f142efaa12874fe228722077f17e9"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/wood_ash.png"
+hash = "1ca8cfd0b274b075a343df5d48e564471908c9d38aeb85af6cc74c1ad728d269"
+
+[[files]]
+file = "kubejs/assets/mekanism/lang/en_us.json"
+hash = "86cbcdcce90499a276f49e419f5cb0a39d83d82ce707d50672ee7989fcdc6d2a"
+
+[[files]]
+file = "kubejs/assets/mekanismgenerators/lang/en_us.json"
+hash = "dce413b7a024d4ae5be26d35e67b3d07f141ead960eeb49c4784f9e1240d8379"
+
+[[files]]
+file = "kubejs/assets/mi_tweaks/blockstates/primitive_coke_oven.json"
+hash = "a8f188e16ef6f36c188a77cd1f8960d73d0af2129529dc02e7b3b5e7de012548"
+
+[[files]]
+file = "kubejs/assets/mi_tweaks/lang/en_us.json"
+hash = "6a03cb4465f231a757ee33c0e8def6898da524569d81dbce21e3689210a30075"
+
+[[files]]
+file = "kubejs/assets/mi_tweaks/models/block/primitive_coke_oven.json"
+hash = "985330fcd9cb510ba62b9154f40bdcba58770dd8a2af25ded7bff6dbe99a8897"
+
+[[files]]
+file = "kubejs/assets/mi_tweaks/models/item/primitive_coke_oven.json"
+hash = "22fbacd55f9cb5fdb34a607d5b3f6cef0fbfb0eb81b056fc19a32f46b4986505"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/blockstates/chalcopyrite_ore.json"
+hash = "ee14666ba321f2f7ca91ad2c519fc6c1786e79b5650604fbfecd836282eb5277"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/blockstates/deepslate_beryl_ore.json"
+hash = "ce59550bd9fb03a01bf99ec43b421cd9a45161f314cdab65a8ad8879da3e1d88"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/blockstates/deepslate_chalcopyrite_ore.json"
+hash = "04ffe5272996d922ff69b2413a9942b499e4400f593c525a70514cc4b8aaf9c3"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/blockstates/deepslate_graphite_ore.json"
+hash = "d76f22f7f820ff43281e7a872c2b90a7c8398573e0f1523deba749d3e9cdb0a9"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/blockstates/deepslate_magnetite_ore.json"
+hash = "f090ec23427ab1b0408258ff8a37339be453fd84eadee55afd4eca101b54eb3c"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/blockstates/deepslate_pentlandite_ore.json"
+hash = "0e0a2d49a4e944e667bca2cfeaae6abc047a16625351f2a2cf1916301b382065"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/blockstates/deepslate_pyrite_ore.json"
+hash = "e2b24c9d27daef8702b654ddf0b5837feb833feb9491e65815e881c601b2d033"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/blockstates/ev_t_iv_transformer.json"
+hash = "2eb16ee3f49fee84f22b2319fde2f9a3b2e75a4fd9131c315b0ba488e612957a"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/blockstates/graphite_ore.json"
+hash = "1fd0fcb2c6b5996af40dac5e8846d9e4e7fe46932525c78392be30509a5ef79b"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/blockstates/gypsum_ore.json"
+hash = "e4e6dcc7f50645893ef5bdb6e220ced5ad4dc9f1d500f53c8af50b7bd70589cb"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/blockstates/magnetite_ore.json"
+hash = "c504abab9030feed370f1e556f99919d368dd61206cbf77de8b50e04c7dc1e21"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/blockstates/netherrack_barite_ore.json"
+hash = "8d9767dce90f2f1bfd17f50cabead25238aa1d9f81a57156e53f52b6cd1d3c97"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/blockstates/netherrack_cobaltite_ore.json"
+hash = "eb47e6782179f38cf5ca414b5951cd39dd01723fdb2e919f0f0f40dea38c4136"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/blockstates/netherrack_pyrite_ore.json"
+hash = "645952093608112c0051c7d0001024bed064abdaf14312349a609f5981968c4f"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/blockstates/netherrack_realgar_ore.json"
+hash = "aa7ecd2a0399cdc95561508ef8297d7c84cc73c904f89c92930814d6ff3ecb2b"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/blockstates/nichrome_block.json"
+hash = "c3bbd01c73ce673478e13a343791aa0d6a049f03f77d5f87f635f7bbb57d23a1"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/blockstates/nichrome_coil.json"
+hash = "c724e7499d49761a0be57aea9d3953153017541295879e0d0e56f05fe177cc83"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/blockstates/pentlandite_ore.json"
+hash = "4e230180463812f5eb0cb91b84fb50cea9e491e9dd39bd498ad70e9b511030c2"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/blockstates/potash_ore.json"
+hash = "865ccd17cadd7e29e0d83ac1be804a2c1b3b3e1ab1f00dc07e2eb24c48a28b7e"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/blockstates/pyrite_ore.json"
+hash = "227951ed20733687d6ea2a0cd47ecf2ef73413e64e03e718ee09a2c9f091d3cf"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/blockstates/pyrolusite_ore.json"
+hash = "b9f359745107c87924c43627a859a1f0bab2db40950af71a039a19f714cd08b0"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/blockstates/superconductor_t_vii_transformer.json"
+hash = "4830b2d102f3452bb8e8f313616e87cacc12d60ae2cb1084ab1112fa96280055"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/blockstates/superconductor_t_viii_transformer.json"
+hash = "7198d4436b281cbd57c4ef57e7a0a4495e1f85fe0698bd58f69732dad90b583f"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/blockstates/t_iv_energy_input_hatch.json"
+hash = "a1a0383101e7e1dd3a6e2c379d31171f549ffeeee9d3487b4052908a79f94a54"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/blockstates/t_iv_energy_output_hatch.json"
+hash = "6a64c60ee937fc8e5d9a1e5e55cbeb7a136b4d0e79c5681904423aa3c96de1cb"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/blockstates/t_iv_ev_transformer.json"
+hash = "ba452c7acbb764939b843563582db4c26cb91dac5769f2c38cc88f7f833956a2"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/blockstates/t_iv_machine_hull.json"
+hash = "aa09e3cfff46203704f75e57dfb95a6cc181d67e1b1078753bd73009870c8339"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/blockstates/t_iv_storage_unit.json"
+hash = "22d9ac5324a4db47b64093352e97aba124f89903d5b7d5993e50232904db1998"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/blockstates/t_iv_t_v_transformer.json"
+hash = "0beb3f5ecb1fe6a0b00be26ad52345008960607004728a954ff884c5f9f4dada"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/blockstates/t_v_energy_input_hatch.json"
+hash = "4d2369b13571f1238be567fd80023385bac035e1c3b7351d13267ab1d89cf105"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/blockstates/t_v_energy_output_hatch.json"
+hash = "6ad67beaa72c750cbe18fb4649ff85474e6f313eb80135bd1512b12cf204dc3c"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/blockstates/t_v_machine_hull.json"
+hash = "0c31d13336473988fc08a37c4c83e023bcf23e0d4a322fc4487dad6ac3e6a7c0"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/blockstates/t_v_storage_unit.json"
+hash = "5bf6770b790290a348d71f7bd5c7e3c85ba03eb46284c8aa5d6e4d52893e004e"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/blockstates/t_v_t_iv_transformer.json"
+hash = "60e9838c63763e8ac3675656fe986f3b59d541d75b14c5b753be35eb55d1f1db"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/blockstates/t_v_t_vi_transformer.json"
+hash = "295e607d4b2d4148d35bf0c262cb3513a12b65638f5476715980ee4f848143ca"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/blockstates/t_vi_energy_input_hatch.json"
+hash = "4adcec32f3b3730714c86668723e807a3393c1201b5e399ec9e4fb3af7d16f8a"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/blockstates/t_vi_energy_output_hatch.json"
+hash = "c782e15a1c077cef77dbfbcf8c42c492e2617573bcdfdb7e8040f6961bf9c3ab"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/blockstates/t_vi_machine_hull.json"
+hash = "0dd4d986122ceaf534ae210ebf9583d75940e1d17a120fcb3ff6b14148f95aaf"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/blockstates/t_vi_storage_unit.json"
+hash = "59223f7072ab5a16219bae734f5fe7a0bb6c9ae211ec42383db6dd4ee70cf7eb"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/blockstates/t_vi_t_v_transformer.json"
+hash = "0931ded5a484b1260bcbb6845436c7165d3be2094fac105e27c28b8a4a4c49ce"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/blockstates/t_vi_t_vii_transformer.json"
+hash = "ce4dd8f0d88b113e72fb1111bd6a4581bb649ea37e46a88f0775ffc79a1e5f2e"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/blockstates/t_vii_energy_input_hatch.json"
+hash = "143f7f993382d33da2cd8a41404bb869ed06549e93ea98a345f8c93b3f51da07"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/blockstates/t_vii_energy_output_hatch.json"
+hash = "99c9ab28fcb49e27580ee58f7d98808daaa26ad6ccb67546349bc2fb1f5d4fe6"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/blockstates/t_vii_machine_hull.json"
+hash = "c932a9c45ff4b150c5cd07cd178a70a8d52a6f7d8cacf77c1a8e5240725d446f"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/blockstates/t_vii_storage_unit.json"
+hash = "5c0066994b5d429db30ef6eee80000a3b3f0d47fc961c14df57443eb8d070892"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/blockstates/t_vii_superconductor_transformer.json"
+hash = "c72ef069fe97a7a4f6271f7b49c6be4cfba6b814ba0505d69e87a7b92d4fdb29"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/blockstates/t_vii_t_vi_transformer.json"
+hash = "bd17e8144f826d3b95754a67dedfff744b68e39fc347c9dce5c1dce89a43cd84"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/blockstates/t_viii_energy_input_hatch.json"
+hash = "c602f3f4b6138e9906079deb674c5b99c03c4029688166ff854569f76077da07"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/blockstates/t_viii_energy_output_hatch.json"
+hash = "0798a086bd706a46812f9b61a7f184ed68a38bebaea272fb54f7eda01a2e66b7"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/blockstates/t_viii_machine_hull.json"
+hash = "9c15ac3f9a02c3573500542e7eeb87fcd0db5d2f031117fe209346b4ba7ad4ed"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/blockstates/t_viii_storage_unit.json"
+hash = "936cdd297340feba81c0027ea0c35bf7ca0ec6e42c9201e3ea076bfb42ecfa39"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/blockstates/t_viii_superconductor_transformer.json"
+hash = "8e01639634de7224874140debba51dfb564b582769cba8a4a0d611001d7ab8f9"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/blockstates/tungsten_coil.json"
+hash = "a61ca9aed2814fce6fb0f8519cc0203169f29b479735ba50b2d1d3f856f0829a"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/blockstates/vanadinite_ore.json"
+hash = "9943a53441a81e923d3641537a8cfab05aaeb3d4b86dc051208f3c7b20492c53"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/lang/en_us.json"
+hash = "769013241c53a268212fd4dbe15d8180b29a659337ecd2e9284a8e134605b6ee"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/block/chalcopyrite_ore.json"
+hash = "3837db7c03b208d9810d98a410b10ba64bb774c78ce874567ee29b1658e8b592"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/block/deepslate_beryl_ore.json"
+hash = "9879a6fb29d76310640a5759eeb7a30fff91513f20008184e191cc09328e2a56"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/block/deepslate_chalcopyrite_ore.json"
+hash = "bb221dac65e117d6017b974f7fef977f6f0bf9dcaf1d47298093e37ba6f5bf7f"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/block/deepslate_graphite_ore.json"
+hash = "3362f1a5001bfceb6671c8cb48eb17b946ff18aeb3ff5c3468119f4e8acaeb7f"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/block/deepslate_magnetite_ore.json"
+hash = "ac9b6678b3b727e55ec48a1137133c2c78552b723723f811b72105db2aaecb13"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/block/deepslate_pentlandite_ore.json"
+hash = "a284d39ba05db0cdcc5eb04236adba6e8fd895faf997304fb453424cc9788bd0"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/block/deepslate_pyrite_ore.json"
+hash = "7f82f63949915f36f8a02a0fbd9c738c9a15a485ba5339b45331042239f81c19"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/block/ev_t_iv_transformer.json"
+hash = "5ddc5c313a7a236e0d312dfc9551a635ae85fb905544318522f5260474b493aa"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/block/graphite_ore.json"
+hash = "3b55be6319b7a3161ccbe5b5725efd5f529f5671295c93c06fd6f7d1b59ff0df"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/block/gypsum_ore.json"
+hash = "f3fe4482e4640c16e9b3890928d24a640b8f38e13e9932651b42cc3d7934a6bb"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/block/magnetite_ore.json"
+hash = "b1eed2d99b74e0fbea77227528b27df4076043fbedcaa0a48dfce7f88c58bc11"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/block/netherrack_barite_ore.json"
+hash = "cad57c8e6d7b72f64a082037209e68545abd4b79874c7ec48f65df7221c5779c"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/block/netherrack_cobaltite_ore.json"
+hash = "0ee6a723060dd00d9b72f691749dd13775df80e53426e2ee9e57cbe7f0042db9"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/block/netherrack_pyrite_ore.json"
+hash = "4ccd1f6350a53e05c30875e48f0ef03127c93b4917ee85b04d87596a3e9485e4"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/block/netherrack_realgar_ore.json"
+hash = "4c2dde5dc7a18e6ac2e45085e234424acec9b2b49b5443441ccf1d205d22adf6"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/block/nichrome_block.json"
+hash = "0c5b119fe364d236361d8a92b904324993977868f5d478f32e3e65474a319da4"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/block/nichrome_coil.json"
+hash = "41b5ebc8db30043f1c6078bd1a723f315931977733a0769ae6141dcc99a7a78c"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/block/pentlandite_ore.json"
+hash = "e6f4335d5f2bd6b1c140f30ffba6c95c322d29a56ebccfd494ac587f88777ef9"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/block/potash_ore.json"
+hash = "76da3780e82431b2e0c6db5e144dfb2bdb865f8caf8da899d6e6e51041dd81b7"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/block/pyrite_ore.json"
+hash = "b3d019a91641671398c81063c2a920b80a231b6b16ccdf064dee530756265247"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/block/pyrolusite_ore.json"
+hash = "954f84778e6d52498cb9f4260075b7d7412e50d8e56004b56d7e30e1dc5a96eb"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/block/superconductor_t_vii_transformer.json"
+hash = "bc3972bc69169b0549adf883057a817a9de18ea44666dee100fa002da1ff11c1"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/block/superconductor_t_viii_transformer.json"
+hash = "a171c1a502ab2f2181f186caa82c55225f22d8f0d1841880cebdc59978f8b8e6"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/block/t_iv_energy_input_hatch.json"
+hash = "b80115b88f05b130367bf1381c9dd8a43f1084ef79d191b64ee399dc9a46c443"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/block/t_iv_energy_output_hatch.json"
+hash = "33f1ad330e0ef0294d3d2407f2a8b968d41452ecfbc9bef576ae71d9225ea0d7"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/block/t_iv_ev_transformer.json"
+hash = "3cf6fc16b82f265456b049f3bf756a64ecf089dfe353173ec6650e02d1f591fe"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/block/t_iv_machine_hull.json"
+hash = "55ef6ca998bc377157b5558c50cf4aa7ac155a55f6d6f40f014a990dd4fe212e"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/block/t_iv_storage_unit.json"
+hash = "d659f335c593e3bf0791c3a8d6f9abb489f6b87a3b7e626c5513961d8c04d7d5"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/block/t_iv_t_v_transformer.json"
+hash = "5f54010276e1e4edfbfdc4a9e88c8ad5d12147132bea4561084a6a2fd076927d"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/block/t_v_energy_input_hatch.json"
+hash = "91af9578a818d0f0e8c4247fccd81d664fa5919ce2397984fe54b1a116f0bee6"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/block/t_v_energy_output_hatch.json"
+hash = "5f271952af7ca1b2b997d2d928ac1bb494763bf774d566cede547d50daade7b1"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/block/t_v_machine_hull.json"
+hash = "d557c1906b161515e42c31ad3c4a758090f2577c08a2c20a50406a708197d471"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/block/t_v_storage_unit.json"
+hash = "5c949c3a3be9705f02b701521afe4fb58fe50c748c7fffb0049e98372c8bf357"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/block/t_v_t_iv_transformer.json"
+hash = "2878ef03f61c2b90a5fe898bdf54409370610c13b3417e17810fee02c04f543d"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/block/t_v_t_vi_transformer.json"
+hash = "375e3fc8b8633b35dede78cd283255b8b8a91463b993780de29156e24b518cf8"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/block/t_vi_energy_input_hatch.json"
+hash = "1c5386ee32da18628290a6c7089b00545f0d9ad850b6e3577a5772df0e17bb60"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/block/t_vi_energy_output_hatch.json"
+hash = "7f6653bda3f87d59ae48b3a6d1cbf1ddbdf45e318756c9c56be702c2db360ffc"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/block/t_vi_machine_hull.json"
+hash = "74fb6af64d0f3f6e1f01abf6bc5864f1f51df066a00fe0d5e1183ab72aefbaa6"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/block/t_vi_storage_unit.json"
+hash = "b6a4d7976516218e875a60fc3e559a3d26bd64842a908ee7f655ae789da58dd8"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/block/t_vi_t_v_transformer.json"
+hash = "077c184299e563c253f7e8ab6d361625786214db3a64603f27a7fd807d0742b0"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/block/t_vi_t_vii_transformer.json"
+hash = "6bc1b5ec76575922ae7a2845050ea089ce12f2d62a387b1a37db2e914f25798a"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/block/t_vii_energy_input_hatch.json"
+hash = "79936ffb955a32bf0c551b7b80161a019b133e73ed518eeae7a321a26730b60f"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/block/t_vii_energy_output_hatch.json"
+hash = "34f3585f0a51ff65440bc7f974238257c5822b9631f63833bf81716141aa43cd"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/block/t_vii_machine_hull.json"
+hash = "14f6b390724345d50e442ff5156f2692bc66a536149403776c7bfb7439731713"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/block/t_vii_storage_unit.json"
+hash = "5731507b51652f9d75bba9edf59d72b549b1e1dedeceb62066842c5becfa7304"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/block/t_vii_superconductor_transformer.json"
+hash = "30a34f39fb6991714c4799fc8b859617a26dc3c3592b315efe97e42e0e9850cb"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/block/t_vii_t_vi_transformer.json"
+hash = "8e2a94945f7309b8a0d2b5bc543209ca4ead6ed0dbc8ebbba7717eedfe18d2d0"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/block/t_viii_energy_input_hatch.json"
+hash = "16e0b9939493c03b916b29ed46d8d70aebb4f2d8666bb3f828ab1d61714139d2"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/block/t_viii_energy_output_hatch.json"
+hash = "837caf9f3452d0f3c9cd204824a307bda513043a33a659f6b4c4b4108dd3326c"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/block/t_viii_machine_hull.json"
+hash = "c7a10c6034679240f090c450f55568a7ccf997aa25ca045d7aef77ba7ad43588"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/block/t_viii_storage_unit.json"
+hash = "817044728687317c8c352da34ed4ee681e85e249322afe66ac1272e6f7f265b4"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/block/t_viii_superconductor_transformer.json"
+hash = "c5cbbd0efe81c5a3b1b4473962d3974804344aaeccd0620644ec09997543c190"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/block/tungsten_coil.json"
+hash = "28945f9458083b83313e0d86260942504f7a8cc3425670041c30352580915d42"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/block/vanadinite_ore.json"
+hash = "e84bd163c93254a9e2563075a3871ffa2d92176db0a80673bfcb8cc6f6a4366d"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/chalcopyrite_ore.json"
+hash = "b7d9ad631df38bbf6ff96c17def06873acb540b37907f2f0629cb34fe7a6b69e"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/deepslate_beryl_ore.json"
+hash = "117254c23e17e28a7d73d5afb52e1968ef3f3f5e3b2796a1aec45cc581b2367c"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/deepslate_chalcopyrite_ore.json"
+hash = "a508e9134d888743d96c89a25fbd8a3496ee34f118ebb0450a28b74bc7060218"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/deepslate_graphite_ore.json"
+hash = "fcfc5459600500972d56d456939832c794ff719a2e8b3b6153f91f060697d795"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/deepslate_magnetite_ore.json"
+hash = "b5104277b1b867b1bc689deba9343e28f240c6c1f15bca02e55f4d69b030fbb2"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/deepslate_pentlandite_ore.json"
+hash = "e496559ce0c321258347634676047be6aadbb44db38076aa8d9b0e86dbd0fb9e"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/deepslate_pyrite_ore.json"
+hash = "40c165e5024ca683da18b583fcee9e1619d86d0e13f13944fb40c41d6b5ce1bf"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/ev_t_iv_transformer.json"
+hash = "af36f4b60ba44529cdfce93a92c3170e3e6d697416381bafafe06bc4110f7d2f"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/glass_dust.json"
+hash = "5603f214118f0e57bd991dfacea790bc7642e32bc7598adcbade1cc844784d26"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/glass_tiny_dust.json"
+hash = "6936432fd5b07f6353efead1b393277499fc073b657110f05c5664171ac179a7"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/graphite_ore.json"
+hash = "43e4ff92928855c9bbd211de1aea15864a8e5cb9ca6368617da2f5f9c1fea05e"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/gypsum_ore.json"
+hash = "979ec41faf2ae05cfbcd293457b755ba54826ac0af07dd4e97aeca58ac0bc19b"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/limestone_dust.json"
+hash = "75c5bfd4d06b244f7f86585953821f91bb07f61ea18d38e5fc733843cf309cf8"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/limestone_tiny_dust.json"
+hash = "2c749dfb83010b67af24c1342064d65670aca9e53bb1b44b5764c26512ba7a61"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/magnetite_ore.json"
+hash = "d904bee431086698c6bbaedfbcb7d3546466f9de08ede2da73ff359cd7283611"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/netherrack_barite_ore.json"
+hash = "618d1c8303cd21f8a3fb5de60d473d9a791bfc811940f81fe28956abbd17b122"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/netherrack_cobaltite_ore.json"
+hash = "e3958484b1e7096897c1ed5a8ec11e9448c349b9c23af9e7d8d074e87b4910c7"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/netherrack_pyrite_ore.json"
+hash = "69fff59924d25167f5761127683cc82d511a48244fa68fc0be2022d12957280f"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/netherrack_realgar_ore.json"
+hash = "1fb0d33e4d3f0e7df93f31c5a84afd8d84dc340abd530a13902680f7dc891b21"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/nichrome_block.json"
+hash = "e775e66aa2ea980c8f87c20c71f07b3525bcfce43e460e34a69aa6401fd17177"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/nichrome_cable.json"
+hash = "d483f97b380d842efd768cee20f2e8c11dbbca7dfbb2a645c2030a3edb610447"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/nichrome_coil.json"
+hash = "3fded5e579330ca5295d7855ab53fa01d2dff2bc0420df4387fd091cf6666462"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/nichrome_double_ingot.json"
+hash = "9a10ad06baf82df438ab61ee60734b4b12e60a3965547d334884bbfb9e605bb9"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/nichrome_dust.json"
+hash = "2c46e0af9022b527189564f875f45356fe593d1478c1d272a39893723d01ad5f"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/nichrome_ingot.json"
+hash = "577fdd04eac19dde85916ec71ec8932f15032b4621c37a7d29a15b3db7cee0fd"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/nichrome_nugget.json"
+hash = "ed82513e99e070398f3950edc42f6bd06eca4432fb87836375f9538f17d993c6"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/nichrome_plate.json"
+hash = "bf90fdd5bfc7a8b2f709f07fe03b37db8b5354f2e0e62d8c2d0b4368ea4bf5f1"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/nichrome_tiny_dust.json"
+hash = "781454f7c35b8d80ba63e7b4c578a6d82e74a40920611189f763479817f826ab"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/nichrome_wire.json"
+hash = "01d7ea91f8f917e4c3106a8dca290adcd9fd371f0495cc453eb2047c69c1f83f"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/pentlandite_ore.json"
+hash = "d789cd72ea239d1c48cacd5b0b3e607fdb7276a4b25864947aa2b4728400fe2d"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/potash_ore.json"
+hash = "3fd265297b7b1af18f916b905bfa2dcb60b9def2b9bcdf0d9c57e77ad99be494"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/pyrite_ore.json"
+hash = "b4090efc3e16510587a5dcb5e4a07d6a0b5061f435674074fc69120ba01c2971"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/pyrolusite_ore.json"
+hash = "10cbf460482996b6796442207a0af724f09f13280da66312524e52c3396dd881"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/raw_ancient_debris.json"
+hash = "104b9671be7498d0a785e6fec63e6f38fc7547b45ed1bfa5172c71f3a2065a02"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/raw_autunite.json"
+hash = "0059111e9013e55334c5ab09920f26d10b2e866996b6425f3c15c5dfb3b70f39"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/raw_azurite.json"
+hash = "ce93636cf01b463e8aed41163cf248395e1523a035710e35b0f2a91284441e8c"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/raw_barite.json"
+hash = "8358f6b855af72580a1429dc1cd6f9cf0364301952acdca675825c9aba8ea8a2"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/raw_bauxite.json"
+hash = "ab454b0df005646a065e12b8d76fbc6200809e211f3d82506fc355da4f818c13"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/raw_beryl.json"
+hash = "e1de0d4352f2cd5fd5a17838e31434a259714178c4d5a2442aa5c8237e5d0b67"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/raw_cassiterite.json"
+hash = "48872a5d0570945636ce12d653edb405c5775e6a386d5e07b884b07bd891628e"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/raw_chalcopyrite.json"
+hash = "7455f3ef9d6737cadfca3a851b57baf78ed551d98c856ba29e1daa173fcd8b01"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/raw_cobaltite.json"
+hash = "22e1b8b9a6982ca192635cc6f5456bcc6b4a0c1930b1f4a78a1873bc14813517"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/raw_galena.json"
+hash = "b9df7d5a03d65a29ad7b9e960a4731f415e23df4b81916d9735530a33c7cc514"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/raw_gypsum.json"
+hash = "353cfbd8e90f1998e35ec7cc4d1cc3a83180718c807363a4377f6dae16692b37"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/raw_hematite.json"
+hash = "de262a141fbf07b1be2c890ed2e343d52fa6ce536095a6c7de85d118b33974ee"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/raw_limonite.json"
+hash = "2fa7a1b11da618dbcab31a9e3a048e4e2418912f4ed0af38b476a0ce8ac3b638"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/raw_magnetite.json"
+hash = "a4863f12178113654888c17767e3b95f50f91ab33167aecbfe164ca58746c5b9"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/raw_malachite.json"
+hash = "b3b61af3b52f3f24292f74a30b8aae55fcd816d5df6aa11daec3a6e2c787c877"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/raw_nether_gold.json"
+hash = "bdad2434bb02e5957558a1a4b26f6f43dba8a0fdc6b4cfe748368f2a8f86b490"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/raw_pentlandite.json"
+hash = "64533fde48c596f1496fc060d6438c1e20354cf6f130f59413e5161280e6b928"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/raw_potash.json"
+hash = "df4102a5fee6a14f7f4d436afab814bcfb65c6e4ca51d598f407e360f8d1ce79"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/raw_pyrite.json"
+hash = "ce153cee8a7790058640c1340d8ffc76194b78633ec25ab8e03064bd613fb58a"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/raw_pyrolusite.json"
+hash = "152775f710048713f69611b39e636bc944a278571d840d3673e3678177c0c79e"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/raw_realgar.json"
+hash = "d3830498f8cd4ce91794623ca928562d5d1e2fb3422971f458855a84e3999fbb"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/raw_sphalerite.json"
+hash = "6086e93f5d24e1bea36cfc7219b2ae48a8140ed3a189f7178e31fc33884e18c3"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/raw_stibnite.json"
+hash = "499557a4909ae0cfac9dc8fe1729285cef914ab7fa38361a4b140df1e96ba71c"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/raw_teallite.json"
+hash = "f28209e9c4d2000af5416d43566e6123bd9e363680bfe3803d280beaff43c63d"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/raw_vanadinite.json"
+hash = "a597b407f30f43b02a140285e45fc9f54f90bd8c0b535c203f2deb6675ba7205"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/silica_dust.json"
+hash = "50e8335750d79b3db49f1e66bb792f6743112ad4a673f77d6c99e0cac8011040"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/silica_tiny_dust.json"
+hash = "ec4804c152df05fb6197e67ac58dd59c98da2ab0da910b60022b6b57515535af"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/superconductor_t_vii_transformer.json"
+hash = "4e0be1d0174bfb1e80ff7dc762ed52cf920fc0be29fa2be960a96c253c393cd9"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/superconductor_t_viii_transformer.json"
+hash = "d12e7f1e83aacf6a9cf18f6b0a0845b634f95ac86b4308401ce8bed327dc2731"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/t_iv_conductor_cable.json"
+hash = "ffc9154b4178f7591123a0f58a3b73b5f2dce628a43ca9c47cd4cc9f0c09b1a3"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/t_iv_conductor_wire.json"
+hash = "f43e66f23a730cd7cf4c802acbfd1e4363cb6261da8b5f734df2a770c5a8030b"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/t_iv_energy_input_hatch.json"
+hash = "3b2988d82a146e89e112e4dc8b6531241713fd4fd2e6e67d6993f290d3518263"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/t_iv_energy_output_hatch.json"
+hash = "f4d45135358a4ac44bfbe23c0acebdb67079aa04e0f3327c67d75524f0b8f72d"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/t_iv_ev_transformer.json"
+hash = "0be36e0d967d8cf56033a5f66a346814006e3b23bff2a04e5c8257fc24249f24"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/t_iv_machine_hull.json"
+hash = "e8c3a1726870013438fa4cbf9a1db87591175a34648d72037de3e59eedb17da3"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/t_iv_storage_unit.json"
+hash = "8d44bea8f28cff5be7368fa6926a26d2e76ad8e59e26254eaa37680b390b1fc3"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/t_iv_t_v_transformer.json"
+hash = "374f2f0a7ae247a74fc38bd2372b1aeeb93fd738fad301fdc968ea2a365f30c2"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/t_v_conductor_cable.json"
+hash = "ffc9154b4178f7591123a0f58a3b73b5f2dce628a43ca9c47cd4cc9f0c09b1a3"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/t_v_conductor_wire.json"
+hash = "0d1802b15dfe57cfaec68fcbb7e51525e5ffea84890a0add4d92a3ec429fa11a"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/t_v_energy_input_hatch.json"
+hash = "3579e2718db6a71e465b6bc268e9d3a434020a1b84f7af1b27876ad9bd2dd385"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/t_v_energy_output_hatch.json"
+hash = "0e14ff3bf1820c03cf80d6bba9ff1b94380fcbc8afd5af9876a158a34c851bd4"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/t_v_machine_hull.json"
+hash = "923e409c14d50663d738684c1a94a70f383eb276f08053217a398501bc11b30c"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/t_v_storage_unit.json"
+hash = "cd0e53491af78a60bf15f0264910624875f30b26878da64012a1e2f576020aaa"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/t_v_t_iv_transformer.json"
+hash = "4972b48c19a48da7c61415c8301c490b78b0b95c22f3dd84c962b0ce08aa629f"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/t_v_t_vi_transformer.json"
+hash = "3220965a65eb14274b7dd58706ab8fa064859f5e951127dcfa745035040fdb7e"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/t_vi_conductor_cable.json"
+hash = "ffc9154b4178f7591123a0f58a3b73b5f2dce628a43ca9c47cd4cc9f0c09b1a3"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/t_vi_conductor_wire.json"
+hash = "1f2e7b0fddb203cf7731285f7b4477551a0f230112e1973b5b71a6d08ca709db"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/t_vi_energy_input_hatch.json"
+hash = "e32a2c6bab78b3e3586512e8275bf700b069e251648f64a2ed6170575de8a3cf"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/t_vi_energy_output_hatch.json"
+hash = "d63f373769801a6a9059b8f5cc3efac2e45367c814f9a8d9b6963f4f7aace422"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/t_vi_machine_hull.json"
+hash = "d02370c37bd270dd357e68f7ebbff280e50e147f5e7455ccaa116c40541169f4"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/t_vi_storage_unit.json"
+hash = "f1eeab57fe0739aa33e37b06b6da6c80898ad898498bb4eeea04563c368507a2"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/t_vi_t_v_transformer.json"
+hash = "6a8e91f7d651f8558f4e90cfe183b4fa3251f70949407e96b06df710f29f4659"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/t_vi_t_vii_transformer.json"
+hash = "af79fd83d84184111c334ff27c254889cf40c0cf1560c8d623a0c7a211af4b55"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/t_vii_conductor_cable.json"
+hash = "ffc9154b4178f7591123a0f58a3b73b5f2dce628a43ca9c47cd4cc9f0c09b1a3"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/t_vii_conductor_wire.json"
+hash = "2f09fa495cbba1793adb249c244cfb9445c6daa7d5d99b34b9ddf5756df9d773"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/t_vii_energy_input_hatch.json"
+hash = "13a2db49e427b53cfab5f1e8875f1c0ea26f28ac6109e02cc08b76e8599b49d2"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/t_vii_energy_output_hatch.json"
+hash = "c893303a4c047abc6aa8e10ab4ceb4b13ee740143d65c629c0af62901a28e2de"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/t_vii_machine_hull.json"
+hash = "03f85033069d9c9d32273c3b5aefa197d0fe5aa047b289267a4267ccbdd7bf24"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/t_vii_storage_unit.json"
+hash = "7af5e9d8965a514ead3233f4348edff19d09cb402ace97cbc0cf9cb17cd3413f"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/t_vii_superconductor_transformer.json"
+hash = "4843972c22bf87b98ffa92b6cf9de7d08dbde01b793603db9d78704983e70a16"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/t_vii_t_vi_transformer.json"
+hash = "ba18c6c236154996b4e5fd3190994204360e3aae7c83ab6d21d6e31e835039ba"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/t_viii_conductor_cable.json"
+hash = "ffc9154b4178f7591123a0f58a3b73b5f2dce628a43ca9c47cd4cc9f0c09b1a3"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/t_viii_conductor_wire.json"
+hash = "25b6f89d80e11ca86a15c5d3a514b50b8a13eebb91638676897523519a72d4a1"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/t_viii_energy_input_hatch.json"
+hash = "6f5eafbe384f90d4a7412d4ac7db3403ee3827092d895fafb63807ce654bb19c"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/t_viii_energy_output_hatch.json"
+hash = "6df777f138ea7b58acd5390005162af1655ddef2e54f733dc4aae281f7fb5cd6"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/t_viii_machine_hull.json"
+hash = "b67824433fd396406cd1e000ee2847e4efc7ebf1aa6c0ec3a2bc1805661b8654"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/t_viii_storage_unit.json"
+hash = "3f784d925ec6077e3355857263f9c65a60551d4269cf6ee7723cb93da54f10c3"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/t_viii_superconductor_transformer.json"
+hash = "5068b63bbae41340aa26b931fb9a785b3160926d876e3faeb5fb39ff05b12ea4"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/tungsten_cable.json"
+hash = "d483f97b380d842efd768cee20f2e8c11dbbca7dfbb2a645c2030a3edb610447"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/tungsten_coil.json"
+hash = "29bdd785dd784f41345ed3f59b962925c01730f1eaac8b83325dcdafda601f4b"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/tungsten_wire.json"
+hash = "35506922b4519a1963d6b20880bcf0505fa0012ebd54addf7d8d7074dc8803eb"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/vanadinite_ore.json"
+hash = "20f628edde96b13540073964b16756a52ebe9c8e22bfcac2959a914b8aa376b0"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/wrought_iron_dust.json"
+hash = "32be1a3282c3cc7894df9ec9a7970dc88bf11b711d030b73e755a008c1529938"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/wrought_iron_ingot.json"
+hash = "09ca84d4c1486abb485069493504ec2ebdbceca6961198bb86ced9eefe227cd8"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/item/wrought_iron_tiny_dust.json"
+hash = "48738bc001427008d76be0c641f8176103ba55cea755cd5ae66fc3ce0b838405"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/machine_casing/t_iv.json"
+hash = "c820a3e0031d53ca2c71fce0069beb0638951f57848066e5ae6564fdeb10eefb"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/machine_casing/t_v.json"
+hash = "cbcd25e451b552473c96422c6c79e5ff17906aab287c4129073b55d0c7fa3dcb"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/machine_casing/t_vi.json"
+hash = "19ecd5888198784c590d92e331e1f4bf197abb1ebcb4de6c91653760efcca749"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/machine_casing/t_vii.json"
+hash = "b7d8e95656aa4ffcf31ae4a5a2fea02812b9e93834cd27943ba74468fd98a94f"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/models/machine_casing/t_viii.json"
+hash = "50bbd1f2edb47d759022f94b544e3a182838070755c291e110a0ef1e10b3fd56"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/block/chalcopyrite_ore.png"
+hash = "e5d0d28d25ffef9cde7164bc42280e9842794715900e9f3967ae24fad96f8674"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/block/deepslate_beryl_ore.png"
+hash = "776073d00c8868c448911c7270d2b98f70de36b1ba34209f7743725847c4bdf7"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/block/deepslate_chalcopyrite_ore.png"
+hash = "acd2b16e3e8a43b3f42e466e6b1dd0fdd1469071cdf8404226941959d0327895"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/block/deepslate_graphite_ore.png"
+hash = "ea3cd998ce1132b19b8892e976e5271e61c8bc50abf855055249296a4ac381be"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/block/deepslate_magnetite_ore.png"
+hash = "b8b42ddc3bdf6600c36bc897a4851ef4596b573e3da1bc8a18d59f38c1981ad6"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/block/deepslate_pentlandite_ore.png"
+hash = "3b2b7e1fea21184aec621bc2e1bbe234deff1027ca31ddef90ed9a1c2538d039"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/block/deepslate_pyrite_ore.png"
+hash = "515c16ca1c8c22196e8389358a70c9b1bcb435be9c608afefea6e029a3e1780e"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/block/graphite_ore.png"
+hash = "cdcce8499bcf86a215d4c966be2cb4198082a2e4f6227e34087ed2d0c526652b"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/block/gypsum_ore.png"
+hash = "38bd306193c6e68bb631b13c30ecc78dd4bbb64a4d2439660ff136f3ae54002d"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/block/magnetite_ore.png"
+hash = "84e363612f912e8cb38d5f2ecdd3c9bf7512412f06624d824e83348df4f5350b"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/block/netherrack_barite_ore.png"
+hash = "465229eb8361db208c6c3ebc790af5bc6a0bc1118f23f02d45bacac009284c6c"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/block/netherrack_cobaltite_ore.png"
+hash = "bf5e192e018afdd2f12cb097ed06f3741ef07785f05ab1a4a899679c0b789431"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/block/netherrack_pyrite_ore.png"
+hash = "06822440f7fc3c866db8caecc8d7d950d6062f2fc94b707d2c712c1b380df747"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/block/netherrack_realgar_ore.png"
+hash = "bf78adf28231545952581d1e7cd8e5e1ddc1df52544c2e0194e0173dc10259ab"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/block/nichrome_block.png"
+hash = "4217153bdf36b6c39e26751089fa0ed86a21cb50a9e42690232390f43a17030b"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/block/nichrome_coil_side.png"
+hash = "899b846b1699e1421cecf1de03bec9fbb076d9d51c29eec09b688f14f81fe6b1"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/block/nichrome_coil_top.png"
+hash = "420fb897e3c2e65d87511a3c4b2ac7877059c574a86c1e57fd61c85c34348ce0"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/block/pentlandite_ore.png"
+hash = "6caedb95b01d0a76b8834919b87870f9314500d2233600b266e54d98bba0b001"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/block/potash_ore.png"
+hash = "75770ae9c2742f37016d9d328088662e9bc9749a28cd4e312c66f7914f5f27e2"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/block/pyrite_ore.png"
+hash = "50588564e86f94c403d4bf7b11596a1ca0403114b78a8d523d93183c267cf0c2"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/block/pyrolusite_ore.png"
+hash = "491cc28172f01e13b983a31179e556c77d7393e3622684d86d2348963bb790f3"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/block/t_iv_machine_hull.png"
+hash = "c83f2aae08a5b50998df531d401495518d627b85af14841ce2ee17ce515d673d"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/block/t_v_machine_hull.png"
+hash = "0ae60820a330a82476af47ccc7b5eb88f17223a8b3379c21c006a32697279c44"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/block/t_vi_machine_hull.png"
+hash = "564a73cb5cc7e51c5de0abc19e5baf1863bbb9b1877a99b68da5e04d317a9959"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/block/t_vii_machine_hull.png"
+hash = "3d93d6aa23e69f0ee1bf6c8b40859dcb7fd0b07ead4fe00f12afb0ca7f982f41"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/block/t_viii_machine_hull.png"
+hash = "76ba4fda6324a592e4174f4f60c437a330578232421a06f346c06af13eae09c2"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/block/tungsten_coil_side.png"
+hash = "38903cb33d6ae68acbf5586bf82ce8db32f6d6722535f9b6521ee6b81b334678"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/block/tungsten_coil_top.png"
+hash = "376b3d0a388878108b0142b1f762c16a26d82e4aae9112ff719bdde22b3d7b3a"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/block/vanadinite_ore.png"
+hash = "d2a92c860f7582039f59c6747394fe15492a3031e9a161a832220d52dd313918"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/item/glass_dust.png"
+hash = "80e717fa83f28031142c9149fee17fb60b60593f6e298a1cb819ce668442a5f4"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/item/glass_tiny_dust.png"
+hash = "b6d13bc05fdc467602560c5433cada0e050182b30ed5de545aaae9c71d3b20df"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/item/limestone_dust.png"
+hash = "754071e7b4823291661c2b34203ce2f955853fa537b7e045e1f28f01234ff895"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/item/limestone_tiny_dust.png"
+hash = "d99cac344c43ce3536129236306926f251feac922132b96d3ca615d8925168bb"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/item/nichrome_double_ingot.png"
+hash = "49b4f3d78b3e9aa7a323494af68531df245d00e1d389eea601325c8bf04b5bb4"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/item/nichrome_dust.png"
+hash = "46266c046bcd3a9bce2e76834e1b45a3057b7746f4916071e95d583aa95be20b"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/item/nichrome_ingot.png"
+hash = "e2b64e20063ce8d61143b0fb6c523aeb5aaa8ea98074e588fa239e1168f18eff"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/item/nichrome_nugget.png"
+hash = "f8e0963d0e5e4f13c15527b7cdf20e8e85aae97e9618c39c4ab36c1eab049454"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/item/nichrome_plate.png"
+hash = "6d8320b9c4258920e181cc903832dd7f049f3fe8b3b1848e9c0ab750a6b43dc7"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/item/nichrome_tiny_dust.png"
+hash = "904a8b58da1ca85673a101c264296c8e54c09a4eb7059b63c5265b6217f2f607"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/item/nichrome_wire.png"
+hash = "f99b49e18c314ad232d0b5b1fb07cb3ee781fa1e3c4341668026b827651b3b98"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/item/raw_ancient_debris.png"
+hash = "428847cdeecd7ccb3ac8fb3d08fad6386d46b6a2376e49b28af2dfa4541527be"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/item/raw_autunite.png"
+hash = "53a93d688d40d5d741da9d8f147fb71b087fc2f696b6224c7ff54bb204582ee7"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/item/raw_azurite.png"
+hash = "5df842c8cadc9aac7cc6289a56867da6fbcc96dcbde90bf75e6846614a8a00c4"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/item/raw_barite.png"
+hash = "dba9e08de9b7080098083e983feaa3115b642101005df1a94f51d210502534db"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/item/raw_bauxite.png"
+hash = "d8df59796213bc8f1e666ee2a5feaa5517b172d4bef778728d8fca5c8bdcf339"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/item/raw_beryl.png"
+hash = "5dde9a11f477bd5031642308bb9b42b99490e533a1aeb1607e83fff066a5d4c2"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/item/raw_cassiterite.png"
+hash = "f8ca1d7c882369f064cc6ffede48bd2256469807353e7a9713fe6b468592a015"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/item/raw_chalcopyrite.png"
+hash = "1da53d0122ca8ec156ac7b1340ca1c30872a3e21600193c18be4d1b56ef675f8"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/item/raw_cobaltite.png"
+hash = "5783429c2bba0846330db5c7e29e62e0d36b088a09ec2de7160b8f5b745df66c"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/item/raw_galena.png"
+hash = "0fa6ee3aff5e377fe91414ee8895026f8e0af6db24e91dab2db32e9e0fc273ab"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/item/raw_gypsum.png"
+hash = "d581d987aa0895fb53d8cc98f12fadeb4ae33e3fd767be2c690ae448bf8d3255"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/item/raw_hematite.png"
+hash = "1dcb98b1a1a4ddf1a286c6b017297e9b3faaea0cf0f018edb2df7ac2254e5915"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/item/raw_limonite.png"
+hash = "a9cab1dfe3eaa434df148bc4ba1b21a0392234a2807684b85e54aec135ef20bd"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/item/raw_magnetite.png"
+hash = "5383b557c0ed7350be864b5c026a74bdfaf22fe9f4409da7f2ebd94701ed6dc3"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/item/raw_malachite.png"
+hash = "70abe2cfe80ac8321a2b51e31845b0bb83a967069ba7dc2330e97620a80e0356"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/item/raw_nether_gold.png"
+hash = "3b42aed35b36afd2249fdfc2360ea3c05a1a174ad5dc9af2751579d4cf80babc"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/item/raw_pentlandite.png"
+hash = "05ef386e499b6ad6a063830f6e14c5637d16af9ec0d60b34fc2ed65c71291f59"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/item/raw_potash.png"
+hash = "c662b8ba97f8a294fbe131afc78e8cf9c1af7f6fd50af96258b01dcd6f287dd0"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/item/raw_pyrite.png"
+hash = "0422cd2130e2ad6594be4ff56a39487a29d7e2ee51d84367ec37e7ae104adc40"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/item/raw_pyrolusite.png"
+hash = "7c9510493eb0e2edb51c67be764e763abe42f140170cb0e6c7c040bbe8e812b6"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/item/raw_realgar.png"
+hash = "838526e52a729b8a430739ccaec98a862b19faf375b4c6480cda2d60edaf7b15"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/item/raw_sphalerite.png"
+hash = "2af6dec20bbc3e1bf64281d22b80d992519f837c719b05e65880c81f30803a19"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/item/raw_stibnite.png"
+hash = "1b651a285e9c8500e98b0d2f0478855f55fffeaa2a2389f0bddabf0d43815a86"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/item/raw_teallite.png"
+hash = "fbf60fef017845cfb77464f661dd6ff3f4da57fa7bda21eeae053266bbff08cb"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/item/raw_vanadinite.png"
+hash = "925f2e3f0d5960c0c8a2e701cf24c24d8d226a27a4db73e8fc32084228732ad9"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/item/silica_dust.png"
+hash = "bf7cbb3c697d84d850d98daa1931e5dd50fbd2594e14962a2a537f45d22844d8"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/item/silica_tiny_dust.png"
+hash = "ddde5758744658047a3bae31bdb05e2b33ba2ee65fb534225d2d1cf5339db0b7"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/item/t_iv_conductor_wire.png"
+hash = "e9a7c7bc4725d261e018a7c743978d80399705d54444c1caa457cada7cb54c24"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/item/t_v_conductor_wire.png"
+hash = "d6e75f37ad3d1e7e708798af054cc8cedb000555af4dc240cf162c7e9f668bc8"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/item/t_vi_conductor_wire.png"
+hash = "5128f65ec419dd0bb0246cefc959e331c85b106281001421e23d0f0941eb005c"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/item/t_vii_conductor_wire.png"
+hash = "030e4f7b6e8a327597aa91185286473e6e9b4091ae28f1c346e15c147f4d866e"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/item/t_viii_conductor_wire.png"
+hash = "7cb0781543d945be965a4e71974624bd9ba0ceb171f0f61291061fbf6b69756b"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/item/tungsten_wire.png"
+hash = "1e52e9afefae3b9f8b88cd353cf2266d0eae8ed5e949c70e43417dd5fce9b43b"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/item/wrought_iron_dust.png"
+hash = "b81f7f2784b38c0172f5c09ef29f6d922db9bda818e0ef5ea8cbea78cb5564c0"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/item/wrought_iron_ingot.png"
+hash = "717c0cc9d5cf0d8defd028d5aaac7bdd815d988cd075498308e3c04b55ecd48b"
+
+[[files]]
+file = "kubejs/assets/modern_industrialization/textures/item/wrought_iron_tiny_dust.png"
+hash = "b05e312978dc2277efd743fe1ccfeacae9550639dc92a832aeeb2a6f973ed416"
+
+[[files]]
+file = "kubejs/assets/pamhc2crops/lang/en_us.json"
+hash = "79049aee3e98e4c8935fbe2933457aea8491f2060348c2fb58bb286aaa82e2cb"
+
+[[files]]
+file = "kubejs/assets/pamhc2trees/lang/en_us.json"
+hash = "9bb0c762f67522f8c70a4d549de06219ff238f5b2f3643cd5705f95da081440b"
+
+[[files]]
+file = "kubejs/assets/pneumaticcraft/lang/en_us.json"
+hash = "ef9bf283a63719c889af01eaaba6bedc0a664f7d2b28e3f7f831ff872697d83f"
+
+[[files]]
+file = "kubejs/assets/productivemetalworks/lang/en_us.json"
+hash = "939119fdd45c0e2265b2500676e448dc16f89c109d40eba41481e4fa93f60d55"
+
+[[files]]
+file = "kubejs/assets/supplementaries/lang/en_us.json"
+hash = "cf98f9239c056d1683c13fdb60cc5aaf6daa134e388f1e9e9d3d26b5fff0f150"
+
+[[files]]
+file = "kubejs/client_scripts/dump_tab_ids.js"
+hash = "1ab2bb23bb180bc247815e06d824d967df05e1adf9b00927211d06a8fb16885b"
+
+[[files]]
+file = "kubejs/client_scripts/hide.js"
+hash = "a577cb9bfd7eb208528f1cfe3f76a378be36b9639fcd806275e1f8e79b939b94"
+
+[[files]]
+file = "kubejs/client_scripts/lib/tooltip_helpers.js"
+hash = "3fa86278cfc6f38254221951060f26d2ebcfd57ead1f57425ae68e02385bdc60"
+
+[[files]]
+file = "kubejs/client_scripts/ponder.js"
+hash = "bae570128134ab2c2a9e89584bf4581bb757c1d48d97f9d1f3c8b3534178a436"
+
+[[files]]
+file = "kubejs/client_scripts/ponder_stone_furnace.js"
+hash = "c30c83196d545c8891e85b64dc6083113eae4708283adc705a8813f92c05cd40"
+
+[[files]]
+file = "kubejs/client_scripts/recolor.js"
+hash = "e4428fd95ef2577d4a58504fb77f725a540771c81170f839ae882299f46d10aa"
+
+[[files]]
+file = "kubejs/client_scripts/textures.js"
+hash = "4d25b7967a35bd6250d8e3b8c7cec1ae2dc8d3862e2ebed8ed6fe58ea2b2482a"
+
+[[files]]
+file = "kubejs/client_scripts/tooltips.js"
+hash = "63672b95d4d33904b695aa7b3cb4536ee4c07644ae004cea026bf8b939c7a008"
+
+[[files]]
+file = "kubejs/client_scripts/vein_ore_textures.js"
+hash = "20e4bfe356e2498eb0d4e685b39532573cb03186d08b9e309fe1c01b072b5aa8"
+
+[[files]]
 file = "kubejs/config/client.json"
-hash = "0aeb4cb329b896e33a0777a1683b0b813a6f2f0adc5bc2cf3e6d10e18e442fef"
+hash = "9e0af46035a63833cdc3880005e012f66067d29790d7739672481779b0fe6a4c"
 
 [[files]]
 file = "kubejs/config/common.json"
 hash = "e00a67922942660d77c213379b5128a46c5abc894178b0be04006d325ff5f6b3"
 
 [[files]]
-file = "kubejs/config/gamerules.json"
-hash = "a002f5a8c9569a141f2ce1537aed2f4bdfff8ad9b3284c3d8e8039eb0b720f39"
+file = "kubejs/config/custom_ores.json"
+hash = "1f9da495c933d9d8c5ce9442ce292777c67c4b951d015a56e215653a9aca9cbb"
+
+[[files]]
+file = "kubejs/config/machine_tooltips.json"
+hash = "501441a5e2ac8a7de0ff50a66a632e31ff1f9b652edbdf74ec87209b93ff4f29"
+
+[[files]]
+file = "kubejs/config/nutrient_overrides.json"
+hash = "9ed5873d879aa5c063ce252c370f384a4b7777ff95cb610cfeee7debe9894f4e"
 
 [[files]]
 file = "kubejs/config/probe-settings.json"
-hash = "a27589e3dc2de58a0b5d36441f7c27bd288ad4ba990d14b3be6eb9706f86f18b"
+hash = "735599ec2db216a8fd145d32b565d990936fbb9bcc1aa10225cc065280f5611b"
+
+[[files]]
+file = "kubejs/config/removed_content.json"
+hash = "a12818c3cbddaf607c7ef8fc705f58770ab34dc0c522bc2cf3cbfa3016dcbd50"
+
+[[files]]
+file = "kubejs/config/vein_minerals.json"
+hash = "48c2c54cd91138adc86b483a53a788b7d8edf099a62c89d365a8c8c916af75e8"
+
+[[files]]
+file = "kubejs/config/water_rates.json"
+hash = "7bb8f4c82569124c29f0a87b99e5dc3355c80b4e31c40982587134be02976272"
+
+[[files]]
+file = "kubejs/data/actuallyadditions/loot_table/engineer_house.json"
+hash = "99a436127f4acb47b378af3c993e9486901c84149cf3a95a8fd2bb2bff95942b"
+
+[[files]]
+file = "kubejs/data/actuallyadditions/worldgen/processor_list/engineer_house.json"
+hash = "2936fe5f26a6690f6332fc31c8d4772d6aae04715c6d553a60c837d1e57546ce"
+
+[[files]]
+file = "kubejs/data/adv_rocketry/adv_rocketry/planet/io.json"
+hash = "6412c1fcd848b85393ffd52f78bb6ecfbfb8c07a52b2ba7e667d73472015e135"
+
+[[files]]
+file = "kubejs/data/adv_rocketry/adv_rocketry/planet/jupiter.json"
+hash = "ba0fdba9b1a58410bd4361180e6dfb2ad5f5b8f618efa73b098d62d1e056eb6c"
+
+[[files]]
+file = "kubejs/data/adv_rocketry/adv_rocketry/planet/luna.json"
+hash = "425dafc2b8d3773285a4c864a58d280178e8e301c486ce4555e039b57f9cb1e3"
+
+[[files]]
+file = "kubejs/data/adv_rocketry/adv_rocketry/planet/mars.json"
+hash = "ee4784e1aef1c3a28775a33bab9621822f33263a6f2e3708363f65f303a6969c"
+
+[[files]]
+file = "kubejs/data/adv_rocketry/adv_rocketry/planet/mercury.json"
+hash = "4af4cc4d1ff7186e673b946fa6c554aeada9daa9856b464ccc10cf299a32e44e"
+
+[[files]]
+file = "kubejs/data/adv_rocketry/adv_rocketry/planet/neptune.json"
+hash = "a1c3ac1656bc775f70c971db941c0a6a87d6fbe682e4cbf3b1ca348b25191345"
+
+[[files]]
+file = "kubejs/data/adv_rocketry/adv_rocketry/planet/pluto.json"
+hash = "2406a5c5d6f631343077bcb28021e3b2dae0847b058bc9d41a225bc94efce055"
+
+[[files]]
+file = "kubejs/data/adv_rocketry/adv_rocketry/planet/rime.json"
+hash = "e3e322ffe4e52af09b3e449a0932e95330c0a116561690e2e91ea793c538c21b"
+
+[[files]]
+file = "kubejs/data/adv_rocketry/adv_rocketry/planet/saturn.json"
+hash = "bafe2fd0821fae44602cf67aa96c3204fe8bcfa29561135385b74ec4c48e42d6"
+
+[[files]]
+file = "kubejs/data/adv_rocketry/adv_rocketry/planet/tholin.json"
+hash = "e942ebbe8acdc633d1f9546d6a048cd45d0df4c3913626472c313a978c708f11"
+
+[[files]]
+file = "kubejs/data/adv_rocketry/adv_rocketry/planet/uranus.json"
+hash = "9734475c61e2a85c12c54281bc12b28bcaa5a93c1e20e7347076caa27ec16dff"
+
+[[files]]
+file = "kubejs/data/adv_rocketry/adv_rocketry/planet/venus.json"
+hash = "b0b0c07212e5f12f82e3eb17e23691d6a9edce4573b946b33403938edab92136"
+
+[[files]]
+file = "kubejs/data/adv_rocketry/adv_rocketry/star/sol.json"
+hash = "8d91c33ccc36c0f613975d81f4efd08494067a03c37a2463dd6b8480a2f0eff2"
+
+[[files]]
+file = "kubejs/data/artifacts/neoforge/biome_modifier/add_campsite.json"
+hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
+
+[[files]]
+file = "kubejs/data/c/tags/block/ores.json"
+hash = "93b94f0cd9333e5f56f0fd568c8fd7276347ca08882647fe37313d05f8209026"
+
+[[files]]
+file = "kubejs/data/c/tags/block/ores/barite.json"
+hash = "6f9d50469fd8e526df1d348e95bb7ceb2a3b6eefc8714ddd19043db58463caeb"
+
+[[files]]
+file = "kubejs/data/c/tags/block/ores/beryl.json"
+hash = "8b5c1160850e5399e0415e59b2c711a3e8eab1c25babd3920b923e92c96d1296"
+
+[[files]]
+file = "kubejs/data/c/tags/block/ores/chalcopyrite.json"
+hash = "c919aed1928580a9f2ae205306b649274a695473ceb4be19d35f167b36b686de"
+
+[[files]]
+file = "kubejs/data/c/tags/block/ores/cobaltite.json"
+hash = "25593d8b00d293f9c6239ef667665a77088dd20bb337d3e82d785626055f2982"
+
+[[files]]
+file = "kubejs/data/c/tags/block/ores/graphite.json"
+hash = "091865ab240242e3e62c93bb9cf73c8c891309a47e52376a95a075f325c22497"
+
+[[files]]
+file = "kubejs/data/c/tags/block/ores/gypsum.json"
+hash = "238a7e9e1859232adaa9b5ec60480add469233034d4e13f1d146966ba15a23cb"
+
+[[files]]
+file = "kubejs/data/c/tags/block/ores/magnetite.json"
+hash = "5888277517aaee079527edbb29d057253cda6b974bdbd770931c5b80b3c841fc"
+
+[[files]]
+file = "kubejs/data/c/tags/block/ores/pentlandite.json"
+hash = "00813ee76b99342ea42c0c049d3ae7ef143be35595b2a54b7cf3b856899585b0"
+
+[[files]]
+file = "kubejs/data/c/tags/block/ores/potash.json"
+hash = "93ad40e999da4a6dd3e9c1137f45019ba265e334b8fbb95a4708958286f7ff18"
+
+[[files]]
+file = "kubejs/data/c/tags/block/ores/pyrite.json"
+hash = "473548290c1d6e930e3888b8ebe12d83278936dfae4ba192b66c9a2aa777222b"
+
+[[files]]
+file = "kubejs/data/c/tags/block/ores/pyrolusite.json"
+hash = "9b45b3da2907e9fd5144bbeaa195ed72a5ead9e82f330de30ea9293d436f5e7c"
+
+[[files]]
+file = "kubejs/data/c/tags/block/ores/realgar.json"
+hash = "f0c2988c3e72ace52957d46c057d5b17df3dc89e893547e6e81869d2a0eb6f14"
+
+[[files]]
+file = "kubejs/data/c/tags/block/ores/vanadinite.json"
+hash = "73de0b332587fa41f0ce055636d675d99c911425d34f6db5f797f39068ba79b3"
+
+[[files]]
+file = "kubejs/data/c/tags/block/ores_in_ground/deepslate.json"
+hash = "aaf8527ab04c8202372ad1ee9afac1316bb9da5c1d2c82993d76fa01efe31535"
+
+[[files]]
+file = "kubejs/data/c/tags/block/ores_in_ground/stone.json"
+hash = "8cbeb7bde3214694035137a699c9ae34d83600919de22acf99f24a5e2393e4c3"
+
+[[files]]
+file = "kubejs/data/c/tags/block/storage_blocks.json"
+hash = "1d4f17b8bec4d1d2afdae08d5581bf62fdf9c1dd86da32ee1ab7c5bf85c4f20b"
+
+[[files]]
+file = "kubejs/data/c/tags/block/storage_blocks/nichrome.json"
+hash = "a36636cbba0685cd0a855ce17ecbff9dba8fa1eb060b29f78e5fe5d2230bbfa2"
+
+[[files]]
+file = "kubejs/data/c/tags/item/dusts.json"
+hash = "18c8768bee740953e2fc209cb00c8a81e30ad3f049ef87624f6456685eef45fa"
+
+[[files]]
+file = "kubejs/data/c/tags/item/dusts/glass.json"
+hash = "d897495c3a544871c6d52230478ed5675e0d971347adeabc192c6ef878a639f0"
+
+[[files]]
+file = "kubejs/data/c/tags/item/dusts/limestone.json"
+hash = "d7c7d57f063f54d8e9525b0e9ad3b16ff98caace9b56527ab0752c23aea430a9"
+
+[[files]]
+file = "kubejs/data/c/tags/item/dusts/nichrome.json"
+hash = "c54dcefd9679902b27d9cbd101d506c18389e4c71c19092276565cd423e5e994"
+
+[[files]]
+file = "kubejs/data/c/tags/item/dusts/silica.json"
+hash = "5ef37a96b93850b7d189b64eb7785406ad9bede2557f64802725f4bde82aa958"
+
+[[files]]
+file = "kubejs/data/c/tags/item/dusts/wrought_iron.json"
+hash = "410f41fe2068e3cc87a93b25689d2db23a1288095f83a88daaf7fbfc1e139665"
+
+[[files]]
+file = "kubejs/data/c/tags/item/ingots.json"
+hash = "07caa6de04825f8d6fbfd4c17903562eabcea863efb92cefb0559c32e63f78a6"
+
+[[files]]
+file = "kubejs/data/c/tags/item/ingots/nichrome.json"
+hash = "2c1aacaeba8ec55e8417094c1af1e48eeddaa1476250f7dbceaa6bc290d57862"
+
+[[files]]
+file = "kubejs/data/c/tags/item/ingots/wrought_iron.json"
+hash = "e19389b38782ddea0cbeff7758ecb86ef3acedecd7b0b8a733d30dd39f19b1bc"
+
+[[files]]
+file = "kubejs/data/c/tags/item/nuggets.json"
+hash = "001cd98cb287ef056e5ba43441fe2763a16d29fc4012b7c04e732adae45bd5bc"
+
+[[files]]
+file = "kubejs/data/c/tags/item/nuggets/nichrome.json"
+hash = "3ef7ce6229adc3ba215af1c235a88f2c110146864fec2bf0a4177cf603fd2778"
+
+[[files]]
+file = "kubejs/data/c/tags/item/ores.json"
+hash = "93b94f0cd9333e5f56f0fd568c8fd7276347ca08882647fe37313d05f8209026"
+
+[[files]]
+file = "kubejs/data/c/tags/item/ores/barite.json"
+hash = "6f9d50469fd8e526df1d348e95bb7ceb2a3b6eefc8714ddd19043db58463caeb"
+
+[[files]]
+file = "kubejs/data/c/tags/item/ores/beryl.json"
+hash = "8b5c1160850e5399e0415e59b2c711a3e8eab1c25babd3920b923e92c96d1296"
+
+[[files]]
+file = "kubejs/data/c/tags/item/ores/chalcopyrite.json"
+hash = "c919aed1928580a9f2ae205306b649274a695473ceb4be19d35f167b36b686de"
+
+[[files]]
+file = "kubejs/data/c/tags/item/ores/cobaltite.json"
+hash = "25593d8b00d293f9c6239ef667665a77088dd20bb337d3e82d785626055f2982"
+
+[[files]]
+file = "kubejs/data/c/tags/item/ores/graphite.json"
+hash = "091865ab240242e3e62c93bb9cf73c8c891309a47e52376a95a075f325c22497"
+
+[[files]]
+file = "kubejs/data/c/tags/item/ores/gypsum.json"
+hash = "238a7e9e1859232adaa9b5ec60480add469233034d4e13f1d146966ba15a23cb"
+
+[[files]]
+file = "kubejs/data/c/tags/item/ores/magnetite.json"
+hash = "5888277517aaee079527edbb29d057253cda6b974bdbd770931c5b80b3c841fc"
+
+[[files]]
+file = "kubejs/data/c/tags/item/ores/pentlandite.json"
+hash = "00813ee76b99342ea42c0c049d3ae7ef143be35595b2a54b7cf3b856899585b0"
+
+[[files]]
+file = "kubejs/data/c/tags/item/ores/potash.json"
+hash = "93ad40e999da4a6dd3e9c1137f45019ba265e334b8fbb95a4708958286f7ff18"
+
+[[files]]
+file = "kubejs/data/c/tags/item/ores/pyrite.json"
+hash = "473548290c1d6e930e3888b8ebe12d83278936dfae4ba192b66c9a2aa777222b"
+
+[[files]]
+file = "kubejs/data/c/tags/item/ores/pyrolusite.json"
+hash = "9b45b3da2907e9fd5144bbeaa195ed72a5ead9e82f330de30ea9293d436f5e7c"
+
+[[files]]
+file = "kubejs/data/c/tags/item/ores/realgar.json"
+hash = "f0c2988c3e72ace52957d46c057d5b17df3dc89e893547e6e81869d2a0eb6f14"
+
+[[files]]
+file = "kubejs/data/c/tags/item/ores/vanadinite.json"
+hash = "73de0b332587fa41f0ce055636d675d99c911425d34f6db5f797f39068ba79b3"
+
+[[files]]
+file = "kubejs/data/c/tags/item/ores_in_ground/deepslate.json"
+hash = "aaf8527ab04c8202372ad1ee9afac1316bb9da5c1d2c82993d76fa01efe31535"
+
+[[files]]
+file = "kubejs/data/c/tags/item/ores_in_ground/stone.json"
+hash = "8cbeb7bde3214694035137a699c9ae34d83600919de22acf99f24a5e2393e4c3"
+
+[[files]]
+file = "kubejs/data/c/tags/item/plates.json"
+hash = "f19cc69b2a03fc014d91a80b7bf444265d05f735a54ee169d613289e9cd984ee"
+
+[[files]]
+file = "kubejs/data/c/tags/item/plates/nichrome.json"
+hash = "e37f4d136b46526c6aa5077020f0b7b566d6ed00a370558399283df8f919978c"
+
+[[files]]
+file = "kubejs/data/c/tags/item/raw_materials.json"
+hash = "ac000f0ccb7b902ed6f0639df91586e06a9d4e95d8c7d6fe9e33915de610460b"
+
+[[files]]
+file = "kubejs/data/c/tags/item/raw_materials/ancient_debris.json"
+hash = "3f43e20ca0474431aa0753692c17b1d945176667822299b57a4ef31b252a1d21"
+
+[[files]]
+file = "kubejs/data/c/tags/item/raw_materials/autunite.json"
+hash = "dc29bbe947be506a3103352df84aafea3467fae404552457f0fdc918a9811c27"
+
+[[files]]
+file = "kubejs/data/c/tags/item/raw_materials/azurite.json"
+hash = "5920d998ade41cabf8fbcf971331b8bf3cc4530cf922638b97c8f5e62e8bb8f3"
+
+[[files]]
+file = "kubejs/data/c/tags/item/raw_materials/barite.json"
+hash = "6457f663592183117076a1ef39bbc9b2d1316203cc106fafec2a2f0b3802f871"
+
+[[files]]
+file = "kubejs/data/c/tags/item/raw_materials/bauxite.json"
+hash = "7c93ab2d14511640442d461482ec55c6ac22a637c03f1cf312bbefc7a18e61e5"
+
+[[files]]
+file = "kubejs/data/c/tags/item/raw_materials/beryl.json"
+hash = "ed6d993c1c7789a348558d7793719bf48b9912b3d8e88901823da272bb6b2d2a"
+
+[[files]]
+file = "kubejs/data/c/tags/item/raw_materials/cassiterite.json"
+hash = "d62acc7a3f1e8a4310ea3525ff74fa0e88ba4e6e605448303c9a6350ff740dda"
+
+[[files]]
+file = "kubejs/data/c/tags/item/raw_materials/chalcopyrite.json"
+hash = "8916e099877e1e667384ba033622493950591c7c95b67be43bc026bbf9b0e42d"
+
+[[files]]
+file = "kubejs/data/c/tags/item/raw_materials/cobaltite.json"
+hash = "fd6dfd4aa8052ee70a8a62ddb18a593686e3278a9d3c5ceea55f2c828f7f16fb"
+
+[[files]]
+file = "kubejs/data/c/tags/item/raw_materials/galena.json"
+hash = "e59c34ce31c04838b54c7bce1ac8dd99f942b33f3554a819440fbbd1950548fb"
+
+[[files]]
+file = "kubejs/data/c/tags/item/raw_materials/gypsum.json"
+hash = "1dd1e5dcca5073e8396108d36123e45db8eb3fa254425a050396e1e1f2ba427f"
+
+[[files]]
+file = "kubejs/data/c/tags/item/raw_materials/hematite.json"
+hash = "fd5b211b3ab318010188e1e84083a236ac8c81f8c5a261677af0d104509fbdfb"
+
+[[files]]
+file = "kubejs/data/c/tags/item/raw_materials/limonite.json"
+hash = "dd5ad59219e0944aed1897701cbe320b93b15333c44b3fddd3372ad657c2a46b"
+
+[[files]]
+file = "kubejs/data/c/tags/item/raw_materials/magnetite.json"
+hash = "5d4bd9d9909013057255f72d5768adb8cc54701a82385e6d8fea8eb5abf9c392"
+
+[[files]]
+file = "kubejs/data/c/tags/item/raw_materials/malachite.json"
+hash = "a9a8a502bcddb6cc51d139ceb63a79de8045959f126cb343aa3a8daeafbd9a46"
+
+[[files]]
+file = "kubejs/data/c/tags/item/raw_materials/nether_gold.json"
+hash = "adbb424de51c6f5d739f428d41289c63ed6c7024ae47b1b769afbb639e39cc3a"
+
+[[files]]
+file = "kubejs/data/c/tags/item/raw_materials/pentlandite.json"
+hash = "8e08635bb1d30e958ffd1c18ff80dbfa6dfaf27c49cc6673ccb42363ea5c237c"
+
+[[files]]
+file = "kubejs/data/c/tags/item/raw_materials/potash.json"
+hash = "f1b935cf8ed6d2b198e3b499566fae67fc14f56af6641b69e34c44de3cc406d5"
+
+[[files]]
+file = "kubejs/data/c/tags/item/raw_materials/pyrite.json"
+hash = "70ff4d5f3f44be183126470db4b7cb4ec961744cd3c6d8794bd92256781b7682"
+
+[[files]]
+file = "kubejs/data/c/tags/item/raw_materials/pyrolusite.json"
+hash = "3440545fe635e76688831b6b570d40879ecb7cea7cb001a260dab4448f8523fb"
+
+[[files]]
+file = "kubejs/data/c/tags/item/raw_materials/realgar.json"
+hash = "ebdde715ed1a40034cb15fb3f055b164eef6958e6d8defe84cbc68c7aa56d3de"
+
+[[files]]
+file = "kubejs/data/c/tags/item/raw_materials/sphalerite.json"
+hash = "7f39769204ad0d32327086fa93f39cec2fbcb80325ee0ffca96cfc0bb73f0f89"
+
+[[files]]
+file = "kubejs/data/c/tags/item/raw_materials/stibnite.json"
+hash = "03927886c4405ec28f9648c530e56b7fde7baa19dd55cdc1183d36ad78e43a26"
+
+[[files]]
+file = "kubejs/data/c/tags/item/raw_materials/teallite.json"
+hash = "b2a06c51c668861863548d3add5d7727f0ea64b9fd13d73cabe77542778510a0"
+
+[[files]]
+file = "kubejs/data/c/tags/item/raw_materials/vanadinite.json"
+hash = "c552a345faa0a5873aeb073603956d4e0177cbe325463b43fa1b993e22be41f9"
+
+[[files]]
+file = "kubejs/data/c/tags/item/storage_blocks.json"
+hash = "1d4f17b8bec4d1d2afdae08d5581bf62fdf9c1dd86da32ee1ab7c5bf85c4f20b"
+
+[[files]]
+file = "kubejs/data/c/tags/item/storage_blocks/nichrome.json"
+hash = "a36636cbba0685cd0a855ce17ecbff9dba8fa1eb060b29f78e5fe5d2230bbfa2"
+
+[[files]]
+file = "kubejs/data/c/tags/item/tiny_dusts.json"
+hash = "77724eaf52a7727098b3071dbeb43f738eff2c6ca47d9222106cda29ac4e73aa"
+
+[[files]]
+file = "kubejs/data/c/tags/item/tiny_dusts/glass.json"
+hash = "8141f9802a949f30e447ba9534e5b87f0fe0484d4f564dd44b535964d10cc66e"
+
+[[files]]
+file = "kubejs/data/c/tags/item/tiny_dusts/limestone.json"
+hash = "aa72557229d56690cbf4c763a82b7b995276b8864903c8723053046a5c60a106"
+
+[[files]]
+file = "kubejs/data/c/tags/item/tiny_dusts/nichrome.json"
+hash = "0c1f749e576c0c8be82ece84cafe57a4971a9eed89ed368a667c0d9dc149d636"
+
+[[files]]
+file = "kubejs/data/c/tags/item/tiny_dusts/silica.json"
+hash = "b916b84a57ae4318bfd3504d9b606a944276921600c4dfad9246d710e5395de2"
+
+[[files]]
+file = "kubejs/data/c/tags/item/tiny_dusts/wrought_iron.json"
+hash = "f3f692476675d4a5161934d28e15890e2930ad4c9c8e89b007b8e96ca8265099"
 
 [[files]]
 file = "kubejs/data/custommachinery/machine/clay_kiln.json"
 hash = "91855a5fa8a728441ce5233f035cffa28d752a2d99200317f82d55764c798bdd"
 
 [[files]]
-file = "kubejs/server_scripts/debug/materials_inventory.js"
-hash = "db42b352b7c11a4b1463f56d11c0a06480759cda057f5015eaf2bb411f986779"
+file = "kubejs/data/custommachinery/machine/rain_barrel.json"
+hash = "865bbdca543eac6cd76a4f3b76d2ad5279c77c7e6ddd696004fd83d5e02147d5"
 
 [[files]]
-file = "kubejs/server_scripts/gamerules.js"
-hash = "618152935876a816bd0af57daedcd6fa83e57a0ff2491c1d64605f0d96d7c540"
+file = "kubejs/data/custommachinery/machine/stone_age_well.json"
+hash = "bdec80cfbbec6160110cc673dc9d61aeabe514334edfa16256d2d7d29f7e1b50"
 
 [[files]]
-file = "kubejs/server_scripts/tier0/alloys.js"
-hash = "5eb08426111877663f94c59509122f8372ab3f28b2351f1e3fad09d373f5d33c"
+file = "kubejs/data/custommachinery/machine/stone_furnace.json"
+hash = "f3593838c2251c81ac5d6e79334320de8b6f3f7591d0c4f1add81c18ad19ec88"
 
 [[files]]
-file = "kubejs/server_scripts/tier0/kiln_recipes.js"
-hash = "06ceea08f038d72cee7e18003bcec7c7662ac0ec2b4b77dd3a3fdc9d237452ee"
+file = "kubejs/data/extended_industrialization/loot_table/blocks/t_iv_tesla_receiver_hatch.json"
+hash = "dfb9e61fa2032e7d5dd0632cb44f6023dd953aa66d0fda975bb255d01e1221eb"
 
 [[files]]
-file = "kubejs/server_scripts/tier0/productive_metalworks.js"
-hash = "116c72b3571d16e8add59f43f81c4e8981c70cea3293cde0c81d03c495c4a144"
+file = "kubejs/data/extended_industrialization/loot_table/blocks/t_v_tesla_receiver_hatch.json"
+hash = "c2a59d7f93f65379bce11cc87e8d2bd6706de2915004de4d4dfcb9d6fdbd4823"
 
 [[files]]
-file = "kubejs/server_scripts/tier0/remove_furnace.js"
-hash = "a3297a898ed91d97382b86398c78e990853ef14cbba54be3f8dfb40429212542"
+file = "kubejs/data/extended_industrialization/loot_table/blocks/t_vi_tesla_receiver_hatch.json"
+hash = "3210e3d4f6e1532399b51bd1896dc305799b72e8cd1f8a2970ac750bee0b482c"
 
 [[files]]
-file = "kubejs/startup_scripts/unfired_clay_kiln.js"
-hash = "de025833b30800c734e0c4328cf7b57b15759cd95bda59764dc38c27a8cb5b81"
+file = "kubejs/data/extended_industrialization/loot_table/blocks/t_vii_tesla_receiver_hatch.json"
+hash = "cd97650ca74e2ab2379df92f454968b2a28ee45c244011a0d3907bbf168f5d0f"
 
 [[files]]
-file = "mods/aaron.pw.toml"
-hash = "b7606c564f618b3427a5e0d4fb5a834230f4ccdcb982b98574f923b84f97179e"
-metafile = true
+file = "kubejs/data/extended_industrialization/loot_table/blocks/t_viii_tesla_receiver_hatch.json"
+hash = "33e3f00b5059abe18ad9e5e1006d364dbdf4a27579974d2f1e770826e7cc41b7"
+
+[[files]]
+file = "kubejs/data/hostilenetworks/data_models/artifacts/mimic.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "kubejs/data/illagerinvasion/tags/enchantment/imbuing.json"
+hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
+
+[[files]]
+file = "kubejs/data/industrialization_overdrive/data_maps/block/pyrolyse_oven_tier.json"
+hash = "f128cfd96f433be2d80b72d1ae08c3b5a1a06f0470bdf453738fca51895843e8"
+
+[[files]]
+file = "kubejs/data/irons_artifice/loot_table/entities/illificer.json"
+hash = "c06b45fcc14824fbe64cded0dcf958fd40d7e2343d4596f19633c7f5d54826b8"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/block/mineable/pickaxe.json"
+hash = "e4ed63f89463c5669a959f2c6790a5a6d78d816af221846246c260d1dfe0694f"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/block/needs_stone_tool.json"
+hash = "e4ed63f89463c5669a959f2c6790a5a6d78d816af221846246c260d1dfe0694f"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/data_maps/fluid/fluid_fuels.json"
+hash = "6d9c1db2a2a17e2ad98104dc88d797fd05bd95215739cfd31320fcc18250d8bd"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/loot_table/blocks/chalcopyrite_ore.json"
+hash = "eaf733f0558e1da992f6b75f2ac4e93f093d7bfb2769c4d9ccb5c99fad507060"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/loot_table/blocks/deepslate_beryl_ore.json"
+hash = "ac5c40abb34bf3843db10654d43bbe48cf4ffe46cec95ae39a22307163c2b096"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/loot_table/blocks/deepslate_chalcopyrite_ore.json"
+hash = "396e928af0f7772bf367b743d9e7188881f5bec01154050994e8aba52660a203"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/loot_table/blocks/deepslate_graphite_ore.json"
+hash = "46a6139aed4fb47c9695da2fa1041db25a88cec67ec13d4c6f9a01e5e04b1a23"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/loot_table/blocks/deepslate_magnetite_ore.json"
+hash = "64413bb83df78b517c89108994bf02c157a3bfdbde4c336ddc7d48daed549fa8"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/loot_table/blocks/deepslate_pentlandite_ore.json"
+hash = "86d2987f50d3bd0258d3fba7fc3579e3d913b7ea7ee7ab6d9f0103f361140d1d"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/loot_table/blocks/deepslate_pyrite_ore.json"
+hash = "ec8411aa7f78d95f6d1aac8c0f9e26b74fa4d7c20feec5650594f2e3a6d17b2a"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/loot_table/blocks/ev_t_iv_transformer.json"
+hash = "4600bc5a5b86a63c89a75395bae72b466f8d0565f729669b9854d7c3c09edc21"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/loot_table/blocks/graphite_ore.json"
+hash = "7a01990ebef049c644880bae48d3457180ba2e7496af22b6acb2bac3a33d7ff9"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/loot_table/blocks/gypsum_ore.json"
+hash = "67433dbff3d021d0bfed7c46873a220a578b9254e0e038385c20915d0312fd3b"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/loot_table/blocks/magnetite_ore.json"
+hash = "fba5e71d6e69208b9208f9581fe9a394b12e4c113b32b68bdfc49c88b5f8e8d9"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/loot_table/blocks/netherrack_barite_ore.json"
+hash = "0b5150b2f5e8a99b7767961b93095a56859427c2be7b4b2a50ce36197be03d16"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/loot_table/blocks/netherrack_cobaltite_ore.json"
+hash = "557a90cfcb937b97d0db954d06228be884c623833b84e888c332685626f08db7"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/loot_table/blocks/netherrack_pyrite_ore.json"
+hash = "7a113b1cfadb8906c9302720973a4217a02160cb2158cf78870b677d9691f90a"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/loot_table/blocks/netherrack_realgar_ore.json"
+hash = "bf851d03bbf145d1b3bcd67770cb0f3350b77b54e42609b590fb9b55ee10d71a"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/loot_table/blocks/nichrome_block.json"
+hash = "166735ae7e52c41f9fdfe75ca272906758070b873323ebe4ae1603141d581f62"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/loot_table/blocks/nichrome_coil.json"
+hash = "c34d2a40ac44d176596d18e059ce0a982a1bc832ea98e3e44e6441b813ad8794"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/loot_table/blocks/pentlandite_ore.json"
+hash = "955de550859b22c1d8cb8a0ca9abdf5008297318783802e0a0a324bd72d23be7"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/loot_table/blocks/potash_ore.json"
+hash = "f66f4a31a03c55d331685b7b9e8411d7c7d2042f84d241c66ac01b77c3a4ec47"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/loot_table/blocks/pyrite_ore.json"
+hash = "9b5051e7c5e6f43ed2ac8804f53c38e8af6aaa50066c44a9bef37c3f565c66af"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/loot_table/blocks/pyrolusite_ore.json"
+hash = "1bf2d8f64acc079f940a7c1920d9b239b6a5371b0cd6cf35f000496f2281c22b"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/loot_table/blocks/superconductor_t_vii_transformer.json"
+hash = "0a9636031b5a338f9df5724f2d3b9046c908639e06f4e8b24b9f9d6d1b6ad4e1"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/loot_table/blocks/superconductor_t_viii_transformer.json"
+hash = "66b22b00afc0d698529b583116252978dff9363bec8e829088794423b30b2f12"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/loot_table/blocks/t_iv_energy_input_hatch.json"
+hash = "a2ccc0038d251681c22b788c84484462026a3b071fd1b082a5d71d16f92d9151"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/loot_table/blocks/t_iv_energy_output_hatch.json"
+hash = "5ecb9fd2651fc2bc1c7c1b34e996e472429f11fb46c3654e35235d5e7c4b344e"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/loot_table/blocks/t_iv_ev_transformer.json"
+hash = "9f2e76f99cc568c66ac3ecf7d8e05dddfc5f159605bed849847dee359655715b"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/loot_table/blocks/t_iv_machine_hull.json"
+hash = "0f1dc50d751d5998472c1431b8bce8029379f4df4ecdc49d88d8f6d1a3055a61"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/loot_table/blocks/t_iv_storage_unit.json"
+hash = "6647316582c7bb26223b42fad3017156802bf6d6ae61f3e1ef9717b8a7191fde"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/loot_table/blocks/t_iv_t_v_transformer.json"
+hash = "7e2a90ba4ba5517b9deb7cf2e01320067e3b3dc62f473a38886c56fda35418c2"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/loot_table/blocks/t_v_energy_input_hatch.json"
+hash = "1afef48e4960e42abdb1175e2fbf2f5e95795dac81b6fd733c0e4004dab05b9c"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/loot_table/blocks/t_v_energy_output_hatch.json"
+hash = "8542d9c14729b3486b43f51d8beb3e59d408e943f784b3461d1a46f0dd982bbb"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/loot_table/blocks/t_v_machine_hull.json"
+hash = "74d2fd9cf9a26a7d1413169bd1516744c16afb915b637fc5fa2edc3c5b17edf5"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/loot_table/blocks/t_v_storage_unit.json"
+hash = "a2dca607d915814b7cbb7e48d1ac042da5da499c1f5d42b5e5d3020d11aa9367"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/loot_table/blocks/t_v_t_iv_transformer.json"
+hash = "88f6b6755b762fce27e2ddb0c31b2139f6650e25007076e909758b6790b73a5f"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/loot_table/blocks/t_v_t_vi_transformer.json"
+hash = "67ee2c1c7171fe893efae24fe37ffa24bd1bb8a460cdd3e41bf52e0ebf14b388"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/loot_table/blocks/t_vi_energy_input_hatch.json"
+hash = "82a4b1e6df2f31b94e36b50cbd2413f56d1ab4b278b77c1f4d535acad9721853"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/loot_table/blocks/t_vi_energy_output_hatch.json"
+hash = "f3536e62e1bbc14e2a75d26bb4e6bd801fab8cacb240e55fed40b3600f716448"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/loot_table/blocks/t_vi_machine_hull.json"
+hash = "81a32af82268d98280c80d46e4ec677f4b4411dd815deefdfffac2933ebb038c"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/loot_table/blocks/t_vi_storage_unit.json"
+hash = "c6dffeaae84bc767cfd9f24ae94769ec391ad8004fba9701588e50f5e3756728"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/loot_table/blocks/t_vi_t_v_transformer.json"
+hash = "cbc9a58e8f1f6c6d460500f5b3484d986d6a975c70c9fb4187ae8f62a3bf4578"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/loot_table/blocks/t_vi_t_vii_transformer.json"
+hash = "dd3b47236d41279d8f292b5acd139d8e4d6c315739b514828ee8fafc61193add"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/loot_table/blocks/t_vii_energy_input_hatch.json"
+hash = "c525cd64c3e473527cae779f2d19c011967df7f139fd419cd7f27889f98e1070"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/loot_table/blocks/t_vii_energy_output_hatch.json"
+hash = "15b49875ab8eedb3a28628ad7ddf27e5cdb638975772c6127bf5e4adcc735b1f"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/loot_table/blocks/t_vii_machine_hull.json"
+hash = "526a83f9c8348b851c2a520c5295bd81a3e87254fb0596868a0354ff87bb467d"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/loot_table/blocks/t_vii_storage_unit.json"
+hash = "eafc888da397d167e4c705cec5ebbfe2e408628285a05a110927863abde33b68"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/loot_table/blocks/t_vii_superconductor_transformer.json"
+hash = "43035d7ab9315c127614aaa44179a4bb78c2b03383d1cc2ac215e5d41c4fbe53"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/loot_table/blocks/t_vii_t_vi_transformer.json"
+hash = "fa551d959cbd48ffdaeb1cf81618a71f44ca94bc3999918fb900bfc58d619771"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/loot_table/blocks/t_viii_energy_input_hatch.json"
+hash = "39dcfec3c3cd1995e496d7eec60025311253fc362c4a1b18d7c25c00cc2af240"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/loot_table/blocks/t_viii_energy_output_hatch.json"
+hash = "45dc1d4f0216cb8fa93a2b89c356d6c8eef3d51dea763f5323ea776e0079f107"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/loot_table/blocks/t_viii_machine_hull.json"
+hash = "84947460476ba168db3f774e12911183357fdc23a0e7e81954977312ffd0fd89"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/loot_table/blocks/t_viii_storage_unit.json"
+hash = "8540e1dcf6d9177aa911e34c9c20b10396654465fe7f814b046dff0b6d509ad0"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/loot_table/blocks/t_viii_superconductor_transformer.json"
+hash = "5d9a4f408827407054f2ae63a34f117df8d93f7a78b72267b609568aae5624f4"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/loot_table/blocks/tungsten_coil.json"
+hash = "e81a981accf27f9020d02725447da9349608632b1921a9a2163d75ef7a470bf7"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/loot_table/blocks/vanadinite_ore.json"
+hash = "72e536c1c92de0cc370f980e6e5ffd5da7e39781f82041a1382af6a5dbf3b162"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/bauxite/macerator/ore_to_raw.json"
+hash = "a621530723becf8624e41ebcd159602f9452200e5cd9b7f61549d3aee364da6a"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/bauxite/macerator/raw_metal.json"
+hash = "afef347e300a2facb5f4e8702f9c67de8309ffa5435cb57e166cc9c6ab1119d2"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/glass/craft/dust_from_tiny_dust.json"
+hash = "9894a24584d2a377b4692bcd922cc922128f7e471261f9c650fe6a9666d29466"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/glass/craft/tiny_dust_from_dust.json"
+hash = "b3ce3baee01b506b41417526bfe7b2025af964bc684f8efede53b1711360e2d0"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/glass/packer/dust.json"
+hash = "d3cb967f161e46132bcbdd98ca3370ac2aa1e4ec9b8d1901ef03e152943b6996"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/glass/unpacker/tiny_dust.json"
+hash = "7deb2889fd60c98c537081839c7ae4dc320a3acafc1dec01aefffa67c9157dee"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/limestone/craft/dust_from_tiny_dust.json"
+hash = "85a72b4bf3af9e912116587b8dbc5b0706a04481dedfa9dd87903db16f017d43"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/limestone/craft/tiny_dust_from_dust.json"
+hash = "b1208a73826b423543cd3fbd6794abbe3eafaad222b4a20380b2630b8e57937b"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/limestone/packer/dust.json"
+hash = "f671aee8e1f45cc2aa5ca706c1fac99170682338a60096dcbe98f0b8051fe376"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/limestone/unpacker/tiny_dust.json"
+hash = "07139fbc191b99d60c8f6c85c22e0edc01ed1107ddbe3ffc023bb36f7e0c70ad"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/nichrome/assembler/cable_styrene_rubber.json"
+hash = "16a54019f8794c2ae719dd8159fc1a4363761efa3859669e9a980f4f866f996e"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/nichrome/assembler/cable_synthetic_rubber.json"
+hash = "5e315c55827a4e276cd2a79027426aa9ee795c85cec54e505981b95e04ad671c"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/nichrome/assembler/coil.json"
+hash = "706c45dc743967e37e211091afe84508bf0036aab6c2e7790674e009d26c61f8"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/nichrome/compressor/double_ingot.json"
+hash = "ca38700c3288f9f5f4cc09c93ccafe2e98cb8f9fa771b6198246004409a3cd9a"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/nichrome/compressor/main.json"
+hash = "44a2fc0347149fadc5f1ba691bc8f97302102b6a6fbb1210f7e1ec5c276f9fdf"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/nichrome/craft/block_from_ingot.json"
+hash = "ad71ea5fca0699bee94987dcc49c136fc06e9b39e38591ff7061157d9f8295e7"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/nichrome/craft/cable.json"
+hash = "3758e17c5dd170c62fb24a6e9250dbdb6dfbb573f5630f7d16a34d486239c8f6"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/nichrome/craft/coil.json"
+hash = "d1b36550ea9ea0dd786fd7a761b250d2d8fda2b8ef94034e1f44449897865e3f"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/nichrome/craft/dust_from_tiny_dust.json"
+hash = "582307d3f72e34c55961c0789d36984fbc34766bc6207aaff318cb2200ee689f"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/nichrome/craft/ingot_from_block.json"
+hash = "fd71d33b4f51acd37a196a62e44653f7423f01941cc08adc41fbe9be54718216"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/nichrome/craft/ingot_from_nugget.json"
+hash = "0718f3db61563791328b613ed7d85c0783d4c72fbc5ec8d510831c14f3f2fffa"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/nichrome/craft/nugget_from_ingot.json"
+hash = "4e403720346257fc15c0afe1c273b12513bb052c9d1b3438d0bcaf3fca906183"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/nichrome/craft/tiny_dust_from_dust.json"
+hash = "204a733ad5b6f21f76fdf54a45dd58a7e57389d8d371801c9c0d33ffc06a96a9"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/nichrome/macerator/double_ingot.json"
+hash = "c3984399948a0b8e0825c9c26cd46503eb29f02a8added473d16d8b33f25e2e7"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/nichrome/macerator/ingot.json"
+hash = "4dd0cceaf43d623319c71b66477486a45b4a8bda37ef79de2a7f3bbe0bd0d677"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/nichrome/macerator/nugget.json"
+hash = "ccb255d44d597e292132ab079fad3fb49a71575c0f808ae25167d2850cb393b7"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/nichrome/macerator/plate.json"
+hash = "c18837563c7fd37053cccaaf685a74124f17722b13f22d95c3b445360c6eea07"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/nichrome/macerator/wire.json"
+hash = "5ec55b7985800e38a0b58a94946871c7e814647192a7353f3f840c20ab87a19d"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/nichrome/packer/block.json"
+hash = "f66d9a5f9388d5a4071348975c551b70d85b55c793743d7535e3d6e74eb3b37c"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/nichrome/packer/cable.json"
+hash = "318ffb3f16460b2e971b3c27a4dbf9b28d608eee1b63a24e800e79840f4c9259"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/nichrome/packer/double_ingot.json"
+hash = "d1cd0626fc778c97f0ac5d54a136e13e0870a2930dc9d2e2fb44f0ff7f577ee4"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/nichrome/packer/dust.json"
+hash = "b40710db9d15410bf4bce3c91e668a9294572623868513fd18355fbb07361a16"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/nichrome/packer/ingot.json"
+hash = "d3382302deb71f629fe1cdd755832204c7c9fcc2ed63e47d323705924d4ad788"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/nichrome/smelting/dust_to_ingot_blasting.json"
+hash = "fdd00e2e3df5831f37c683bb113a787b099a9fd7e8e70aedbfb231b93aa932bd"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/nichrome/smelting/dust_to_ingot_smelting.json"
+hash = "29f56451cc210b45cf0a06d74b1ae4b4d3548a2957cdc6ac07b0d4b1e6699cbf"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/nichrome/smelting/tiny_dust_to_nugget_blasting.json"
+hash = "51cb5c0d77f1ae6bd56bc5897a2a5132f96ee5f63fc7fca5e0c4479c4f8be802"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/nichrome/smelting/tiny_dust_to_nugget_smelting.json"
+hash = "ad3d69038ce304cb61f41d225b456566c3aee0247226ac9e3913179909ef014d"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/nichrome/unpacker/coil.json"
+hash = "e1e8390d3b524ebee2b44e00b115859a955c048bd52625fc389f2e7303320dfd"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/nichrome/unpacker/ingot.json"
+hash = "21612194727180ccd09e24f990bcdc71d0a6402317cae008e59544717e75d4fd"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/nichrome/unpacker/nugget.json"
+hash = "314b8b2b40dc691e34fafbe573852dd574f99063f1ea3db3863d4e9348ac9a28"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/nichrome/unpacker/tiny_dust.json"
+hash = "4f9f951d6f4fea69c0a0e49d50090c678f6a1a4de4371605a9f146fefaf365e2"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/nichrome/wiremill/wire.json"
+hash = "306a7a610a1abb71ade37120e20ce92f4470bdbd3d62840a7b3061c66fe4966e"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/silica/craft/dust_from_tiny_dust.json"
+hash = "3f43a7c9642f64646c62d11b186dd2c0157c8e73adfa489e6248f42caff0d48a"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/silica/craft/tiny_dust_from_dust.json"
+hash = "ab3b3ba3ba5c0619f47259e67c82d9c8a859b85c3eb023c0a78c3b5a5621288f"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/silica/packer/dust.json"
+hash = "def9897d7483a9edf5b938242682420d77a4fe15b429946ac13ca7a86697b273"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/silica/unpacker/tiny_dust.json"
+hash = "942dcf4f7825db6121a818d182a609d4a33d7162f9e4a9999ba9f798bca6cfff"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/tungsten/assembler/cable_styrene_rubber.json"
+hash = "365f3b7446bcf880c7c3b7aa2184fc8980da8c57b722cc36811a82f58739c139"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/tungsten/assembler/cable_synthetic_rubber.json"
+hash = "d6dbc20a6e9f230cea9396a02cecf8cdba544b5dfb3f7cb27c46b7e3f3d8f188"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/tungsten/assembler/coil.json"
+hash = "d3c267a74e07297a9b0739de8510b82783572bc387eedefbec80bb8526b405b3"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/tungsten/craft/cable.json"
+hash = "fcca9d8ac28be7404c12372673104300721199faef3214e85419f5ce60670541"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/tungsten/craft/coil.json"
+hash = "000c484d06ca170c1a4455c8dd38f886693a8644893a45b128b4cafd59fd7d73"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/tungsten/macerator/wire.json"
+hash = "60c4f3e64eacdc4049866564660a1c7f15390c00d780504252ed5b960d6bce32"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/tungsten/packer/cable.json"
+hash = "ea41dc7f47f56e93fd8c2a0c0e6e99f3489033506dc4a0a1daa17c9349c1f14e"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/tungsten/unpacker/coil.json"
+hash = "b891f7bf4f83018699b5fbed3b18da4df96d38c3bef67a184e47b27ce6e827ad"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/tungsten/wiremill/wire.json"
+hash = "660f29181c03c12ef265247066f9ae8be7ab519956718857b56209a3b954e8af"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/wrought_iron/craft/dust_from_tiny_dust.json"
+hash = "a716cf6147e29f3593ea3b47d6574d0629a385ceea0ac8c197bc58fcaba87141"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/wrought_iron/craft/tiny_dust_from_dust.json"
+hash = "29445f1e16f66a8562ee54a506b2215ae2b31a9f74c15ba6def250e36729abcb"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/wrought_iron/forge_hammer/ingot_to_dust.json"
+hash = "a66f90d80200caf2d39be1a8a4fa65c02fb4864b54db5d7ed1eaddbac46e5649"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/wrought_iron/macerator/ingot.json"
+hash = "d156698ea2a1ed58333c224a498e1e98588f80e2ac8f555ded37d5e0d70959cd"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/wrought_iron/packer/dust.json"
+hash = "42362c4c670fe3b01bb6c2bed7ff408fac008ac483c73c555400d4cc5a6f85b4"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/wrought_iron/smelting/dust_to_ingot_blasting.json"
+hash = "2187558fde02df0671198c6954f66973315d22027bfd1ec918674960d87907b5"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/wrought_iron/smelting/dust_to_ingot_smelting.json"
+hash = "6f4ccf3cc71275b1dbf71c8bc4fee41bdaf22304bfa0f9aea9d14a60fde1687d"
+
+[[files]]
+file = "kubejs/data/modern_industrialization/recipe/materials/wrought_iron/unpacker/tiny_dust.json"
+hash = "6fd8fcc1f546f2aed741adb3439dba5e8ff39d4db895e886bd36dcb2f3c67d72"
+
+[[files]]
+file = "kubejs/data/neoforge/data_maps/item/furnace_fuels.json"
+hash = "a3b23f70c6a7bd780c046b0afeeddc4a0b27250ef4e14fb12ee470b07b034f2b"
+
+[[files]]
+file = "kubejs/data/oritech/neoforge/biome_modifier/oil_spring.json"
+hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
+
+[[files]]
+file = "kubejs/data/oritech/neoforge/biome_modifier/oil_spring_desert.json"
+hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
+
+[[files]]
+file = "kubejs/data/oritech/worldgen/configured_feature/resource_node_common.json"
+hash = "a0ec53029e0af8b8a0554edc6a1d2fa430ecbff469d414228a4195abbcfcc34d"
+
+[[files]]
+file = "kubejs/data/oritech/worldgen/configured_feature/resource_node_other.json"
+hash = "ffb3b434b570421ce617c5f9cd0e9f81c1d70a5eed925e4bc5c0f2a9019b9689"
+
+[[files]]
+file = "kubejs/data/oritech/worldgen/configured_feature/resource_node_rare.json"
+hash = "9ddd2403ac610fa3a39cfdfdb410fe664c1fa2840bdf5dd54544dcc63fe15038"
+
+[[files]]
+file = "kubejs/data/projectengineered/pollution_emitters/boilers.json"
+hash = "4491cd096f200db974bae89c42f0d7ee3d93db6ac24f9f882250bce006a5827a"
+
+[[files]]
+file = "kubejs/data/treetap/recipe/id_menril.json"
+hash = "2d5b6a91435c482f8df1d4a98ff4404c0e6feb37b87e0a65726562fc04b102e5"
+
+[[files]]
+file = "kubejs/server_scripts/food/baking.js"
+hash = "6773c5bdb914405c218583d7b70af38aa3042ce9a7902cb0cfa560f3e654d969"
+
+[[files]]
+file = "kubejs/server_scripts/food/jerky.js"
+hash = "9f29833666d0e9172e47e3eda8e2efba0129c046938558c0fc4a39e5426397db"
+
+[[files]]
+file = "kubejs/server_scripts/food/pam_cooking.js"
+hash = "7d0ebb76c6e6777eb24906fad0c0a53d735d56b91e399d6e34977638366fc0a6"
+
+[[files]]
+file = "kubejs/server_scripts/lib/loot_helpers.js"
+hash = "f14c0986717176049bc40350328f419140d18dce7b849ed5050304063580ca7c"
+
+[[files]]
+file = "kubejs/server_scripts/lib/material_definitions.js"
+hash = "5694864e395ae9612c3936bb39187793496d692d181e981a69fafdf6c088989f"
+
+[[files]]
+file = "kubejs/server_scripts/lib/recipe_helpers.js"
+hash = "293e4421a803e137183fcbc79abf91f3bd953b51753ab1bc142aa9cbbc349de1"
+
+[[files]]
+file = "kubejs/server_scripts/lib/vein_definitions.js"
+hash = "13f4596d289f2634d2b9af4c76e0e46298e8957d55d72b4d107d1b4deb1575a5"
+
+[[files]]
+file = "kubejs/server_scripts/machines/animal_trap.js"
+hash = "fd4ad7965f05bd6a0414595e40056f902256d0104d947db1fe316a33844952a1"
+
+[[files]]
+file = "kubejs/server_scripts/machines/bronze_machines.js"
+hash = "302fb154523f742a0246f342cd6285b1a4018a2eadc62dfc632164c71600d9a5"
+
+[[files]]
+file = "kubejs/server_scripts/machines/decor_conversions.js"
+hash = "f4093a8acea29039da07db14ab68cc6f1331cbe44c0a66c8121f82fea9f1e793"
+
+[[files]]
+file = "kubejs/server_scripts/machines/decor_furnace_fire.js"
+hash = "54ad2a8b4bfd29b94ae54841bf5b65cc0b393908561a08a606964f44f2088d10"
+
+[[files]]
+file = "kubejs/server_scripts/machines/ebf_coils.js"
+hash = "690286981ac49db51a0b416e4dd4d9cea0fb14f1a5c1adfca3c49a178b8e4197"
+
+[[files]]
+file = "kubejs/server_scripts/machines/forge_hammer.js"
+hash = "3d62c4e9d823a47c065567dcd874320a7cca66fc20518243f0ab498dd6ed057f"
+
+[[files]]
+file = "kubejs/server_scripts/machines/furnace_core_inputs.js"
+hash = "882d600a6479f8fb002b711ff8d8477b7f5fa05b70eb40f610e4c8ba7ef24767"
+
+[[files]]
+file = "kubejs/server_scripts/machines/furnace_cores.js"
+hash = "326376fa6f19edd1eee42bf610a73027c3ee2c6dae765f73316a41b483d6d028"
+
+[[files]]
+file = "kubejs/server_scripts/machines/kiln_recipes.js"
+hash = "0f5f0f721c864c7b95e72b66ed3006e75de571854428d494f96e6d2424573d89"
+
+[[files]]
+file = "kubejs/server_scripts/machines/large_solar_boiler.js"
+hash = "058018fc8d1b3b3386bdab2df5040d52e045e1de7c6a732bfae8d43baad61223"
+
+[[files]]
+file = "kubejs/server_scripts/machines/medium_steam_boiler.js"
+hash = "c60ce2d4b7538333d3d95559dd51990b91205cfb0aeea142459355d90283e6ad"
+
+[[files]]
+file = "kubejs/server_scripts/machines/pistons.js"
+hash = "b53e7c9c4411f68f75935d7e8ea99055d241f9f950908a763c2f31f25b1583fd"
+
+[[files]]
+file = "kubejs/server_scripts/machines/primitive_coke_oven.js"
+hash = "df8ecbeabe31612ccfd821ba49d29bf4d755cd365b00bc8006d7195cbb22493c"
+
+[[files]]
+file = "kubejs/server_scripts/machines/rain_barrel.js"
+hash = "579aad45b606c53b0230a1e1f7f39eb8a25120563d787f92270cc5204289bd51"
+
+[[files]]
+file = "kubejs/server_scripts/machines/remove_furnace.js"
+hash = "c61967c409e8a0b7c69cc6045ae2ce0f486ceffd365786f1a429758dab4e8684"
+
+[[files]]
+file = "kubejs/server_scripts/machines/silentgear_anvil.js"
+hash = "f808473d0915b6c3c3a2f048446406089121d92ab629c0f66977595712b05e70"
+
+[[files]]
+file = "kubejs/server_scripts/machines/steam_blast_furnace.js"
+hash = "1da0bc90f8805a3813598f67a1d5f170229851608e7d84e13f8e7797657c475f"
+
+[[files]]
+file = "kubejs/server_scripts/machines/steam_quarry.js"
+hash = "3d740c817568666d767010c5b88c2959843da29c365738637ca9f7f3f2fae237"
+
+[[files]]
+file = "kubejs/server_scripts/machines/stone_age_well.js"
+hash = "6a233ffae75262c183df2ba522c8bcf2ac99be42643fa6b65caa9c3ac4a930a5"
+
+[[files]]
+file = "kubejs/server_scripts/machines/stone_furnace.js"
+hash = "0f96f841a21c8e1c0cb272b6d446e62f3b207f76ef115bc1ecac6117e7f82ade"
+
+[[files]]
+file = "kubejs/server_scripts/machines/treetap.js"
+hash = "2b2f951f6041bd25b3c034e1958070bcbabcd92ac94429e1acccc33bcfb703c3"
+
+[[files]]
+file = "kubejs/server_scripts/materials/alloys.js"
+hash = "6e2d19c9259c08c88c24d31040119b6744d7f8731b3871b70a76f92596f026b8"
+
+[[files]]
+file = "kubejs/server_scripts/materials/biomass_meal.js"
+hash = "3a96a54abb91ace05895cad69894edbe4a1e343f06d4778f4cdcdb26e10ec4d3"
+
+[[files]]
+file = "kubejs/server_scripts/materials/boiler_fuel_tags.js"
+hash = "6e8d3a0e691d5877d7c5b7d1d87401a34733905d721716a61d47377804bf92ff"
+
+[[files]]
+file = "kubejs/server_scripts/materials/brick_blocks.js"
+hash = "56fb63fbc3ae4eccf532dd9af342728aa09aa7afc300ec1201af9e242a69a7bb"
+
+[[files]]
+file = "kubejs/server_scripts/materials/bricks.js"
+hash = "a3d0169ca6444cecb1b5a04bf04d4d1118c4ebcf8bd0d42b832713795116bbbb"
+
+[[files]]
+file = "kubejs/server_scripts/materials/chains.js"
+hash = "8ec83c124ac23d8860da8bba72210714f6b1c1c767708ce2ecdcf42434a1eadf"
+
+[[files]]
+file = "kubejs/server_scripts/materials/clay_and_bricks.js"
+hash = "a2468797241de345a79070ba096f808acada43af03a73170011765229282e9d5"
+
+[[files]]
+file = "kubejs/server_scripts/materials/coal_coke.js"
+hash = "626b0c902a76a618193b33dcce9f7cb556b53994119b4fe39039e20233887956"
+
+[[files]]
+file = "kubejs/server_scripts/materials/dust_conversions.js"
+hash = "a233fdaaccd87719d1d150c4bc4c4751df497c5ca088e95f7556258d25439a6d"
+
+[[files]]
+file = "kubejs/server_scripts/materials/flax.js"
+hash = "a20f4681597badbd96fd2579b7734a1b3ed64b590c740c96a54b99569ef26094"
+
+[[files]]
+file = "kubejs/server_scripts/materials/ftb_gears.js"
+hash = "ee75a4319bdcb93bdb0ee4f69cb470ac28b07a356985728aada4836096adb4ec"
+
+[[files]]
+file = "kubejs/server_scripts/materials/glass.js"
+hash = "1ca5a7a7a13896ebe26844b38dd4cb70030cd3f2a9f6ef8377f0d7d46051ff97"
+
+[[files]]
+file = "kubejs/server_scripts/materials/glass_panes.js"
+hash = "0c608f6a09a27c0dfb41853f3cbcd46774de45f64c90baf279d215f0914e0ca0"
+
+[[files]]
+file = "kubejs/server_scripts/materials/ie_graphite_electrode.js"
+hash = "2c626977e2ebeb264f001c4f247022026b057c9920610c252351391841efe176"
+
+[[files]]
+file = "kubejs/server_scripts/materials/lime_mortar.js"
+hash = "fe59869586e9749742b909a20e64d85fd6ed769e806a167dc0ac4860fdbb9a0a"
+
+[[files]]
+file = "kubejs/server_scripts/materials/limestone_silica.js"
+hash = "dcbe7ac08b7c353387988d329c3d548bfb9652fbab1ecbf2e2a4ffcd06f48956"
+
+[[files]]
+file = "kubejs/server_scripts/materials/ore_grinding.js"
+hash = "4e3131e71ccc475483a332d0ffe3baadd315e1bb5fbebcf80cd4a35383fed034"
+
+[[files]]
+file = "kubejs/server_scripts/materials/ore_smelting.js"
+hash = "4bd40a241f596207dc9ef0b0fe67ba932b8e6d65dce9c393e1bb3d1e3783663e"
+
+[[files]]
+file = "kubejs/server_scripts/materials/rod_casting.js"
+hash = "1239d965ff200e6bd0eceb71b9114c4c9dba4bb4227c2bc800554bc6b3e05e44"
+
+[[files]]
+file = "kubejs/server_scripts/materials/smelting.js"
+hash = "a629b7b176a9de8bd1bd686e4d9e86ab119cde93182528edfcd7e065db63bd38"
+
+[[files]]
+file = "kubejs/server_scripts/materials/steel.js"
+hash = "6925e7149f6b382c919363b9dd36be57a3f8ce27f5c5721523dcf795acd4a18a"
+
+[[files]]
+file = "kubejs/server_scripts/materials/weathered_iron.js"
+hash = "edda582a5af6506637163fae3b51c4e2386ef3fa44547fe71f618c6dc0e38584"
+
+[[files]]
+file = "kubejs/server_scripts/materials/wood_yields.js"
+hash = "7330007737a8b8ea535d4a68db5e220f6718be71f8f8112da6b1d03c08afe6aa"
+
+[[files]]
+file = "kubejs/server_scripts/materials/wrought_iron.js"
+hash = "2cecdd183d527f5b9a8c09eabddfd907b0ef03fb5c3076b2a8502f50a8819a34"
+
+[[files]]
+file = "kubejs/server_scripts/mods/advanced_rocketry.js"
+hash = "f2a562567b0bfffa34287ac0004311bffafc85c4cf2eb32e009af05e5dec9335"
+
+[[files]]
+file = "kubejs/server_scripts/mods/backports.js"
+hash = "711bdcedb4b45ad4b319a137618a6ed84e9ce0808177e7fd26696320e6768d60"
+
+[[files]]
+file = "kubejs/server_scripts/mods/immersive_aircraft.js"
+hash = "50f1a9b360128d1c1a0416c58502d2576b8d49376e09d0f623ebae1c6cf60916"
+
+[[files]]
+file = "kubejs/server_scripts/mods/mod_overrides.js"
+hash = "7bb19eb98469d0ff9138654838672246580869abf1a0f9a659c7dc03f809b72c"
+
+[[files]]
+file = "kubejs/server_scripts/mods/oritech.js"
+hash = "52ef7028ea83f28ca90e81a4cdfe0a4a36d3346830a64c5cdc8727484041d775"
+
+[[files]]
+file = "kubejs/server_scripts/mods/pnc_tanks.js"
+hash = "1a23dcb4479efcd5a91a53755a1058e86599d126708a835cd0fb5150e5967303"
+
+[[files]]
+file = "kubejs/server_scripts/mods/productive_metalworks.js"
+hash = "8a589333de7ad84e070c0af903e6c340c23c2f1abd123668ddfdd559f0b83d99"
+
+[[files]]
+file = "kubejs/server_scripts/removals.js"
+hash = "0e506e659c521a0726c0cf679de4a47c034c0c5c9a94a82b4e1f52bbbd029458"
+
+[[files]]
+file = "kubejs/server_scripts/starter_tome.js"
+hash = "8fa7c2a23091f6f81d06ff117b164cbac896a530b8897fda8960196206c74bb6"
+
+[[files]]
+file = "kubejs/server_scripts/tags.js"
+hash = "d3493d873ee00e47efb45db7f27a656432a29b61416dc6a42bb690886892094a"
+
+[[files]]
+file = "kubejs/server_scripts/world/gamerules.js"
+hash = "af1371adb55e7874912c3fc639d25548093111b27d8ebaa52e4736643e30e7c8"
+
+[[files]]
+file = "kubejs/server_scripts/world/loot.js"
+hash = "e562d768650026291d17734df88203a74b259e9c05f3d1808268bd728bf32dfa"
+
+[[files]]
+file = "kubejs/server_scripts/world/veins.js"
+hash = "1842ffc7f426a4a2b37e1f10cf5ee0d140320ebea6fc7b4e46a23629665c843b"
+
+[[files]]
+file = "kubejs/server_scripts/world/worldgen.js"
+hash = "6259c5015a7768f665d96a122a986cb5686b30c6ddb4e853f8658a4ff2fd0342"
+
+[[files]]
+file = "kubejs/startup_scripts/bronze_machines.js"
+hash = "0fda377bb725b55fc86cf44dc0f1095f71015797abf56e1d3a517929c2250f1e"
+
+[[files]]
+file = "kubejs/startup_scripts/cores.js"
+hash = "5591a1c97d3d7b20378f49533a2c8c61ef814593b6940dc57bc44473052b9a71"
+
+[[files]]
+file = "kubejs/startup_scripts/decor_furnaces.js"
+hash = "7166c4bf74bddad7d9e94375eb583aa8413fec921d0163e7c5290c28e7f9792d"
+
+[[files]]
+file = "kubejs/startup_scripts/decor_poi.js"
+hash = "158f864b2ae28b6a9530ccaf71c7e7ed5723ea8952359d1f810137372a7246bc"
+
+[[files]]
+file = "kubejs/startup_scripts/dusts.js"
+hash = "15c3404acdbc70a7e4bb74b8fc56dee01693020b93055e932915ef1333119591"
+
+[[files]]
+file = "kubejs/startup_scripts/ebf_coils.js"
+hash = "936aea50e873f97e13cfbbceed910bac9c59b819d9787e17fc7ea90cc7281b8e"
+
+[[files]]
+file = "kubejs/startup_scripts/fluids.js"
+hash = "47017b1b12cba108e51fc476c4588429eff3422de96cc367e185cf8b51e80187"
+
+[[files]]
+file = "kubejs/startup_scripts/fuel_burn_times.js"
+hash = "f868713bcb50f74041f8d03e7e0fb827e1ca1f7bb78547811bf453df400cb9d2"
+
+[[files]]
+file = "kubejs/startup_scripts/items.js"
+hash = "8d0cfdb80c7e771423e05eb9cd2d978f20802234847d80111683a74f54a22edb"
+
+[[files]]
+file = "kubejs/startup_scripts/machine_tabs.js"
+hash = "44bb46e115d636daa4fff9310764e55aa6004efea30fb312a36a8e0eba2cd07c"
+
+[[files]]
+file = "kubejs/startup_scripts/materials.js"
+hash = "665ea8636c3efc9574594b6b0fb504a749dc0fc44398a4a968f66a0f7e014af0"
+
+[[files]]
+file = "kubejs/startup_scripts/mi_cable_tiers.js"
+hash = "36082bd13adcff7c9a1c88b1666426bdcbb32503f3a2b1f80040a1d11920cec5"
+
+[[files]]
+file = "kubejs/startup_scripts/mod_names.js"
+hash = "f655de73ae4aec7723c4e6bcacb1f3d40beb60ff1d3cc3b179cfe40d386547ca"
+
+[[files]]
+file = "kubejs/startup_scripts/primitive_coke_oven.js"
+hash = "89de7875c51f4d4b7ce5ad274114765391996b74a76aef63d9c1dda73732b444"
+
+[[files]]
+file = "kubejs/startup_scripts/stone_furnace.js"
+hash = "218fdca6df2eed5c8e3759699fe9fd864d98d148e96039105bf13e8f79b83270"
+
+[[files]]
+file = "kubejs/startup_scripts/vanilla_gear_nerf.js"
+hash = "3fa7d47cfcd0a79aeb4764f248ab1f51415ce456fd1110477adbeba07cc79e69"
 
 [[files]]
 file = "mods/actually-additions.pw.toml"
@@ -115,8 +2918,28 @@ hash = "7cd6286ad0975cce954e15e6611f4d592672db45fa52603161e8c3a9e338a4d8"
 metafile = true
 
 [[files]]
+file = "mods/advanced-core-info.pw.toml"
+hash = "f33400a5680925d19243bdf1d4a384d400b6e82d12c44c9f4e8275a42d7fa04c"
+metafile = true
+
+[[files]]
+file = "mods/advanced-loot-info.pw.toml"
+hash = "b09c7ab7f444942bb3de1b8ff8ea4d83b30e19928a268c189eba9722e44059a5"
+metafile = true
+
+[[files]]
+file = "mods/advanced-rocketry-beyond.pw.toml"
+hash = "9ec870b13695bbdfc0911b3a83dd69029d7b96de2c05aa6b08386d04970551bf"
+metafile = true
+
+[[files]]
 file = "mods/advancedae.pw.toml"
 hash = "361a6afe298a1a3265be267647ce95ae1743306a9b9e416c71887ca33ea14838"
+metafile = true
+
+[[files]]
+file = "mods/akashic-tome.pw.toml"
+hash = "039ecee245a68300feddca1ea7c7c98de9420cde01fbf32d9e01a1ff79e6c80f"
 metafile = true
 
 [[files]]
@@ -130,6 +2953,16 @@ hash = "3e902846339c2bb422d614993ba499fef007f185c9c29cb55804e3270ebb5ef7"
 metafile = true
 
 [[files]]
+file = "mods/apothic-attributes.pw.toml"
+hash = "39c77ded3382f9ccd9c93e3953f7426c27cd9f16e93224125f061ea7b519e087"
+metafile = true
+
+[[files]]
+file = "mods/appleskin.pw.toml"
+hash = "3f910a2722d6884203aba5eee8f5c129ea3c2e0b78bc683b2d7b5604fec755f5"
+metafile = true
+
+[[files]]
 file = "mods/applied-energistics-2-wireless-terminals.pw.toml"
 hash = "3c20a0801a1a000e6f55deb28d3c9e6165b4370bff93c7d59b054413f72272e9"
 metafile = true
@@ -140,18 +2973,38 @@ hash = "7ef227b056ff62f602db935025c9bf106b22bf1d4b77568d956b71c810c24c23"
 metafile = true
 
 [[files]]
+file = "mods/aquaculture.pw.toml"
+hash = "764c9077757330d64191b2461bb5d2277025bd9fe140c80d4a65a14e9502e8ff"
+metafile = true
+
+[[files]]
 file = "mods/architectury-api.pw.toml"
 hash = "9412ae80a3b8633c4b8507402610c4d8ad3e27809a27a9a76263d16fa7347b2e"
 metafile = true
 
 [[files]]
+file = "mods/artifacts.pw.toml"
+hash = "df0b0f316ef6a5c3225f8ee00e53085b404b4388bcf8f118b0be1835d4daa271"
+metafile = true
+
+[[files]]
 file = "mods/athena.pw.toml"
-hash = "38bddea8d550568799dd7f208c0bbe10280de3e456016a0d59aa20de112a2345"
+hash = "682fd4aef38fca5a2dee7cb858d6f64f81637b25f3f251e70a2b04b1a70aea5c"
+metafile = true
+
+[[files]]
+file = "mods/balm.pw.toml"
+hash = "a08668f08c95c4c28f37aeb856d2201512154d4e0cc32f538962ddcc7c017edc"
 metafile = true
 
 [[files]]
 file = "mods/better-advanced-tooltips.pw.toml"
 hash = "9009bd5cdcdbc6bc47a7fbb203844d9a551accdd796877bdba5233ac14bbd513"
+metafile = true
+
+[[files]]
+file = "mods/bookshelf.pw.toml"
+hash = "cf914684c4151076b726116a66f7bc81a6116655551bcce70a9e64e34e5aa308"
 metafile = true
 
 [[files]]
@@ -165,18 +3018,108 @@ hash = "5236616c5a6cd9fbe09e0e1ff1c86dab901c9e91b92aca8f23ec3e4c130c3f29"
 metafile = true
 
 [[files]]
+file = "mods/chalk.pw.toml"
+hash = "66a93f816beceddae4ed56e172ca1952b4eda2ec5d368e15faa950260a55ac11"
+metafile = true
+
+[[files]]
+file = "mods/chunky-pregenerator-forge.pw.toml"
+hash = "7be63eaec6a70605f2f21cc30f0889fb27978c2e2fe62ee4584210502289e77d"
+metafile = true
+
+[[files]]
+file = "mods/clumps.pw.toml"
+hash = "2e6a2f8c477128a76ef059dfef7ca8a1befa2ae0ebe7ae2171e716f0c905cd00"
+metafile = true
+
+[[files]]
+file = "mods/collective.pw.toml"
+hash = "ce2d04a38bb2f8571af2a3bc6781de4919276b215d596a2fd7f4ad52e664b4f3"
+metafile = true
+
+[[files]]
+file = "mods/controlling.pw.toml"
+hash = "6e7519fda96ab9b7d199cd9ba7d8c4098a60d2294445566383608ad85664d3be"
+metafile = true
+
+[[files]]
+file = "mods/cooking-for-blockheads.pw.toml"
+hash = "36653f8b0a058dfd69dc753d39818fcdb24524e2e77f79ed7f0aa15be0c34afd"
+metafile = true
+
+[[files]]
+file = "mods/corpse.pw.toml"
+hash = "40fc9e871f9d9b2d327ca708a4881b682ca5fa1b9cfea53e2f67478b64783609"
+metafile = true
+
+[[files]]
+file = "mods/crash-assistant.pw.toml"
+hash = "8cb7ed61c9d40c9f60a3c7d360f7fba1e3902a75127a6377ce2f0733825982d0"
+metafile = true
+
+[[files]]
 file = "mods/create.pw.toml"
 hash = "4b0ca63279620ec9ba4c63820a9d4f9ceea9b717227137ea19e5c420c820f858"
 metafile = true
 
 [[files]]
+file = "mods/critters-and-companions.pw.toml"
+hash = "e16341547a7e580456c1ec30e0b220ee6db94f40293b839e15d09d793468c0df"
+metafile = true
+
+[[files]]
 file = "mods/curios.pw.toml"
-hash = "6b6683fd8ec53d10d4fbef3b3d53922a1aaa8ef4d2e4b52bb819dc451f5d6b3d"
+hash = "c2121765fa3c0ec67eb205911cddd28db3ab08ad1c5d55336a9fd7b4fa88b626"
+metafile = true
+
+[[files]]
+file = "mods/custom-machinery-mekanism.pw.toml"
+hash = "c03ebc162f71010f09869864824076871bd9fa379048b1953fc8cc438a5f42b2"
+metafile = true
+
+[[files]]
+file = "mods/custom-machinery-pneumaticcraft.pw.toml"
+hash = "eea16564897f4dd7548a87d38e4e106ea4a3aaefe1473304850bcce1adcb046f"
 metafile = true
 
 [[files]]
 file = "mods/custom-machinery.pw.toml"
-hash = "f1a6c01198dc578ee874b0df014bbd1c9877af3d0b99913bf2e467c0b5752966"
+hash = "ffd6ceb640b8387858aa5692b911711d6750d5ea24080e4f3d0170bafb3547ea"
+metafile = true
+
+[[files]]
+file = "mods/dark-paintings.pw.toml"
+hash = "d23122c97b501ff3d1bc4992e911217e027177c17aa17256956b2e02e0254c4f"
+metafile = true
+
+[[files]]
+file = "mods/dungeon-and-taverns.pw.toml"
+hash = "042ff6bd1253a58e93d7ee172a2d565b0c8dedb1b88d0cb5ff7d2c9e73a04141"
+metafile = true
+
+[[files]]
+file = "mods/dyson-cube-project.pw.toml"
+hash = "1c8bced0d438028749bdae28d96647825ff469ec9780fb269e0ee421012aec64"
+metafile = true
+
+[[files]]
+file = "mods/easy-villagers.pw.toml"
+hash = "6c96305eaaddf8bb13c9454b7291ee884ebfef4c4b83649a5b99aa7fe1bd95d5"
+metafile = true
+
+[[files]]
+file = "mods/emi-enchanting.pw.toml"
+hash = "e5fc842d500bcfc7b82c631150c26a011ee40588676fe85235dba3d009459d3f"
+metafile = true
+
+[[files]]
+file = "mods/emi-ores.pw.toml"
+hash = "e2839cee5bdbe2415532858b6b39b13c23dfea06c0a35a790e4e665eb3d72573"
+metafile = true
+
+[[files]]
+file = "mods/emi-professions-emip.pw.toml"
+hash = "5f8a8312a385fa3e76102fe05f975573050641292664923b4db22abf828d2c27"
 metafile = true
 
 [[files]]
@@ -185,18 +3128,48 @@ hash = "8491436f99726aff4cd90644496679665f910b51822d9aac38401d0c70dfc61a"
 metafile = true
 
 [[files]]
-file = "mods/ex-pattern-provider.pw.toml"
-hash = "34060f845cd0e451231f2ca2f9d702b890f06cf98267275ff62324f20d85dd38"
+file = "mods/emiffect-status-effects-emi-plugin.pw.toml"
+hash = "e4d5a23da5099ddbe11d56b1f42c3a04cbb34000c78123f8924714a902ebb073"
 metafile = true
 
 [[files]]
-file = "mods/excessive-utilities.pw.toml"
-hash = "81f5fb487c7675b5be4af1ed90bcd784625d302700a2fe04edae519c0a7781bb"
+file = "mods/enchantment-descriptions.pw.toml"
+hash = "f9e6dd1d85322833d9d3440446e569340ef52e23a5ce2149ddedec1c49b24efc"
+metafile = true
+
+[[files]]
+file = "mods/ender-io.pw.toml"
+hash = "28d5c0cc35be79b14441223256cc4bceb6befe3cfd5e9c9c50824f4532a14789"
+metafile = true
+
+[[files]]
+file = "mods/entityculling.pw.toml"
+hash = "1ab3015569c9134e2a24ea65416eaa90df056dc19a228b8e5885ee95e23673b5"
+metafile = true
+
+[[files]]
+file = "mods/euphoria-patches.pw.toml"
+hash = "18e5023860d9c0aeafd6c900ee074ec5fbba62a87db3d07e8a514632b498bf4f"
+metafile = true
+
+[[files]]
+file = "mods/ex-pattern-provider.pw.toml"
+hash = "730b3d902ab6820070125a617bd22811e38948758d2a0a01d14b0fec92696d9b"
 metafile = true
 
 [[files]]
 file = "mods/experiencelib.pw.toml"
 hash = "832116ba3f826af7f8ccfc56d11c19a350cd152fe194f0d27c1b1c9f3db30ed7"
+metafile = true
+
+[[files]]
+file = "mods/explorers-compass.pw.toml"
+hash = "e206e53e79c196615bebfc9f5dfa943c11c1361e1c7dc4f8f952c86b95e0f0ca"
+metafile = true
+
+[[files]]
+file = "mods/explorify.pw.toml"
+hash = "ce332988cf7bf001e5589d3c42e5f59ba096fad100bff7036b06adae898286a2"
 metafile = true
 
 [[files]]
@@ -215,8 +3188,23 @@ hash = "dff824171060c79b327a4880c2f0546c727a041a489ef3af643ec2dcd9cd0c48"
 metafile = true
 
 [[files]]
+file = "mods/flat-bedrock.pw.toml"
+hash = "d17382ebb5d2d2f7e56e9fbb71b4b9d7ec9a61134dec3de9ef8bfaab876c205a"
+metafile = true
+
+[[files]]
+file = "mods/ftb-chunks-forge.pw.toml"
+hash = "fb08c651a13d41fc8512e6cddff76ff5acc06aa8bf453930c769cdfabadf1242"
+metafile = true
+
+[[files]]
+file = "mods/ftb-filter-system.pw.toml"
+hash = "8a133f808bce32c9a28edde809ec726800d5afa5c52458ed4befbd862dc9a013"
+metafile = true
+
+[[files]]
 file = "mods/ftb-library-forge.pw.toml"
-hash = "1c653566b0cea97e9282c23458a28b7de879e5fd226f5bb3455502adabfc839d"
+hash = "7b6106fe1b2d49a4ef126c49bdc59259734ff6f0c69911aac9c45f6c1c86c4f1"
 metafile = true
 
 [[files]]
@@ -226,7 +3214,7 @@ metafile = true
 
 [[files]]
 file = "mods/ftb-quests-forge.pw.toml"
-hash = "4c973a826e4e866c3fb4d1813ebdf649526af21a332a83856ae4a2fd57362283"
+hash = "3917248ee66d098492b2cb91160a28d3ae3c4b52485611e788c76444461721c1"
 metafile = true
 
 [[files]]
@@ -240,8 +3228,18 @@ hash = "55c21e0159f5509b84d1e1fa42c2e478a3600c43007ede829cad5839aaa1b8da"
 metafile = true
 
 [[files]]
+file = "mods/gateways-to-eternity.pw.toml"
+hash = "a918d214c27222c510f6526721a1c41b0111221ac348c7d20b2a28d4691dfdd4"
+metafile = true
+
+[[files]]
 file = "mods/geckolib.pw.toml"
-hash = "4cf7eb494f48576e28895ee5f362878f95c6bad65372666106140fdae82d0c4c"
+hash = "196cf656ac9680b747d4059ac3d5124800088a6e2bcbc2c5118b22d41e7d21fd"
+metafile = true
+
+[[files]]
+file = "mods/geolosys.pw.toml"
+hash = "6dc43c4618903b4a563294cb6925400a98adaaa6ee200616d5eef0b30a1e496a"
 metafile = true
 
 [[files]]
@@ -250,18 +3248,43 @@ hash = "9aafdd83668c1b903caf0245b0bf2de3bb743befaa78d39e74a95c9933d624ac"
 metafile = true
 
 [[files]]
+file = "mods/guard-villagers.pw.toml"
+hash = "21009cf776e3de7a0ac59d112cd04c1a72565eb3989432b5392c54d7882c1f9a"
+metafile = true
+
+[[files]]
 file = "mods/guideme.pw.toml"
 hash = "62637d9fa6059eee6042ffe48185a94621d4f45e0c3e77397b4e19cbbcbc59fb"
 metafile = true
 
 [[files]]
+file = "mods/hide-experimental-warning.pw.toml"
+hash = "35a5f2bdc4c1742c5d90760cc9ef6ee4afb543d5c5997b7d2d0a169281bc5e98"
+metafile = true
+
+[[files]]
+file = "mods/horse-powered.pw.toml"
+hash = "b3b92b53f37ee26588aa2b4ea6b11b21e19f46c86a0023538614fd1678f8a001"
+metafile = true
+
+[[files]]
 file = "mods/hostile-neural-industrialization.pw.toml"
-hash = "58715f1e32979c540ff0244ca5f72db36a6e846705d4cfc82a38f4878f594d23"
+hash = "30f148cb846ba16ba457f90676ddf35d310b2607c5284eec93c8b665049ca0c5"
 metafile = true
 
 [[files]]
 file = "mods/hostile-neural-networks.pw.toml"
-hash = "d8d964dfe772806533fde01d62bcc029e2232fe325d9097865a7397e5f598cf4"
+hash = "692dd645cc3fde405fb9d930a92e88f1de02f4249c4c52ad72a954176ad167a7"
+metafile = true
+
+[[files]]
+file = "mods/illager-invasion.pw.toml"
+hash = "0df4d594c97a09d3af58009cc93459afa4841b09c756f8fc71debfc83e36937d"
+metafile = true
+
+[[files]]
+file = "mods/immediatelyfast.pw.toml"
+hash = "87d5822fd5757378e66eb480206d9a5b20d6b26be6700afa8c2b08c5898ab80b"
 metafile = true
 
 [[files]]
@@ -275,28 +3298,48 @@ hash = "901106fc6fcb4dcb86c13dd8c1dfb0d26e048387fec5bd610d06082242bd786a"
 metafile = true
 
 [[files]]
+file = "mods/immersive-petroleum.pw.toml"
+hash = "d5496dcb36c7417e52d568e060077d79e2dac2cb7686be9739941c841a644254"
+metafile = true
+
+[[files]]
 file = "mods/industrial-foregoing-souls.pw.toml"
 hash = "a997c2462d8501aca9e25e7659cfcafd0736f6ff16bdfc46f0a4020500299328"
 metafile = true
 
 [[files]]
 file = "mods/industrial-foregoing.pw.toml"
-hash = "7f8fdc1a570000b9e4fb07a77447b5579266848b7486f6b8992ac4506d8e2524"
+hash = "ba23075f690dafeee159499714c2810736e37f362e509763fcf3a838027181d0"
 metafile = true
 
 [[files]]
 file = "mods/industrialization-overdrive.pw.toml"
-hash = "1e2c9b6c6e8214dddf8f9d867bf3859ee0d790bf74cb6bdb0bca4ad87cd1ff58"
+hash = "d47b1a067def057715d581ddaa88ea30357d85d9c85354b888b905b754e33325"
+metafile = true
+
+[[files]]
+file = "mods/irisshaders.pw.toml"
+hash = "bc0ed43619af3b5e453ccb36412d72aef8d066594946a927155d2fbd440e4b40"
+metafile = true
+
+[[files]]
+file = "mods/irons-artifice.pw.toml"
+hash = "fd0273303acae4072f8ddc88089c270bd0c550c85d57a263395ba79b05503f6f"
+metafile = true
+
+[[files]]
+file = "mods/irons-lib.pw.toml"
+hash = "01e7bccb2e9592d445afa073b52ef4d83c3dc02f1d9269a0b7e937a16245023c"
 metafile = true
 
 [[files]]
 file = "mods/jade.pw.toml"
-hash = "4b0a995f7cfa19951ba585aa320a1f4ef1a755a38b608adcff2f9ddd156b195b"
+hash = "731076de8dbd5a87fe2b370ac4c23eef9d52e083d1b95c205cde2745463735be"
 metafile = true
 
 [[files]]
 file = "mods/jei.pw.toml"
-hash = "4a5ea596148af390e53eaa5225a5569f15cda6ace0c51edf9c6b175cf6030322"
+hash = "da80b93fd39a2c54c64360e4966e0029854356f29d85052f128db0496e1c31fa"
 metafile = true
 
 [[files]]
@@ -306,7 +3349,12 @@ metafile = true
 
 [[files]]
 file = "mods/just-enough-mekanism-multiblocks.pw.toml"
-hash = "df8734def5da91f5e78c468e41e64e32a54c504a006d3bb5615e789c325219a3"
+hash = "bbb880e43d194d68b3cd5916e7eb8886f3b15ba8a79845ff57f8492a37bcff6e"
+metafile = true
+
+[[files]]
+file = "mods/kiwi.pw.toml"
+hash = "1e7f71291308eed4e185a70f11df86a95f524fd2866026199fd4b43641f3940d"
 metafile = true
 
 [[files]]
@@ -325,23 +3373,38 @@ hash = "93f98a3019a5ce1bda97af2c3e937aaa2adbe4e4dce46e74b130d32cbfdc80a2"
 metafile = true
 
 [[files]]
+file = "mods/little-logistics.pw.toml"
+hash = "33a3d243059472644c61e4b5e544a9105b28421538b5e412b5c7ce2c4cc985bc"
+metafile = true
+
+[[files]]
 file = "mods/logistics-network.pw.toml"
-hash = "898ffd88bc9aa8d5ddf920ff77a9503f039861cac150d9ca0ae70371a5d97f94"
+hash = "aba85532d2f1dd9eb31428e1b769413e17747ab7a7710c5876ad847bc77f9837"
+metafile = true
+
+[[files]]
+file = "mods/lootjs.pw.toml"
+hash = "2bf24ba89ee34b9c0f698a2d3ca2c64eb7676407b56ab311fa91a8dd7a1ad4a9"
+metafile = true
+
+[[files]]
+file = "mods/lootr.pw.toml"
+hash = "ff152357ebb175e8e8c58ecda4f9814d398c5668f3311b0ad6a4afcb1dc26d13"
 metafile = true
 
 [[files]]
 file = "mods/mcjtylib.pw.toml"
-hash = "2ab9d8a4aab8a8ffc32d44e5ddb5f4c6fd51aed37782fbdaa559e8f7dabe23ef"
+hash = "14cd3e15cf967badc408fbc278a533cc266d85f70dfbbcafc0a152069fbe9d3b"
 metafile = true
 
 [[files]]
 file = "mods/mekagenjei-mekanism-generator-addon.pw.toml"
-hash = "347d12ca0b98a00e5c1a85817b3cf7d1013b3855d2342aaa95abc9dab7f1e614"
+hash = "1835686def20fd45755cd662c56e970e9014d21c754e86aada279262566ea036"
 metafile = true
 
 [[files]]
 file = "mods/mekajadeupgrades.pw.toml"
-hash = "20ba1021bb3047a3c56ffa39b40c97638211934b3fb129b9ee9b66e99387822d"
+hash = "250897aaa9534ea1f00ad836b249c5114f0fb5408aeeddad0d4f36034a960bb1"
 metafile = true
 
 [[files]]
@@ -365,23 +3428,68 @@ hash = "5d445e2ad3f047becc67fec1e8f3bf6fe22ade3a443ec301590d54d0f3b91f3a"
 metafile = true
 
 [[files]]
+file = "mods/mi-tweaks.pw.toml"
+hash = "0873b75d3d29732d9dfd77369c8b74c3fd98ede8a70f17a4fc05ea9b00fb06ba"
+metafile = true
+
+[[files]]
 file = "mods/mifa.pw.toml"
 hash = "c55f5ed9eab9e033c80f91bc1cbe14e34e4c3ef28160f1022cbdeff79fb55db1"
 metafile = true
 
 [[files]]
+file = "mods/mob-flow-utilities.pw.toml"
+hash = "a1a08beecce292cdd8525fe0f3b95371b1837d6f842d935be8cc6c50d518b68a"
+metafile = true
+
+[[files]]
 file = "mods/modern-industrialization.pw.toml"
-hash = "eae511d491b9dfee83bb29cdffd8944f7c92c4d17c9488d155499af31111e810"
+hash = "33052b9bf4ffb2155702363e7d784b24f83048a3247275f3b424f445bc44f70b"
 metafile = true
 
 [[files]]
 file = "mods/modernfix.pw.toml"
-hash = "1fae139080953d4ac5c894d72b7a8b205cd998dd347963c8ca295762995b32b8"
+hash = "fa50fe257fcd338c12dcfbc5bb145922dbad83b33677c4bb2cda9e4678f55008"
+metafile = true
+
+[[files]]
+file = "mods/modular-machinery-reborn-mekanism.pw.toml"
+hash = "8b572d8c82aff3aad184f4e7a8187d6b105012e350a54af3bf9dc6a9602562f3"
 metafile = true
 
 [[files]]
 file = "mods/modular-machinery-reborn.pw.toml"
-hash = "cc711865abe9b4e12fba9b2b99c78b6c0ca89569765022eddc27a90e413cd445"
+hash = "979ab08eb187d2755755070ddc69d42846aaa2f66ed9f8fe65e6aa8831c1cbca"
+metafile = true
+
+[[files]]
+file = "mods/mouse-tweaks.pw.toml"
+hash = "057044d2179d9e10b616ef8fa4cc870ad350842fc5c325ce0b3766160852cd13"
+metafile = true
+
+[[files]]
+file = "mods/natures-compass.pw.toml"
+hash = "2e9a8daaa0e0cc9cdfb67422e0f928f2db6a1f2984b8636eb2b5091c5fb23e29"
+metafile = true
+
+[[files]]
+file = "mods/notenoughrecipebook.pw.toml"
+hash = "966f66f406b1a504dac09aee9b70398b218bc187821e64bf30341b70cceb29e6"
+metafile = true
+
+[[files]]
+file = "mods/nuclear-radiation.pw.toml"
+hash = "f7afe64ed8b5c60b05e4d1fae5bd15adfd073eacad97df773b0341ec3d6d4786"
+metafile = true
+
+[[files]]
+file = "mods/nuclearcraft-neohaul.pw.toml"
+hash = "e7d8308bf6684867f880d6a67546b2c7fa8deaa71ce238d433a92bbec8583ffd"
+metafile = true
+
+[[files]]
+file = "mods/nutritional.pw.toml"
+hash = "026cc1099cac4ab5dc4ee32acd6aa1c26412566cf9f629a9c276e96bbfc75c71"
 metafile = true
 
 [[files]]
@@ -391,7 +3499,22 @@ metafile = true
 
 [[files]]
 file = "mods/oritech.pw.toml"
-hash = "9cf37ed80c80ec520ed5170d2aeea20eec6e2a1d45a5ea34b136555d6e94fc41"
+hash = "3a31ee3d66c53c3c7de39e4338f647642e66fa6eb1223deaa511c0c421737951"
+metafile = true
+
+[[files]]
+file = "mods/pams-harvestcraft-2-crops.pw.toml"
+hash = "6f9626c4489bfad0bdf6e1f0718f54c6652ba54ca51a18b14face54893a5f182"
+metafile = true
+
+[[files]]
+file = "mods/pams-harvestcraft-2-food-core.pw.toml"
+hash = "eb045b8823c41b658530d231ce14c53f43deb2981c17f03eb48d12cebb18f296"
+metafile = true
+
+[[files]]
+file = "mods/pams-harvestcraft-2-trees.pw.toml"
+hash = "d48697a0d75267fe97428fa6b8442ec419846d7396e2dc9b4dd2c90e13f17daa"
 metafile = true
 
 [[files]]
@@ -410,8 +3533,33 @@ hash = "91398d6341806e725e8d177880accf5348ad1792ffdff53dd7d58c355be4e2fb"
 metafile = true
 
 [[files]]
-file = "mods/probejs.pw.toml"
-hash = "7efe2d26a41f536a75a615a70216da61b0b39b4039ac24111ca013f4d6c943dc"
+file = "mods/polymorph.pw.toml"
+hash = "2e2af1cc71b69b26ae87bcb78d75fb0186d690ee1b85d8d4586eec112aa51b66"
+metafile = true
+
+[[files]]
+file = "mods/polymorphic-energistics.pw.toml"
+hash = "330eae6dd751b70d4761f5fb556bc476f693549f3eb42ff7f441e1cd5bfe3cfb"
+metafile = true
+
+[[files]]
+file = "mods/ponder-kjs.pw.toml"
+hash = "0704bcc5893c3f5e54570052641e758e45f0229e2e248ae0a3e424b95bc625a8"
+metafile = true
+
+[[files]]
+file = "mods/pretty-pipes-fluids.pw.toml"
+hash = "542bf3918f67ced10299c019cf14fa72f3b16e9d00b8247e6194880d471b1889"
+metafile = true
+
+[[files]]
+file = "mods/pretty-pipes.pw.toml"
+hash = "85064f8a797c2a52be805e288bb1bdaa6df3f1b731c86c11ea9b27e9e83cc9a3"
+metafile = true
+
+[[files]]
+file = "mods/prickle.pw.toml"
+hash = "eab2f56ff9135b3b7253ea5a73deae2f887e2876f5f0432936044a6e926937b4"
 metafile = true
 
 [[files]]
@@ -420,38 +3568,93 @@ hash = "694d12649998576224bbaa1b13939e1fd6e099320d73a0c5304e442f3c037652"
 metafile = true
 
 [[files]]
+file = "mods/puzzles-lib.pw.toml"
+hash = "611f589f0874ce5db4a2241421ce4453f9efb5bedf57e3f24c039a16a0e604c5"
+metafile = true
+
+[[files]]
+file = "mods/realm-rpg-fallen-adventurers.pw.toml"
+hash = "3b34bbad74f1d3474391def2c776b83e0b2a1735a2cacf38260a30355b04c4b1"
+metafile = true
+
+[[files]]
+file = "mods/regions-unexplored.pw.toml"
+hash = "c0cbef163bb6f2183f6db52e30a6284679e37a517d8deeeb5b18a2fdd622750c"
+metafile = true
+
+[[files]]
 file = "mods/reliable-emi.pw.toml"
-hash = "e44211cfe707e71e7db2544afc7a56aedfc9e54e51944fb12c7698317512dadf"
+hash = "fdeb5bd7644935c40f460d9a958a7accbfbeb80ba2b28c53b2c58a4c4f17100f"
+metafile = true
+
+[[files]]
+file = "mods/reliable-replacer.pw.toml"
+hash = "af54074c641de32a7cdc300ae317cb098ffda612844e97b391d17f1a740fa12f"
+metafile = true
+
+[[files]]
+file = "mods/relics-mod.pw.toml"
+hash = "172fe59575e57fff2ffaf461532c74b6bb7b7ce499adefd72b4f4038cc6ac555"
+metafile = true
+
+[[files]]
+file = "mods/reliquified-artifacts.pw.toml"
+hash = "2e73f2341a22c41bf6f536663fee383515c26ba2e64fd94265ee0886a93e90b5"
+metafile = true
+
+[[files]]
+file = "mods/replication.pw.toml"
+hash = "e0d3db92ec5e25b1dbfb8f62b3d5c21008b37e09b90516fc8b8249d52a508666"
 metafile = true
 
 [[files]]
 file = "mods/rftools-base.pw.toml"
-hash = "5c88e5a574bdc0e8eddd82ed48ecf6204e269ef1e553cb10e2b9b9375ed5743e"
+hash = "da02e044202732d8f89c9ded317b200f807ba1d60effb302cc9e7688fd90f494"
 metafile = true
 
 [[files]]
 file = "mods/rftools-builder.pw.toml"
-hash = "b8f1cb47d3884e320dfd4678c75e8946769810db3438ad93a4fa0f41c126d930"
+hash = "88eb44bbd9fe5bfaa0effb20ef0a84e4c9220175ba50f8d576ab024cbc7e7976"
 metafile = true
 
 [[files]]
 file = "mods/rftools-control.pw.toml"
-hash = "09c6d4edd66f60a60b59fc856c4b03b2837dff2e7808949f8e93233795c9ab1e"
+hash = "2a64e4e7c6ccacafce963aeb6a64f8db3813512e7d65a7ceb83407154e8d4797"
 metafile = true
 
 [[files]]
 file = "mods/rftools-dimensions.pw.toml"
-hash = "bce0fd007769e4a4b0f8bd2aa50ad3cb54e1c3e323301bc74610ac3e2cc7011d"
+hash = "eb45369462c82b596d03b2d552032cd0177d614a8a065d5b6a8df6641fbe9386"
 metafile = true
 
 [[files]]
 file = "mods/rftools-utility.pw.toml"
-hash = "9b8ec2a6fb1882d756e58f36680f8014c388a30d73970c9b33b1d06cc63b52e8"
+hash = "1b84751a7ae3c9174c8f990884d265c7aede5517ea2b0863c5c3e4ade992abb3"
 metafile = true
 
 [[files]]
 file = "mods/rhino.pw.toml"
 hash = "985a99f7465b68e43b98f3dbe1081b7113d957c7926a8caab163503528910f42"
+metafile = true
+
+[[files]]
+file = "mods/ruins.pw.toml"
+hash = "6298a8dc72b80271f35e8198b0336c423223100266c752b86c8575d6928e501d"
+metafile = true
+
+[[files]]
+file = "mods/searchables.pw.toml"
+hash = "b210b54498abff891f524a0ce32b7b81bfc88043604065bd4ece9e71c36427f4"
+metafile = true
+
+[[files]]
+file = "mods/selene.pw.toml"
+hash = "1a615bad011811e545f6954aa0ca39db440e013d71ac1d26d4a6dea27aa48e3f"
+metafile = true
+
+[[files]]
+file = "mods/shatterbyte-lib.pw.toml"
+hash = "8f6cfad3e81dd742e0e8a633f3d272c414c422be16f03dc8edea8e210b962d68"
 metafile = true
 
 [[files]]
@@ -461,12 +3664,52 @@ metafile = true
 
 [[files]]
 file = "mods/silent-gear.pw.toml"
-hash = "755810e71ed93c8c9b992a6163b5c3fe8fe27c5b46d075123e892f2d69a8b46c"
+hash = "5d4ebd6e6bb43b6572ea180dc2d6f68529dff3191b8a951c6836a3b30b06ed9f"
 metafile = true
 
 [[files]]
 file = "mods/silent-lib.pw.toml"
 hash = "c69dcffbc7e5fd5a78a8292d696d589be53e9a6c3edbb8317d9fc441b54589f9"
+metafile = true
+
+[[files]]
+file = "mods/simple-magnets.pw.toml"
+hash = "04bd0d7668e9a435a0ca553ad247636d74f3641a7542a170de6111cea852dea6"
+metafile = true
+
+[[files]]
+file = "mods/smithing-template-viewer.pw.toml"
+hash = "a7a9447d9d70093d54e1854fd66746df13495f96b948de37a34835266f873184"
+metafile = true
+
+[[files]]
+file = "mods/snow-real-magic.pw.toml"
+hash = "9dd47d88ab10416822bb964d7ae8d44e5b3c254c3079e876d6d6a36def332e5b"
+metafile = true
+
+[[files]]
+file = "mods/snow-under-trees.pw.toml"
+hash = "154762f6c15b811a588cfd8da49a3621f8cca2a5fd5964486e3f43feef7ed713"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "b78cef9ff647d522afd2ded8a0fd0f5538a93c7b7f9ac3c6f2fea0c2380f219d"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-backpacks.pw.toml"
+hash = "ebff4934cc1da6a0c75492c385ba5203b5dcaf94a1707259b401d51e7e3aee0a"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-core.pw.toml"
+hash = "99adff379cd30d5724e579d1af61106d31aaff45850790a9560614ed82e1af0a"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-item-actions.pw.toml"
+hash = "e8f7fa4e87b78903a49d23d205176c1d9a5f925b28a601fb698352507af4ee82"
 metafile = true
 
 [[files]]
@@ -485,23 +3728,73 @@ hash = "e520ad446364dff7dd50896108a96140f3f5598b72003dade5b17308fa9ef2a9"
 metafile = true
 
 [[files]]
+file = "mods/supermartijn642s-config-lib.pw.toml"
+hash = "2e42245826ce70d4ad673addb0e5244da388841f1484f03ee5a9426ee33b2229"
+metafile = true
+
+[[files]]
+file = "mods/supermartijn642s-core-lib.pw.toml"
+hash = "08cfe4e2396efb8867dca60c9dd13a56414dfda6eb832ddb48788b977f47a04b"
+metafile = true
+
+[[files]]
+file = "mods/supplementaries.pw.toml"
+hash = "27de993750a4553ecc08b62f88f79ac476f11d934167ce74ca1201a0c87bbf23"
+metafile = true
+
+[[files]]
 file = "mods/tectonic.pw.toml"
 hash = "3471aa37f60afd158148e97410c12fc3ab463a846c7d6bd227a1ebafec2223aa"
 metafile = true
 
 [[files]]
-file = "mods/terralith.pw.toml"
-hash = "f083c3cdf6aadc3b033e20ba8ccc929d5e1b86a0be50b05dc638d7f76dab5024"
+file = "mods/terrablender-neoforge.pw.toml"
+hash = "d77e4dc337b6090358c1ef01b0f99a8357e5279443e0e23e511de1be865c01c9"
 metafile = true
 
 [[files]]
 file = "mods/tesseract-api-neoforge.pw.toml"
-hash = "6ed9d5437e261519747b0c7dc1344d752163ef84686dc9f7c84305a883f3d4b5"
+hash = "632af78f3d22edffc23bc4ca4ad8764eb823f95f8eed9141d43c6f430a781cdd"
+metafile = true
+
+[[files]]
+file = "mods/tips.pw.toml"
+hash = "80c337f39bf8842d0e927f8a2fbe50566549e094ac84ee134a3cfd6977afcfea"
 metafile = true
 
 [[files]]
 file = "mods/titanium.pw.toml"
-hash = "01fa889082fbcae62d6dd07d4220032a1d4018edbcd82a28c54e44a8556157b2"
+hash = "fdf9bff65f31ef5756146b0043bddca021e62fa973e1db1d4e2b722d2e8c4b68"
+metafile = true
+
+[[files]]
+file = "mods/toast-control.pw.toml"
+hash = "59dba91bb98d9ec0b16dfd33cb975635a5b33a3c816b6c6a8f56d0416396b5e1"
+metafile = true
+
+[[files]]
+file = "mods/tool-belt.pw.toml"
+hash = "6e858314972147e4748f68e5ad8feb7039bfd8a885b952f9c3bf8d3a845e8dc9"
+metafile = true
+
+[[files]]
+file = "mods/treasuredistance.pw.toml"
+hash = "0d081ab462011674df91efe39094588305c40915c79fa13c63ff9302e9ccd775"
+metafile = true
+
+[[files]]
+file = "mods/treetap.pw.toml"
+hash = "6abadf314d58f219ec477a8cf99cfa8fe15a2ccf562a5f2253bb618a33cc7167"
+metafile = true
+
+[[files]]
+file = "mods/twigs.pw.toml"
+hash = "757a4a0665a8193e3a81d73836108e85a13d88f7f2a36ca8c39dbdd40f6a625f"
+metafile = true
+
+[[files]]
+file = "mods/village-spawn-point.pw.toml"
+hash = "546fbccc70b309b88535d2c3d4086ab8fcd2ada4d9f21c83066733b2106cd227"
 metafile = true
 
 [[files]]
@@ -511,7 +3804,7 @@ metafile = true
 
 [[files]]
 file = "mods/xnet.pw.toml"
-hash = "2f6b9a34215c8de94688f29f06f436754b54b868934d85a170e2fb9f272770b9"
+hash = "5ca040e19efeed0beea4ea14e220d1d985a3e8736f1f57bcb1442598737d9ab4"
 metafile = true
 
 [[files]]
@@ -521,5 +3814,30 @@ metafile = true
 
 [[files]]
 file = "mods/yet-another-industrialization.pw.toml"
-hash = "f9fade26ff43735474f2e21acb90e382c1686e41bb00f290b89c99a6e77fd225"
+hash = "b57732b2595a1def6a5062d9a327d8bdcf5e7c22a72c56a8a83668f1560e48b4"
+metafile = true
+
+[[files]]
+file = "mods/yungs-api-neoforge.pw.toml"
+hash = "a7f7162205a99fed65c2191907c00ee6a5f8a8a87cfd661e8d3829ebe346306f"
+metafile = true
+
+[[files]]
+file = "mods/yungs-better-mineshafts-neoforge.pw.toml"
+hash = "1c259e63d4a4a1f2b05eb7e68c8007f92274d2a012e951efdd8958c08985d315"
+metafile = true
+
+[[files]]
+file = "mods/zerocore.pw.toml"
+hash = "f60046584d023aaa0af0e8a1f3f021acb13121f2130f7c66b85e704da4d72643"
+metafile = true
+
+[[files]]
+file = "shaderpacks/complementary-reimagined.pw.toml"
+hash = "9f6038c878121e4c49ccc1494c3f8e9f999614e089207263c9920ce5bb94cc1b"
+metafile = true
+
+[[files]]
+file = "shaderpacks/complementary-unbound.pw.toml"
+hash = "aac46be3bcf68c96a60f274e389be639af700d66ebf32d2b2b931c5287ddc9cd"
 metafile = true

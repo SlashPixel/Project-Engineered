@@ -1,0 +1,10 @@
+[client_visuals]
+	PlanetSkyOverride = true
+	StationSkyOverride = true
+	overworldSkyOverride = false
+	advancedVFX = true
+	reducedMotion = false
+	singularityDistortion = true
+	# Default: 2
+	# Range: 0 ~ 2
+	effectDetail = 2

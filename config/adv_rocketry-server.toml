@@ -1,0 +1,224 @@
+[chunkLoading]
+	#Allow machines and remote operations to maintain their own chunk tickets.
+	enabled = true
+	#Keep flying rockets ticking, including across server restarts.
+	rockets = true
+	#Keep linked elevator anchors, destination areas and moving capsules loaded.
+	elevators = true
+	#Keep working orbital infrastructure, multiblocks and adjacent service connections loaded.
+	orbitalMachines = true
+	#Temporarily load railgun receivers and terrain-mining laser targets.
+	remoteTargets = true
+	#Temporarily load return areas for asteroid and gas missions.
+	missionReturns = true
+	#Temporarily load the current biome-changing satellite work area.
+	biomeJobs = true
+	#Keep linked, enabled wireless data transceivers and their adjacent buses loaded.
+	wireless = true
+
+[planets]
+	planetsMustBeDiscovered = false
+	# Default: 5
+	# Range: 1 ~ 1000
+	planetDiscoveryChance = 5
+	# Default: 5
+	# Range: -1 ~ 128
+	maxBiomesPerPlanet = 5
+	resetPlanetsFromDefinitions = false
+	ResetOnlyOnce = true
+	blackListVanillaBiomes = false
+	allowPlanetRespawn = false
+	forcePlanetRespawn = false
+
+[terraforming]
+	enableTerraforming = true
+	allowTerraformingNonARWorlds = false
+	# Default: 1.0
+	# Range: 0.01 ~ 100.0
+	terraformSpeed = 1.0
+	terraformRequiresFluid = true
+	# Default: 40
+	# Range: 0 ~ 10000
+	terraformFluidRate = 40
+	# Default: 1
+	# Range: 1 ~ 256
+	biomeUpdateSpeed = 1
+
+[power]
+	# Default: 1
+	# Range: 0 ~ 1000
+	solarGeneratorMultiplier = 1
+	# Default: 1
+	# Range: 0 ~ 1000
+	blackHoleGeneratorMultiplier = 1
+	# Default: 500
+	# Range: 1 ~ 1000000
+	blackHoleDefaultBurnTime = 500
+	# Default: 1.0
+	# Range: 0.0 ~ 1000.0
+	microwaveReceiverMultiplier = 1.0
+	# Default: 1.0
+	# Range: 0.01 ~ 100.0
+	laserDrillPowerMultiplier = 1.0
+
+[missions]
+	# Default: 1.0
+	# Range: 0.01 ~ 100.0
+	gasMissionMultiplier = 1.0
+	# Default: 1.0
+	# Range: 0.01 ~ 100.0
+	miningMissionTimeMultiplier = 1.0
+
+[stations]
+	# Default: 500
+	# Range: 1 ~ 1000
+	pointsPerDilithium = 500
+	# Default: 1024
+	# Range: 128 ~ 4096
+	SpaceStationBuildRadius = 1024
+	allowZeroGSpacestations = false
+	# Default: 1.0
+	# Range: 0.01 ~ 100.0
+	warpTravelTime = 1.0
+
+[worldgen]
+	electricPlantsSpawnLightning = true
+	generateCraters = true
+	generateVolcanos = true
+	generateGeodes = true
+	# Default: 36
+	# Range: 4 ~ 128
+	geodeBaseSize = 36
+	# Default: 24
+	# Range: 1 ~ 128
+	geodeVariation = 24
+	generateIridium = false
+	generateVanillaStructures = true
+
+[ore_generation]
+	EnableOreGen = true
+	GenerateCopper = true
+	# Default: 10
+	# Range: 0 ~ 128
+	CopperPerChunk = 10
+	# Default: 6
+	# Range: 1 ~ 64
+	CopperPerClump = 6
+	GenerateTin = true
+	# Default: 10
+	# Range: 0 ~ 128
+	TinPerChunk = 10
+	# Default: 6
+	# Range: 1 ~ 64
+	TinPerClump = 6
+	generateAluminum = true
+	# Default: 1
+	# Range: 0 ~ 128
+	AluminumPerChunk = 1
+	# Default: 16
+	# Range: 1 ~ 64
+	AluminumPerClump = 16
+	GenerateTitanium = true
+	# Default: 6
+	# Range: 0 ~ 128
+	TitaniumPerChunk = 6
+	# Default: 6
+	# Range: 1 ~ 64
+	TitaniumPerClump = 6
+	generateDilithium = true
+	# Default: 1
+	# Range: 0 ~ 128
+	DilithiumPerChunk = 1
+	# Default: 16
+	# Range: 1 ~ 64
+	DilithiumPerClump = 16
+	# Default: 10
+	# Range: 0 ~ 128
+	DilithiumPerChunkLuna = 10
+	# Default: 1
+	# Range: 0 ~ 128
+	IridiumPerChunk = 1
+	# Default: 16
+	# Range: 1 ~ 64
+	IridiumPerClump = 16
+
+[debug]
+	#Log every break attempt on Advanced Rocketry blocks and blocks near rockets, with the result at each event priority and one tick later
+	logBlockBreaks = false
+
+[machines]
+	enableGravityMachine = true
+	enableLaserDrill = true
+	laserDrillPlanet = false
+	# Default: 0.0
+	# Range: 0.0 ~ 100.0
+	crystalliserMaximumGravity = 0.0
+	sawMillCutVanillaWood = true
+	makeMaterialsForOtherMods = true
+
+[rockets]
+	launchBlockDestruction = false
+	rocketsRequireFuel = true
+	experimentalSpaceFlight = false
+	# Default: 1.0
+	# Range: 0.01 ~ 100.0
+	thrustMultiplier = 1.0
+	# Default: 1.0
+	# Range: 0.01 ~ 100.0
+	fuelCapacityMultiplier = 1.0
+	# Default: 1.0
+	# Range: 0.01 ~ 100.0
+	buildSpeedMultiplier = 1.0
+	gravityAffectsFuels = true
+	canBeFueledByHand = true
+	# Default: 1000
+	# Range: 256 ~ 100000
+	orbitHeight = 1000
+	# Default: 1000
+	# Range: 256 ~ 100000
+	stationClearance = 1000
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	nuclearCoreThrustRatio = 1.0
+	autoRetroRockets = true
+	# Default: 0
+	# Range: 0 ~ 1000000
+	transBodyInjection = 0
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	asteroidTBIBurnMult = 1.0
+	# Default: 10.0
+	# Range: 0.0 ~ 100.0
+	warpTBIBurnMult = 10.0
+
+[life_support]
+	# Default: 1.3
+	# Range: 0.0 ~ 10.0
+	jetPackForce = 1.3
+	# Default: 32
+	# Range: 1 ~ 128
+	oxygenVentSize = 32
+	oxygenVentVolumeBased = true
+	enableAtmosphericEffects = true
+	# Default: 1
+	# Range: 0 ~ 100
+	vacuumDamage = 1
+	enableAtmosphericNausea = true
+	lowGravityBoots = false
+	dropExtinguishedTorches = false
+	# Default: 30
+	# Range: 0 ~ 100000
+	spaceSuitO2Buffer = 30
+	scrubberRequiresCartridge = true
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	suitTankCapacity = 1.0
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	blockTankCapacity = 1.0
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	oxygenVentConsumptionMultiplier = 1.0
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	oxygenVentPowerMultiplier = 1.0

@@ -1,0 +1,17 @@
+{
+  "name": "Venus",
+  "star": "adv_rocketry:sol",
+  "terrain": "terrestrial",
+  "atmosphere": 1600,
+  "oxygen": false,
+  "temperature": 737,
+  "gravity": 0.9,
+  "orbital_distance": 72,
+  "rotation_period": 192000,
+  "retrograde": true,
+  "ocean_block": "minecraft:air",
+  "sky_color": "#d9a441",
+  "fog_color": "#b8862f",
+  "color_override": true,
+  "biomes": ["adv_rocketry:hotdryrock", "adv_rocketry:volcanicbarren"]
+}

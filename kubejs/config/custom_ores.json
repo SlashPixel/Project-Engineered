@@ -1,0 +1,39 @@
+{
+  "ores": [
+    {
+      "id": "pyrolusite",
+      "name": "Pyrolusite",
+      "host": "stone",
+      "shape": "coal",
+      "main": "#3B2F2A"
+    },
+    {
+      "id": "vanadinite",
+      "name": "Vanadinite",
+      "host": "stone",
+      "shape": "diamond",
+      "main": "#D9441F"
+    },
+    {
+      "id": "beryl",
+      "name": "Beryl",
+      "host": "deepslate",
+      "shape": "emerald",
+      "main": "#8FD3C1"
+    },
+    {
+      "id": "potash",
+      "name": "Potash",
+      "host": "stone",
+      "shape": "redstone",
+      "main": "#E59A8C"
+    },
+    {
+      "id": "gypsum",
+      "name": "Gypsum",
+      "host": "stone",
+      "shape": "diamond",
+      "main": "#F4F1EA"
+    }
+  ]
+}
