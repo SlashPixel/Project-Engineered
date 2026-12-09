@@ -4,6 +4,7 @@ ServerEvents.tags('item', event => {
     'minecraft:coal',
     'minecraft:coal_block',
     'minecraft:charcoal',
+    'modern_industrialization:lignite_coal',
     'mekanism:block_charcoal',
     'justdirethings:charcoal',
     'immersiveengineering:coal_coke',

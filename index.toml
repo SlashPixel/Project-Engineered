@@ -14,7 +14,7 @@ hash = "8bab49ea9a4ff611f14c02b0e8792cb5cfd6f1c92625a8c555dc3bc6e570041b"
 
 [[files]]
 file = "config/adv_rocketry-server.toml"
-hash = "e9449c5b6f5936dfa14440a5951856512506b29acdc1bef9fb54b802d3895c54"
+hash = "37b3c7fd22845181a848d0dfc864c9d0d1cd9fc15a18ba9d3302ab4662bc9659"
 
 [[files]]
 file = "config/almostunified/duplicates.json"
@@ -58,19 +58,19 @@ hash = "675b627306f1de82f7254af99ddd55e106f8082fc7b616517d4684de5f31d878"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
-hash = "c9663260ba871a1e07fa13b51756fe5221970e08d2a9ae1a275a3ba7196fdbb1"
+hash = "532c48369c9c1ac3782352a51cecb9363143df440f9034ce9586e4a9ed0eb9b0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tier_1_the_stone_age.snbt"
-hash = "952e4efa72414d86688ab35f473fc903902f873c966fc45a22256f6f6d3d4f45"
+hash = "248c2b73fab98e78e3895d646e573718bdadfb191b0c133d743127f63172b130"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tiers.snbt"
-hash = "cc7c68146eb066cfe415feb39ba9b2cfe0a76bd87066c8f9ad8483bea0f643d5"
+hash = "998943a70c4a5fdef90d75c5ac947f05681cc05191a7d7279e94ed5d980ae950"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
-hash = "d0b8b2f3b7bf76d3dd086390a69d6acc1ac2b28c8f356bb086e2d9f7f087c536"
+hash = "fdc99aa4bb3ee5fd51a5a9f39b7a1d50d6d4d6b19b8526d23ba130e4d493310a"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
@@ -90,11 +90,11 @@ hash = "7c42cae48c574ecd32a201b3ed8c09babe28b86366b3dca4bc64d2f7c46bc157"
 
 [[files]]
 file = "config/modern_industrialization-server.toml"
-hash = "e9f49c74fc7f223a5e97faefbd4a7274cc63b7a5aaf4b35b3265996446033cb2"
+hash = "d21373b0159ab943d54bc8c18ed28d7c16ffab6bb606d4720b40d0f397287e08"
 
 [[files]]
 file = "config/nuclearcraftneohaul-common.toml"
-hash = "7284b65a31e2e99e80119918080e9db1f24f749cbe4cc65369c42cfdbd2e10ce"
+hash = "cfc72f5df52fb6dfd1cbde70f6e8205254bca07fc428e0c135f9c12b0ac3c454"
 
 [[files]]
 file = "config/nutritional-server.toml"
@@ -114,7 +114,7 @@ hash = "47a61400e31353296234e46dc41c51e675a20528d8af5dbdbabb84f01f1c96cd"
 
 [[files]]
 file = "config/projectengineered-server.toml"
-hash = "5fdc5df7a4e6970b3570549ab0cb527eedf5d5d898dcf895c3e050c2df2c219d"
+hash = "a8c9fd54fc47f6c8a26c42801034aadf02bf51f343b2187e3b930bbf1928a740"
 
 [[files]]
 file = "config/regions_unexplored/common.json"
@@ -2706,7 +2706,7 @@ hash = "3a96a54abb91ace05895cad69894edbe4a1e343f06d4778f4cdcdb26e10ec4d3"
 
 [[files]]
 file = "kubejs/server_scripts/materials/boiler_fuel_tags.js"
-hash = "6e8d3a0e691d5877d7c5b7d1d87401a34733905d721716a61d47377804bf92ff"
+hash = "2d90297de307ea1eb9d9779f861a32753ddbafc5009fb6aa991f8819363571af"
 
 [[files]]
 file = "kubejs/server_scripts/materials/brick_blocks.js"
@@ -2886,7 +2886,7 @@ hash = "8d0cfdb80c7e771423e05eb9cd2d978f20802234847d80111683a74f54a22edb"
 
 [[files]]
 file = "kubejs/startup_scripts/machine_tabs.js"
-hash = "44bb46e115d636daa4fff9310764e55aa6004efea30fb312a36a8e0eba2cd07c"
+hash = "1912966adfcfb758bc7be443424b018c518e1a7f07aded17527fa0a0fd7a978f"
 
 [[files]]
 file = "kubejs/startup_scripts/materials.js"
@@ -2910,7 +2910,7 @@ hash = "218fdca6df2eed5c8e3759699fe9fd864d98d148e96039105bf13e8f79b83270"
 
 [[files]]
 file = "kubejs/startup_scripts/vanilla_gear_nerf.js"
-hash = "3fa7d47cfcd0a79aeb4764f248ab1f51415ce456fd1110477adbeba07cc79e69"
+hash = "5c025bfe87ce2eee8a9f37d758007035058de8e33307e6bb759c4a18a263fa82"
 
 [[files]]
 file = "mods/actually-additions.pw.toml"

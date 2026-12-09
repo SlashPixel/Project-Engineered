@@ -63,6 +63,5 @@ NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.entity.living.
     if (weapon === null || weapon === undefined || RANGED.indexOf(String(weapon.id)) < 0) return;
 
     event.amount = event.amount * NERF.attackDamage;
-  } catch (e) {
-  }
+  } catch (e) {}
 });

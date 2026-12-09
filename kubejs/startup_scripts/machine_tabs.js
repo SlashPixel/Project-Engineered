@@ -10,6 +10,10 @@ const MACHINE_TABS = [
 StartupEvents.registry('creative_mode_tab', event => {
   MACHINE_TABS.forEach(tab => {
     const ids = Object.keys(MACHINE_ENTRIES).filter(id => tab.includes(MACHINE_ENTRIES[id]));
-    if (ids.length > 0) event.create(tab.id).icon(() => tab.icon).content(() => ids);
+    if (ids.length > 0)
+      event
+        .create(tab.id)
+        .icon(() => tab.icon)
+        .content(() => ids);
   });
 });

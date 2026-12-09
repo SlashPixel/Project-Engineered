@@ -15,10 +15,34 @@
 	# Default: 2
 	# Range: 1 ~ 1000
 	highPressureDivisor = 2
-	#Solid fuel efficiency of the steel boiler as a percent of the bronze boiler
-	# Default: 100
-	# Range: 1 ~ 1000
-	steelBoilerFuelPercent = 100
+	#Scales the energy the bronze boiler gets from each fuel unit, solid and liquid. 1 is the normal value, 2 doubles it, 0.5 halves it. Output rate is unchanged. Applies when the boiler is loaded
+	# Default: 1.0
+	# Range: 0.01 ~ 100.0
+	bronzeBoilerEfficiency = 1.0
+	#Scales the energy the steel boiler gets from each fuel unit, solid and liquid. 1 is the normal value, 2 doubles it, 0.5 halves it. Output rate is unchanged. Applies when the boiler is loaded
+	# Default: 1.0
+	# Range: 0.01 ~ 100.0
+	steelBoilerEfficiency = 1.0
+	#Scales the energy the Medium Steam Boiler gets from each fuel unit, solid and liquid. 1 is the normal value, 2 doubles it, 0.5 halves it. Output rate is unchanged. Applies when the boiler is loaded
+	# Default: 1.0
+	# Range: 0.01 ~ 100.0
+	mediumBoilerEfficiency = 1.0
+	#Scales the energy the Large Steam Boiler gets from each fuel unit, solid and liquid. 1 is the normal value, 2 doubles it, 0.5 halves it. Output rate is unchanged. Applies when the boiler is loaded
+	# Default: 1.0
+	# Range: 0.01 ~ 100.0
+	largeBoilerEfficiency = 1.0
+	#Scales the energy the High Pressure Large Steam Boiler gets from each fuel unit, solid and liquid. 1 is the normal value, 2 doubles it, 0.5 halves it. Output rate is unchanged. Applies when the boiler is loaded
+	# Default: 2.0
+	# Range: 0.01 ~ 100.0
+	highPressureLargeBoilerEfficiency = 2.0
+	#Scales the energy the Advanced Large Steam Boiler gets from each fuel unit, solid and liquid. 1 is the normal value, 2 doubles it, 0.5 halves it. Output rate is unchanged. Applies when the boiler is loaded
+	# Default: 1.0
+	# Range: 0.01 ~ 100.0
+	advancedLargeBoilerEfficiency = 1.0
+	#Scales the energy the High Pressure Advanced Large Steam Boiler gets from each fuel unit, solid and liquid. 1 is the normal value, 2 doubles it, 0.5 halves it. Output rate is unchanged. Applies when the boiler is loaded
+	# Default: 2.0
+	# Range: 0.01 ~ 100.0
+	highPressureAdvancedLargeBoilerEfficiency = 2.0
 	#Divides the steam output of the Extended Industrialization solar boilers. 1 disables
 	# Default: 2
 	# Range: 1 ~ 1000
@@ -40,14 +64,6 @@
 	# Range: 0 ~ 100
 	solarCalcificationFloorPercent = 33
 
-[boilers]
-	#Items the bronze boiler accepts as fuel. Item ids or #tags. Empty accepts any burnable item
-	bronzeFuels = ["#projectengineered:boiler_fuels/solid_single"]
-	#Items the steel boiler accepts as fuel. Item ids or #tags. Empty accepts any burnable item
-	steelFuels = ["#projectengineered:boiler_fuels/solid_single"]
-	#Solid fuels the Medium Steam Boiler and the large and advanced large boilers burn. Item ids or #tags, each with an optional *multiplier on its burn time, such as minecraft:coal*0.5. Anything not listed does not burn
-	largeBoilerFuels = ["#projectengineered:boiler_fuels/solid_multiblock", "modern_industrialization:lignite_coal"]
-
 [pollution]
 	#Ticks between spread and decay passes
 	# Default: 100
@@ -65,7 +81,6 @@
 	# Default: 2
 	# Range: 0 ~ 100
 	decayPercent = 2
-	effectsVisual = true
 	#Particulate in a solar boiler's chunk at which its output falls to the floor. 0 turns the dimming off. Provisional until pollution values are tuned
 	# Default: 2000
 	# Range: > 0
@@ -76,6 +91,7 @@
 	solarHazeFloorPercent = 25
 	#Log each large solar boiler's sunlight, haze, calcification, heat input and stored steam every 200 ticks
 	solarDebug = false
+	effectsVisual = true
 
 [wind]
 	#Master switch for the wind field. Off restores equal spread to all neighbours
