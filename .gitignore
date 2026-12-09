@@ -44,6 +44,8 @@ node_modules/
 !config/pamhc2crops.toml
 !config/immersiveengineering-server.toml
 !config/geolosys-common.toml
+!config/ceramicbucket-server.toml
+!config/projectengineered-server.toml
 !config/regions_unexplored/
 !config/regions_unexplored/**
 config/regions_unexplored/client.json
@@ -87,3 +89,5 @@ kubejs/README.txt
 .prettierignore
 config/remi/remi.json
 scripts/
+modern_industrialization/runtime_datagen/
+modern_industrialization/generated_resources/

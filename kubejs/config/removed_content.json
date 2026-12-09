@@ -262,6 +262,16 @@
         "horsepowered:compat/farmersdelight/chopping/beef_to_minced"
       ]
     },
+    "hostilenetworks": {
+      "items": [
+        "hostilenetworks:data_center",
+        "hostilenetworks:data_center_io_port"
+      ],
+      "recipes": [
+        "hostilenetworks:data_center",
+        "hostilenetworks:data_center_io_port"
+      ]
+    },
     "immersiveengineering": {
       "items": [
         "immersiveengineering:blastbrick_reinforced",
@@ -905,6 +915,7 @@
         "modern_industrialization:upgrade/unpacker/steel/macerator",
         "modern_industrialization:upgrade/unpacker/steel/furnace",
         "extended_industrialization:materials/silver/compressor/curved_plate",
+        "modern_industrialization:materials/nichrome/compressor/main",
         "modern_industrialization:materials/aluminum/compressor/main",
         "modern_industrialization:materials/aluminum/compressor/plate",
         "modern_industrialization:materials/aluminum/compressor/ring",

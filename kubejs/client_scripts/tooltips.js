@@ -1,20 +1,15 @@
 const DECOR_FURNACE_ITEMS = ['kubejs:decor_furnace', 'kubejs:decor_smoker', 'kubejs:decor_blast_furnace'];
 const BRONZE_MACHINE_ITEMS = ['kubejs:bronze_macerator', 'kubejs:bronze_furnace'];
 const MACHINE_ITEM = 'custommachinery:custom_machine_item';
-const RAIN_BARREL_RATES = { clear: 20, rain: 200 };
-const WELL_RATES = [
-  [4, 25],
-  [8, 50],
-  [12, 75],
-  [16, 100]
-];
+const WATER_RATES = JSON.parse(JsonIO.toString(JsonIO.read('kubejs/config/water_rates.json')));
 
 const rainBarrelTooltip = () => [
-  Text.translate('tooltip.kubejs.rain_barrel.produces', RAIN_BARREL_RATES.clear).gray(),
-  Text.translate('tooltip.kubejs.rain_barrel.boosted', RAIN_BARREL_RATES.rain).gray()
+  Text.translate('tooltip.kubejs.rain_barrel.produces', WATER_RATES.rainBarrel.clear).gray(),
+  Text.translate('tooltip.kubejs.rain_barrel.boosted', WATER_RATES.rainBarrel.rain).gray()
 ];
 
-const wellTooltip = () => WELL_RATES.map(rate => Text.translate('tooltip.kubejs.well.depth', rate[0], rate[1]).gray());
+const wellTooltip = () =>
+  WATER_RATES.stoneAgeWell.map(tier => Text.translate('tooltip.kubejs.well.depth', tier.depth, tier.rate).gray());
 
 ItemEvents.modifyTooltips(event => {
   event.add(DECOR_FURNACE_ITEMS, [Text.translate('tooltip.kubejs.decor_furnace').gray()]);

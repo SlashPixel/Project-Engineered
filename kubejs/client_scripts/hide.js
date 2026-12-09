@@ -5,7 +5,9 @@ RecipeViewerEvents.removeEntries('item', event => {
     mod.items.forEach(id => {
       try {
         event.remove(id);
-      } catch (e) {}
+      } catch (e) {
+        console.warn(`could not hide item ${id}: ${e}`);
+      }
     })
   );
 });
@@ -14,6 +16,8 @@ RecipeViewerEvents.removeCategories(event => {
   removed.categories.forEach(id => {
     try {
       event.remove(id);
-    } catch (e) {}
+    } catch (e) {
+      console.warn(`could not hide category ${id}: ${e}`);
+    }
   });
 });

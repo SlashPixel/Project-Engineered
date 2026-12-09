@@ -42,6 +42,8 @@ emi.json
 !config/pamhc2crops.toml
 !config/immersiveengineering-server.toml
 !config/geolosys-common.toml
+!config/ceramicbucket-server.toml
+!config/projectengineered-server.toml
 !config/regions_unexplored/**
 config/regions_unexplored/client.json
 config/projectengineered-client.toml
@@ -95,3 +97,4 @@ eslint.config.mjs
 .prettierignore
 node_modules/
 scripts/
+/modern_industrialization/

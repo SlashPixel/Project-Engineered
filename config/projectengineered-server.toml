@@ -1,0 +1,113 @@
+[steam]
+	#Maximum EU/t of the bronze steam multiblocks
+	# Default: 2
+	# Range: > 1
+	bronzeMaxEu = 32
+	#Maximum EU/t of the steel steam multiblocks
+	# Default: 4
+	# Range: > 1
+	steelMaxEu = 32
+	#Divides the steam output rate of low pressure boilers (bronze, steel, large, advanced large). Heat-up time is unchanged. 1 disables
+	# Default: 4
+	# Range: 1 ~ 1000
+	lowPressureDivisor = 4
+	#Divides the steam each unit of solid or liquid fuel gives in low pressure boilers. Set equal to lowPressureDivisor to keep stock coke use per hour. 1 disables
+	# Default: 4
+	# Range: 1 ~ 1000
+	lowPressureFuelDivisor = 4
+	#Solid fuel efficiency of the steel boiler as a percent of the bronze boiler
+	# Default: 125
+	# Range: 1 ~ 1000
+	steelBoilerFuelPercent = 125
+	#Divides the steam output of the Extended Industrialization solar boilers. 1 disables
+	# Default: 2
+	# Range: 1 ~ 1000
+	solarBoilerDivisor = 2
+	#Steam in mB the large solar boiler stores when its output hatches are full. 0 disables
+	# Default: 64000
+	# Range: > 0
+	solarBufferCapacity = 64000
+	#Minutes of producing on undistilled water before the large solar boiler starts to calcify
+	# Default: 180
+	# Range: 0 ~ 100000
+	solarCalcificationStartMinutes = 180
+	#Minutes from the start of calcification to the lowest output
+	# Default: 180
+	# Range: 1 ~ 100000
+	solarCalcificationDurationMinutes = 180
+	#Output of a fully calcified large solar boiler as a percent of a clean one. 100 disables
+	# Default: 33
+	# Range: 0 ~ 100
+	solarCalcificationFloorPercent = 33
+
+[boilers]
+	#Items the bronze boiler accepts as fuel. Item ids or #tags. Empty accepts any burnable item
+	bronzeFuels = ["#c:coal_coke"]
+	#Items the steel boiler accepts as fuel. Item ids or #tags. Empty accepts any burnable item
+	steelFuels = ["#c:coal_coke"]
+	#Solid fuels the large and advanced large boilers burn. Item ids or #tags, each with an optional *multiplier on its burn time, such as minecraft:coal*0.5. Anything not listed does not burn
+	largeBoilerFuels = ["#c:coal_coke", "minecraft:coal*0.5", "minecraft:charcoal*0.5", "modern_industrialization:lignite_coal*0.5"]
+
+[pollution]
+	#Ticks between spread and decay passes
+	# Default: 100
+	# Range: > 1
+	spreadInterval = 100
+	#Ticks between emitter scans
+	# Default: 20
+	# Range: > 1
+	emitInterval = 20
+	#Percent of a chunk's pollution shared with its loaded neighbours each pass
+	# Default: 10
+	# Range: 0 ~ 100
+	spreadPercent = 10
+	#Percent of a chunk's pollution removed each pass
+	# Default: 2
+	# Range: 0 ~ 100
+	decayPercent = 2
+	effectsVisual = true
+	effectsPlants = true
+	effectsAcidRain = true
+	effectsPlayer = true
+	#Particulate in a solar boiler's chunk at which its output falls to the floor. 0 turns the dimming off. Provisional until pollution values are tuned
+	# Default: 2000
+	# Range: > 0
+	solarHazePollution = 2000
+	#Lowest output of a solar boiler under heavy particulate, as a percent of its clear-sky output
+	# Default: 25
+	# Range: 0 ~ 100
+	solarHazeFloorPercent = 25
+	#Log each large solar boiler's sunlight, haze, calcification, heat input and stored steam every 200 ticks
+	solarDebug = false
+
+[wind]
+	#Master switch for the wind field. Off restores equal spread to all neighbours
+	enabled = true
+	#Dimension ids that have wind. Others have none
+	dimensions = ["minecraft:overworld"]
+	#Ticks for the wind to change to an unrelated state. Higher means slower shifts
+	# Default: 48000
+	# Range: > 1
+	periodTicks = 48000
+	#Distance in blocks over which wind direction changes. Higher means larger uniform regions
+	# Default: 1024
+	# Range: > 16
+	regionBlocks = 1024
+	#Extra wind speed at full rain, in percent. 100 doubles the speed
+	# Default: 100
+	# Range: 0 ~ 1000
+	rainBoostPercent = 100
+	#How strongly wind steers pollution spread. 0 ignores wind, 100 is the default
+	# Default: 100
+	# Range: 0 ~ 1000
+	influencePercent = 100
+
+[dyson]
+	#Dimension ids where the Dyson Cube Project EM Rail Ejector runs
+	railEjectorDimensions = ["adv_rocketry:space"]
+	#Dimension ids where the Dyson Cube Project Ray Receiver draws power. Stored power still drains elsewhere
+	rayReceiverDimensions = ["adv_rocketry:space"]
+	#Whether the EM Rail Ejector stops at night, near noon and in rain. It always needs to see the sky
+	railEjectorNeedsClearDay = false
+	#Whether the Ray Receiver stops at night and in rain. It always needs to see the sky
+	rayReceiverNeedsClearDay = false

@@ -1,7 +1,0 @@
-[steam]
-bronzeMaxEu = 32
-steelMaxEu = 32
-
-[boilers]
-bronzeFuels = ["#c:coal_coke"]
-steelFuels = ["#c:coal_coke"]

@@ -1,15 +1,6 @@
-const SILK_TOUCH = {
-  condition: 'minecraft:match_tool',
-  predicate: {
-    predicates: {
-      'minecraft:enchantments': [{ enchantments: 'minecraft:silk_touch', levels: { min: 1 } }]
-    }
-  }
-};
-
 const MINECRAFT = [
   { table: 'minecraft:chests/village/village_snowy_house', replace: { 'minecraft:furnace': 'kubejs:decor_furnace' } },
-  { table: 'minecraft:blocks/glass', addWithoutSilkTouch: ['kubejs:silica_dust'] }
+  { table: 'minecraft:blocks/glass', addWithoutSilkTouch: ['modern_industrialization:silica_dust'] }
 ];
 
 const PAMHC2CROPS = [
@@ -124,17 +115,7 @@ LootJS.lootTables(event => {
     Object.keys(FTBMATERIALS_DROPS).forEach(ore => {
       const block = `ftbmaterials:${ore}_${dimension}_ore`;
       if (FTBMATERIALS_VEIN_ORES.indexOf(block) >= 0) return;
-      const id = `ftbmaterials:blocks/${ore}_${dimension}_ore`;
-      const table = event.hasLootTable(id) ? event.getLootTable(id).clear() : event.create(id, 'block');
-
-      table.createPool(pool => {
-        pool.addEntry(
-          LootEntry.alternative(
-            LootEntry.of(Item.of(block)).when(conditions => conditions.matchCustomCondition(SILK_TOUCH)),
-            LootEntry.of(Item.of(FTBMATERIALS_DROPS[ore])).applyOreBonus('minecraft:fortune').simulateExplosionDecay()
-          )
-        );
-      });
+      oreLoot(event, block, FTBMATERIALS_DROPS[ore]);
     })
   );
 
