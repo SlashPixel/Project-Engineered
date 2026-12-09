@@ -212,6 +212,7 @@ const GEOLOSYS_REMOVED_FEATURES = [
 
 ServerEvents.generateData('after_mods', event => {
   GEOLOSYS_DISABLED_DEPOSITS.forEach(name => event.json(`geolosys:deposits/ore/${name}`, {}));
+  event.json('geolosys:deposits/other/peat', {});
   event.json('geolosys:neoforge/biome_modifier/remove_vanilla_ores', {
     type: 'neoforge:remove_features',
     biomes: '#geolosys:all_dimensions',

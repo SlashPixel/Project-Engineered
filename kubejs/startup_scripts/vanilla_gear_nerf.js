@@ -7,7 +7,9 @@ const NERF = {
 const TOOLS = ['wooden', 'stone', 'iron', 'golden', 'diamond', 'netherite'];
 const ARMOR = ['leather', 'chainmail', 'iron', 'golden', 'diamond', 'netherite'];
 
-const GEAR = ['minecraft:turtle_helmet'];
+const RANGED = ['minecraft:bow', 'minecraft:crossbow'];
+
+const GEAR = ['minecraft:turtle_helmet'].concat(RANGED);
 TOOLS.forEach(material =>
   ['sword', 'pickaxe', 'axe', 'shovel', 'hoe'].forEach(type => GEAR.push(`minecraft:${material}_${type}`))
 );
@@ -46,4 +48,17 @@ NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.ItemAttributeM
       entry.slot()
     );
   });
+});
+
+const $AbstractArrow = Java.loadClass('net.minecraft.world.entity.projectile.AbstractArrow');
+const $Player = Java.loadClass('net.minecraft.world.entity.player.Player');
+
+NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.entity.living.LivingIncomingDamageEvent'), event => {
+  const arrow = event.source.getDirectEntity();
+  if (!(arrow instanceof $AbstractArrow) || !(event.source.getEntity() instanceof $Player)) return;
+
+  const weapon = arrow.getWeaponItem();
+  if (weapon === null || RANGED.indexOf(String(weapon.id)) < 0) return;
+
+  event.amount = event.amount * NERF.attackDamage;
 });

@@ -1,25 +1,14 @@
 // priority: 900
 const VEIN_KINDS = {
   lignite: {
-    block: 'geolosys:lignite_ore',
-    deepslate: 'geolosys:deepslate_lignite_ore',
-    drop: 'geolosys:lignite_coal'
+    block: 'modern_industrialization:lignite_coal_ore',
+    deepslate: 'modern_industrialization:deepslate_lignite_coal_ore',
+    drop: 'modern_industrialization:lignite_coal'
   },
-  bituminous_coal: {
-    block: 'geolosys:bituminous_coal_ore',
-    deepslate: 'geolosys:deepslate_bituminous_coal_ore',
-    drop: 'geolosys:bituminous_coal'
-  },
-  coal: { block: 'geolosys:coal_ore', deepslate: 'geolosys:deepslate_coal_ore', drop: 'minecraft:coal' },
   pyrite: {
     block: 'modern_industrialization:pyrite_ore',
     deepslate: 'modern_industrialization:deepslate_pyrite_ore',
     drop: 'modern_industrialization:raw_pyrite'
-  },
-  anthracite_coal: {
-    block: 'geolosys:anthracite_coal_ore',
-    deepslate: 'geolosys:deepslate_anthracite_coal_ore',
-    drop: 'geolosys:anthracite_coal'
   },
   graphite: {
     block: 'modern_industrialization:graphite_ore',
@@ -186,8 +175,7 @@ const VEIN_DEFINITIONS = {
     sample: 'geolosys:lignite_ore_sample',
     ores: [
       ['lignite', 0.5],
-      ['bituminous_coal', 0.25],
-      ['coal', 0.1875],
+      ['vanilla_coal', 0.4375],
       ['pyrite', 0.0625]
     ]
   },
@@ -200,9 +188,8 @@ const VEIN_DEFINITIONS = {
     biomeTag: 'minecraft:is_mountain',
     sample: 'geolosys:anthracite_coal_ore_sample',
     ores: [
-      ['anthracite_coal', 0.5],
+      ['vanilla_coal', 0.6875],
       ['graphite', 0.25],
-      ['vanilla_coal', 0.1875],
       ['quartz', 0.0625]
     ]
   },

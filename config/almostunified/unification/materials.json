@@ -42,6 +42,8 @@
   ],
   "ignored_tags": [],
   "ignored_items": [
+    "modern_industrialization:lignite_coal_ore",
+    "modern_industrialization:deepslate_lignite_coal_ore",
     "modern_industrialization:raw_hematite",
     "modern_industrialization:raw_limonite",
     "modern_industrialization:raw_malachite",

@@ -1479,7 +1479,20 @@
         "geolosys:uranium_cluster",
         "geolosys:zinc_cluster",
         "geolosys:ancient_debris_cluster",
-        "geolosys:nether_gold_cluster"
+        "geolosys:nether_gold_cluster",
+        "geolosys:peat",
+        "geolosys:peat_coal",
+        "geolosys:lignite_coal",
+        "geolosys:bituminous_coal",
+        "geolosys:anthracite_coal",
+        "geolosys:lignite_ore",
+        "geolosys:deepslate_lignite_ore",
+        "geolosys:anthracite_coal_ore",
+        "geolosys:bituminous_coal_ore",
+        "geolosys:coal_ore",
+        "geolosys:deepslate_anthracite_coal_ore",
+        "geolosys:deepslate_bituminous_coal_ore",
+        "geolosys:deepslate_coal_ore"
       ],
       "recipes": [
         "geolosys:blasting/aluminum_ingot_from_cluster_blasting",

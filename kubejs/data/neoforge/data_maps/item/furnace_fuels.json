@@ -1,5 +1,10 @@
 {
   "values": {
+    "modern_industrialization:lignite_coal": { "burn_time": 800 },
+    "modern_industrialization:lignite_coal_block": { "burn_time": 8000 },
+    "modern_industrialization:lignite_coal_dust": { "burn_time": 800 },
+    "modern_industrialization:lignite_coal_crushed_dust": { "burn_time": 800 },
+    "modern_industrialization:lignite_coal_tiny_dust": { "burn_time": 80 },
     "minecraft:charcoal": { "burn_time": 800 },
     "minecraft:coal_block": { "burn_time": 14400 },
     "mekanism:block_charcoal": { "burn_time": 7200 },

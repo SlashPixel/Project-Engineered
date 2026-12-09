@@ -47,6 +47,15 @@ ServerEvents.tags('block', event => {
 });
 
 const VEIN_ORE_DROPS = {
+  'minecraft:coal': [
+    'geolosys:anthracite_coal_ore',
+    'geolosys:bituminous_coal_ore',
+    'geolosys:coal_ore',
+    'geolosys:deepslate_anthracite_coal_ore',
+    'geolosys:deepslate_bituminous_coal_ore',
+    'geolosys:deepslate_coal_ore'
+  ],
+  'modern_industrialization:lignite_coal': ['geolosys:lignite_ore', 'geolosys:deepslate_lignite_ore'],
   'modern_industrialization:raw_stibnite': ['ftbmaterials:antimony_nether_ore'],
   'modern_industrialization:raw_tungsten': ['ftbmaterials:tungsten_deepslate_ore', 'ftbmaterials:tungsten_stone_ore'],
   'modern_industrialization:raw_ancient_debris': ['geolosys:ancient_debris_ore'],
@@ -90,6 +99,8 @@ const VEIN_ORE_DROPS = {
 };
 
 const VEIN_SAMPLE_DROPS = {
+  'minecraft:coal': ['geolosys:anthracite_coal_ore_sample'],
+  'modern_industrialization:lignite_coal': ['geolosys:lignite_ore_sample'],
   'modern_industrialization:raw_ancient_debris': ['geolosys:ancient_debris_ore_sample'],
   'modern_industrialization:raw_autunite': ['geolosys:autunite_ore_sample'],
   'modern_industrialization:raw_azurite': ['geolosys:azurite_ore_sample'],
@@ -115,6 +126,14 @@ const VEIN_SAMPLE_DROPS = {
 };
 
 const VEIN_SILK_DROPS = {
+  'geolosys:anthracite_coal_ore': 'minecraft:coal_ore',
+  'geolosys:bituminous_coal_ore': 'minecraft:coal_ore',
+  'geolosys:coal_ore': 'minecraft:coal_ore',
+  'geolosys:deepslate_anthracite_coal_ore': 'minecraft:deepslate_coal_ore',
+  'geolosys:deepslate_bituminous_coal_ore': 'minecraft:deepslate_coal_ore',
+  'geolosys:deepslate_coal_ore': 'minecraft:deepslate_coal_ore',
+  'geolosys:lignite_ore': 'modern_industrialization:lignite_coal_ore',
+  'geolosys:deepslate_lignite_ore': 'modern_industrialization:deepslate_lignite_coal_ore',
   'geolosys:deepslate_gold_ore': 'minecraft:deepslate_gold_ore',
   'geolosys:gold_ore': 'minecraft:gold_ore'
 };
@@ -122,6 +141,8 @@ const VEIN_SILK_DROPS = {
 const VEIN_NO_FORTUNE = ['geolosys:ancient_debris_ore'];
 
 LootJS.lootTables(event => {
+  blockTable(event, 'geolosys:peat').createPool(pool => pool.addEntry(LootEntry.of(Item.of('minecraft:dirt'))));
+
   Object.keys(VEIN_ORE_DROPS).forEach(drop =>
     VEIN_ORE_DROPS[drop].forEach(block =>
       oreLoot(event, block, drop, {
