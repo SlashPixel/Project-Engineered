@@ -31,4 +31,11 @@ ServerEvents.recipes(() => {
     out: 'minecraft:hopper',
     category: 'misc'
   });
+
+  crafting.shaped('minecraft:campfire', {
+    pattern: [' S ', 'SLS', 'LLL'],
+    key: { S: 'minecraft:stick', L: '#minecraft:logs' },
+    out: 'minecraft:campfire',
+    category: 'misc'
+  });
 });
