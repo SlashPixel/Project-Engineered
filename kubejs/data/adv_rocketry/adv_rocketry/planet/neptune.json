@@ -1,0 +1,10 @@
+{
+  "name": "Neptune",
+  "star": "adv_rocketry:sol",
+  "gas_giant": true,
+  "oxygen": false,
+  "temperature": 72,
+  "gravity": 1.14,
+  "orbital_distance": 3007,
+  "sky_color": "#3f66d9"
+}

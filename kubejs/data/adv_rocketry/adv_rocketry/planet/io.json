@@ -1,0 +1,17 @@
+{
+  "name": "Io",
+  "star": "adv_rocketry:sol",
+  "parent": "adv_rocketry:jupiter",
+  "terrain": "volcanic",
+  "atmosphere": 0,
+  "oxygen": false,
+  "temperature": 110,
+  "gravity": 0.183,
+  "orbital_distance": 90,
+  "rotation_period": 42000,
+  "ocean_block": "minecraft:lava",
+  "sky_color": "#000000",
+  "fog_color": "#000000",
+  "volcanoes": true,
+  "biomes": ["adv_rocketry:volcanic", "adv_rocketry:volcanicbarren"]
+}

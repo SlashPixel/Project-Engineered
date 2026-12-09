@@ -1,0 +1,17 @@
+{
+  "name": "Mars",
+  "star": "adv_rocketry:sol",
+  "terrain": "terrestrial",
+  "atmosphere": 1,
+  "oxygen": false,
+  "temperature": 210,
+  "gravity": 0.38,
+  "orbital_distance": 152,
+  "rotation_period": 24660,
+  "ocean_block": "minecraft:air",
+  "sky_color": "#c79a6b",
+  "fog_color": "#b07a52",
+  "color_override": true,
+  "craters": true,
+  "biomes": ["adv_rocketry:hotdryrock"]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Pluto",
+  "star": "adv_rocketry:sol",
+  "terrain": "moon",
+  "atmosphere": 0,
+  "oxygen": false,
+  "temperature": 44,
+  "gravity": 0.063,
+  "orbital_distance": 3948,
+  "rotation_period": 153000,
+  "filler_block": "minecraft:packed_ice",
+  "ocean_block": "minecraft:air",
+  "sky_color": "#000000",
+  "fog_color": "#000000",
+  "craters": true,
+  "biomes": ["adv_rocketry:moon", "adv_rocketry:moondark"]
+}
