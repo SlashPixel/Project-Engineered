@@ -4,13 +4,6 @@ const STEAM_QUARRY_EU = 32;
 const STEAM_QUARRY_TICKS = 600;
 const ONLY_STEAM_QUARRY = 'only_steam_quarry';
 const NOT_STEAM_QUARRY = 'not_steam_quarry';
-const QUARRY_BLOCK_REGISTRY = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries').BLOCK;
-
-function isSteamQuarry(context) {
-  const block = context.getBlockEntity().getBlockState().getBlock();
-  return String(QUARRY_BLOCK_REGISTRY.getKey(block)) == STEAM_QUARRY;
-}
-
 function quarryCondition(customId) {
   return { type: 'modern_industrialization:custom', custom_id: customId };
 }
@@ -18,12 +11,12 @@ function quarryCondition(customId) {
 MIRecipeEvents.customCondition(event => {
   event.register(
     ONLY_STEAM_QUARRY,
-    (context, recipe) => isSteamQuarry(context),
+    (context, recipe) => isMachineBlock(context, STEAM_QUARRY),
     Text.translate('condition.kubejs.only_steam_quarry')
   );
   event.register(
     NOT_STEAM_QUARRY,
-    (context, recipe) => !isSteamQuarry(context),
+    (context, recipe) => !isMachineBlock(context, STEAM_QUARRY),
     Text.translate('condition.kubejs.not_steam_quarry')
   );
 });

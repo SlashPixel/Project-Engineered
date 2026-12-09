@@ -50,11 +50,11 @@
 
 [boilers]
 	#Items the bronze boiler accepts as fuel. Item ids or #tags. Empty accepts any burnable item
-	bronzeFuels = ["#c:coal_coke"]
+	bronzeFuels = ["#projectengineered:boiler_fuels/solid_single"]
 	#Items the steel boiler accepts as fuel. Item ids or #tags. Empty accepts any burnable item
-	steelFuels = ["#c:coal_coke"]
-	#Solid fuels the large and advanced large boilers burn. Item ids or #tags, each with an optional *multiplier on its burn time, such as minecraft:coal*0.5. Anything not listed does not burn
-	largeBoilerFuels = ["#c:coal_coke", "minecraft:coal*0.5", "minecraft:charcoal*0.5", "modern_industrialization:lignite_coal*0.5"]
+	steelFuels = ["#projectengineered:boiler_fuels/solid_single"]
+	#Solid fuels the Medium Steam Boiler and the large and advanced large boilers burn. Item ids or #tags, each with an optional *multiplier on its burn time, such as minecraft:coal*0.5. Anything not listed does not burn
+	largeBoilerFuels = ["minecraft:coal*0.5", "minecraft:coal_block*0.5", "minecraft:charcoal*0.5", "mekanism:block_charcoal*0.5", "justdirethings:charcoal*0.5", "modern_industrialization:lignite_coal*0.5", "#projectengineered:boiler_fuels/solid_multiblock"]
 
 [pollution]
 	#Ticks between spread and decay passes
@@ -74,9 +74,6 @@
 	# Range: 0 ~ 100
 	decayPercent = 2
 	effectsVisual = true
-	effectsPlants = true
-	effectsAcidRain = true
-	effectsPlayer = true
 	#Particulate in a solar boiler's chunk at which its output falls to the floor. 0 turns the dimming off. Provisional until pollution values are tuned
 	# Default: 2000
 	# Range: > 0

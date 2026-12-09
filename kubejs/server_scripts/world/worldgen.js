@@ -97,7 +97,7 @@ Object.keys(REMOVE_ORES_BY_NAMESPACE).forEach(namespace =>
 
 ServerEvents.generateData('after_mods', event => {
   Object.keys(REMOVE_ORES_BIOMES).forEach(group =>
-    event.json('pe:neoforge/biome_modifier/remove_foreign_ores_' + group, {
+    event.json('projectengineered:neoforge/biome_modifier/remove_foreign_ores_' + group, {
       type: 'neoforge:remove_features',
       biomes: REMOVE_ORES_BIOMES[group],
       features: REMOVE_ORES_FEATURES
@@ -113,7 +113,7 @@ ServerEvents.tags('worldgen/biome', event => {
 const LIMESTONE_BLOBS = { size: 48, count: 3, minY: 32, maxY: 112 };
 
 ServerEvents.generateData('after_mods', event => {
-  event.json('pe:worldgen/configured_feature/limestone_blob', {
+  event.json('projectengineered:worldgen/configured_feature/limestone_blob', {
     type: 'minecraft:ore',
     config: {
       size: LIMESTONE_BLOBS.size,
@@ -127,8 +127,8 @@ ServerEvents.generateData('after_mods', event => {
     }
   });
 
-  event.json('pe:worldgen/placed_feature/limestone_blob', {
-    feature: 'pe:limestone_blob',
+  event.json('projectengineered:worldgen/placed_feature/limestone_blob', {
+    feature: 'projectengineered:limestone_blob',
     placement: [
       { type: 'minecraft:count', count: LIMESTONE_BLOBS.count },
       { type: 'minecraft:in_square' },
@@ -144,10 +144,10 @@ ServerEvents.generateData('after_mods', event => {
     ]
   });
 
-  event.json('pe:neoforge/biome_modifier/add_limestone_blob', {
+  event.json('projectengineered:neoforge/biome_modifier/add_limestone_blob', {
     type: 'neoforge:add_features',
     biomes: '#minecraft:is_overworld',
-    features: 'pe:limestone_blob',
+    features: 'projectengineered:limestone_blob',
     step: 'underground_ores'
   });
 });

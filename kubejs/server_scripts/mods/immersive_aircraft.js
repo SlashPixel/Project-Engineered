@@ -1,170 +1,152 @@
 ServerEvents.recipes(() => {
-  const shaped = (id, pattern, key, result) => crafting.shaped(id, { pattern: pattern, key: key, out: result });
+  crafting.shaped('immersive_aircraft:boiler', {
+    pattern: ['CCC', 'CBC', 'CFC'],
+    key: { C: 'minecraft:copper_ingot', B: 'modern_industrialization:bronze_boiler', F: 'kubejs:furnace_core' },
+    out: 'immersive_aircraft:boiler'
+  });
 
-  shaped(
-    'immersive_aircraft:boiler',
-    ['CCC', 'CBC', 'CFC'],
-    { C: 'minecraft:copper_ingot', B: 'modern_industrialization:bronze_boiler', F: 'kubejs:furnace_core' },
-    'immersive_aircraft:boiler'
-  );
+  crafting.shaped('immersive_aircraft:steel_boiler', {
+    pattern: ['CCC', 'CBC', 'CFC'],
+    key: { C: '#c:ingots/steel', B: 'immersive_aircraft:boiler', F: 'kubejs:blast_furnace_core' },
+    out: 'immersive_aircraft:steel_boiler'
+  });
 
-  shaped(
-    'immersive_aircraft:steel_boiler',
-    ['CCC', 'CBC', 'CFC'],
-    { C: '#c:ingots/steel', B: 'immersive_aircraft:boiler', F: 'kubejs:blast_furnace_core' },
-    'immersive_aircraft:steel_boiler'
-  );
+  crafting.shaped('immersive_aircraft:hull', {
+    pattern: ['LLL', 'PPP', 'LLL'],
+    key: { L: '#minecraft:logs', P: '#c:plates/iron' },
+    out: 'immersive_aircraft:hull'
+  });
 
-  shaped(
-    'immersive_aircraft:hull',
-    ['LLL', 'PPP', 'LLL'],
-    { L: '#minecraft:logs', P: '#c:plates/iron' },
-    'immersive_aircraft:hull'
-  );
+  crafting.shaped('immersive_aircraft:sail', {
+    pattern: ['CCS', 'CCS', 'CCS'],
+    key: { C: 'immersiveengineering:hemp_fabric', S: 'minecraft:string' },
+    out: 'immersive_aircraft:sail'
+  });
 
-  shaped(
-    'immersive_aircraft:sail',
-    ['CCS', 'CCS', 'CCS'],
-    { C: 'immersiveengineering:hemp_fabric', S: 'minecraft:string' },
-    'immersive_aircraft:sail'
-  );
-
-  shaped(
-    'immersive_aircraft:engine',
-    [' C ', 'PFP', 'CIC'],
-    {
+  crafting.shaped('immersive_aircraft:engine', {
+    pattern: [' C ', 'PFP', 'CIC'],
+    key: {
       C: 'modern_industrialization:steel_large_plate',
       F: 'kubejs:blast_furnace_core',
       I: 'immersive_aircraft:boiler',
       P: 'minecraft:piston'
     },
-    'immersive_aircraft:engine'
-  );
+    out: 'immersive_aircraft:engine'
+  });
 
-  shaped(
-    'immersive_aircraft:propeller',
-    ['PP ', ' R ', ' PP'],
-    { P: '#c:plates/iron', R: '#c:rods/iron' },
-    'immersive_aircraft:propeller'
-  );
+  crafting.shaped('immersive_aircraft:propeller', {
+    pattern: ['PP ', ' R ', ' PP'],
+    key: { P: '#c:plates/iron', R: '#c:rods/iron' },
+    out: 'immersive_aircraft:propeller'
+  });
 
-  shaped(
-    'immersive_aircraft:enhanced_propeller',
-    ['CC ', ' P ', ' CC'],
-    { C: '#c:plates/copper', P: 'immersive_aircraft:propeller' },
-    'immersive_aircraft:enhanced_propeller'
-  );
+  crafting.shaped('immersive_aircraft:enhanced_propeller', {
+    pattern: ['CC ', ' P ', ' CC'],
+    key: { C: '#c:plates/copper', P: 'immersive_aircraft:propeller' },
+    out: 'immersive_aircraft:enhanced_propeller'
+  });
 
-  shaped(
-    'immersive_aircraft:industrial_gears',
-    ['RCC', 'IRC', 'IIR'],
-    { C: '#c:gears/copper', R: '#c:rods/steel', I: '#c:gears/iron' },
-    'immersive_aircraft:industrial_gears'
-  );
+  crafting.shaped('immersive_aircraft:industrial_gears', {
+    pattern: ['RCC', 'IRC', 'IIR'],
+    key: { C: '#c:gears/copper', R: '#c:rods/steel', I: '#c:gears/iron' },
+    out: 'immersive_aircraft:industrial_gears'
+  });
 
-  shaped(
-    'immersive_aircraft:telescope',
-    ['T', 'C'],
-    { T: 'minecraft:spyglass', C: 'modern_industrialization:copper_curved_plate' },
-    'immersive_aircraft:telescope'
-  );
+  crafting.shaped('immersive_aircraft:telescope', {
+    pattern: ['T', 'C'],
+    key: { T: 'minecraft:spyglass', C: 'modern_industrialization:copper_curved_plate' },
+    out: 'immersive_aircraft:telescope'
+  });
 
-  shaped(
-    'immersive_aircraft:bomb_bay',
-    ['PTP', 'P P'],
-    { P: '#c:plates/steel', T: 'minecraft:tnt' },
-    'immersive_aircraft:bomb_bay'
-  );
+  crafting.shaped('immersive_aircraft:bomb_bay', {
+    pattern: ['PTP', 'P P'],
+    key: { P: '#c:plates/steel', T: 'minecraft:tnt' },
+    out: 'immersive_aircraft:bomb_bay'
+  });
 
-  shaped(
-    'immersive_aircraft:eco_engine',
-    ['CNC', 'NEN', 'RRR'],
-    {
+  crafting.shaped('immersive_aircraft:eco_engine', {
+    pattern: ['CNC', 'NEN', 'RRR'],
+    key: {
       C: 'minecraft:diamond',
       N: '#c:plates/gold',
       R: 'minecraft:brick',
       E: 'immersive_aircraft:engine'
     },
-    'immersive_aircraft:eco_engine'
-  );
+    out: 'immersive_aircraft:eco_engine'
+  });
 
-  shaped(
-    'immersive_aircraft:nether_engine',
-    ['CNC', 'BEB', 'RRR'],
-    {
+  crafting.shaped('immersive_aircraft:nether_engine', {
+    pattern: ['CNC', 'BEB', 'RRR'],
+    key: {
       C: 'minecraft:magma_cream',
       N: '#c:plates/netherite',
       B: 'minecraft:blaze_rod',
       R: 'minecraft:nether_brick',
       E: 'immersive_aircraft:engine'
     },
-    'immersive_aircraft:nether_engine'
-  );
+    out: 'immersive_aircraft:nether_engine'
+  });
 
-  shaped(
-    'immersive_aircraft:sturdy_pipes',
-    [' C ', 'PFP', ' C '],
-    { C: 'minecraft:copper_ingot', P: '#c:plates/iron', F: 'modern_industrialization:fluid_pipe' },
-    'immersive_aircraft:sturdy_pipes'
-  );
+  crafting.shaped('immersive_aircraft:sturdy_pipes', {
+    pattern: [' C ', 'PFP', ' C '],
+    key: { C: 'minecraft:copper_ingot', P: '#c:plates/iron', F: 'modern_industrialization:fluid_pipe' },
+    out: 'immersive_aircraft:sturdy_pipes'
+  });
 
-  shaped(
-    'immersive_aircraft:hull_reinforcement',
-    ['PPP', 'HHH', 'PPP'],
-    { P: '#c:plates/iron', H: 'immersive_aircraft:hull' },
-    'immersive_aircraft:hull_reinforcement'
-  );
+  crafting.shaped('immersive_aircraft:hull_reinforcement', {
+    pattern: ['PPP', 'HHH', 'PPP'],
+    key: { P: '#c:plates/iron', H: 'immersive_aircraft:hull' },
+    out: 'immersive_aircraft:hull_reinforcement'
+  });
 
-  shaped(
-    'immersive_aircraft:improved_landing_gear',
-    [' II', 'RRI', 'RR '],
-    { I: 'minecraft:iron_ingot', R: 'modern_industrialization:rubber_sheet' },
-    'immersive_aircraft:improved_landing_gear'
-  );
+  crafting.shaped('immersive_aircraft:improved_landing_gear', {
+    pattern: [' II', 'RRI', 'RR '],
+    key: { I: 'minecraft:iron_ingot', R: 'modern_industrialization:rubber_sheet' },
+    out: 'immersive_aircraft:improved_landing_gear'
+  });
 
-  shaped(
-    'immersive_aircraft:airship',
-    ['SSS', 'SSS', 'HHE'],
-    { S: 'immersive_aircraft:sail', H: 'immersive_aircraft:hull_reinforcement', E: 'immersive_aircraft:engine' },
-    'immersive_aircraft:airship'
-  );
+  crafting.shaped('immersive_aircraft:airship', {
+    pattern: ['SSS', 'SSS', 'HHE'],
+    key: { S: 'immersive_aircraft:sail', H: 'immersive_aircraft:hull_reinforcement', E: 'immersive_aircraft:engine' },
+    out: 'immersive_aircraft:airship'
+  });
 
-  shaped(
-    'immersive_aircraft:cargo_airship',
-    ['CAC', 'CHC'],
-    { C: 'minecraft:chest', A: 'immersive_aircraft:airship', H: 'immersive_aircraft:hull_reinforcement' },
-    'immersive_aircraft:cargo_airship'
-  );
+  crafting.shaped('immersive_aircraft:cargo_airship', {
+    pattern: ['CAC', 'CHC'],
+    key: { C: 'minecraft:chest', A: 'immersive_aircraft:airship', H: 'immersive_aircraft:hull_reinforcement' },
+    out: 'immersive_aircraft:cargo_airship'
+  });
 
-  shaped(
-    'immersive_aircraft:warship',
-    ['SHS', 'EAE', 'HGH'],
-    {
+  crafting.shaped('immersive_aircraft:warship', {
+    pattern: ['SHS', 'EAE', 'HGH'],
+    key: {
       S: 'immersive_aircraft:sail',
       H: 'immersive_aircraft:hull_reinforcement',
       E: 'immersive_aircraft:engine',
       G: 'immersive_aircraft:industrial_gears',
       A: 'immersive_aircraft:cargo_airship'
     },
-    'immersive_aircraft:warship'
-  );
+    out: 'immersive_aircraft:warship'
+  });
 
-  shaped(
-    'immersive_aircraft:biplane',
-    [' H ', 'HEP', ' H '],
-    { H: 'immersive_aircraft:hull_reinforcement', E: 'immersive_aircraft:engine', P: 'immersive_aircraft:propeller' },
-    'immersive_aircraft:biplane'
-  );
+  crafting.shaped('immersive_aircraft:biplane', {
+    pattern: [' H ', 'HEP', ' H '],
+    key: {
+      H: 'immersive_aircraft:hull_reinforcement',
+      E: 'immersive_aircraft:engine',
+      P: 'immersive_aircraft:propeller'
+    },
+    out: 'immersive_aircraft:biplane'
+  });
 
-  shaped(
-    'immersive_aircraft:bamboo_hopper',
-    ['PHP', 'BEB', 'BBB'],
-    {
+  crafting.shaped('immersive_aircraft:bamboo_hopper', {
+    pattern: ['PHP', 'BEB', 'BBB'],
+    key: {
       B: 'minecraft:bamboo_block',
       H: 'immersive_aircraft:hull_reinforcement',
       E: 'immersive_aircraft:engine',
       P: 'immersive_aircraft:biplane'
     },
-    'immersive_aircraft:bamboo_hopper'
-  );
+    out: 'immersive_aircraft:bamboo_hopper'
+  });
 });

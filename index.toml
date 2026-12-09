@@ -110,7 +110,7 @@ hash = "47a61400e31353296234e46dc41c51e675a20528d8af5dbdbabb84f01f1c96cd"
 
 [[files]]
 file = "config/projectengineered-server.toml"
-hash = "553f5267f63bbf71570b93dccb2d044961c0ea07fe7c6725a3c5cafec29aa828"
+hash = "e875c196aac1ec8e1e3f0ec9a09793e144a031171ef9cef7970ef3966c467350"
 
 [[files]]
 file = "config/regions_unexplored/common.json"
@@ -1602,7 +1602,7 @@ hash = "9ed5873d879aa5c063ce252c370f384a4b7777ff95cb610cfeee7debe9894f4e"
 
 [[files]]
 file = "kubejs/config/removed_content.json"
-hash = "d3dc09b06aebe342b601aa58b5bcd898dfad646b9d12b64040570b1fa0763ef9"
+hash = "daafc217b0789453e2e8f70e6c8c74ef5dea6517db23e5935d9ec321e13b57e8"
 
 [[files]]
 file = "kubejs/config/vein_minerals.json"
@@ -2041,8 +2041,16 @@ file = "kubejs/data/hostilenetworks/data_models/artifacts/mimic.json"
 hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
 
 [[files]]
+file = "kubejs/data/illagerinvasion/tags/enchantment/imbuing.json"
+hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
+
+[[files]]
 file = "kubejs/data/industrialization_overdrive/data_maps/block/pyrolyse_oven_tier.json"
 hash = "f128cfd96f433be2d80b72d1ae08c3b5a1a06f0470bdf453738fca51895843e8"
+
+[[files]]
+file = "kubejs/data/irons_artifice/loot_table/entities/illificer.json"
+hash = "c06b45fcc14824fbe64cded0dcf958fd40d7e2343d4596f19633c7f5d54826b8"
 
 [[files]]
 file = "kubejs/data/minecraft/tags/block/mineable/pickaxe.json"
@@ -2525,6 +2533,10 @@ file = "kubejs/data/modern_industrialization/recipe/materials/wrought_iron/unpac
 hash = "6fd8fcc1f546f2aed741adb3439dba5e8ff39d4db895e886bd36dcb2f3c67d72"
 
 [[files]]
+file = "kubejs/data/neoforge/data_maps/item/furnace_fuels.json"
+hash = "ccd26180944549f8ac9d1014d3164d77a1a4a7e6c1c79105664c031ff0e66bb5"
+
+[[files]]
 file = "kubejs/data/oritech/neoforge/biome_modifier/oil_spring.json"
 hash = "99b969132018e9da1071065a8593ba9564928b1ed0aa5ae3ab45f9dac071f7d5"
 
@@ -2562,23 +2574,23 @@ hash = "9f29833666d0e9172e47e3eda8e2efba0129c046938558c0fc4a39e5426397db"
 
 [[files]]
 file = "kubejs/server_scripts/food/pam_cooking.js"
-hash = "923c1d7869d93a6d726a613238252aa735067fcefc325ab783603f52bdac61a8"
+hash = "7d0ebb76c6e6777eb24906fad0c0a53d735d56b91e399d6e34977638366fc0a6"
 
 [[files]]
 file = "kubejs/server_scripts/lib/loot_helpers.js"
 hash = "f14c0986717176049bc40350328f419140d18dce7b849ed5050304063580ca7c"
 
 [[files]]
+file = "kubejs/server_scripts/lib/material_definitions.js"
+hash = "5694864e395ae9612c3936bb39187793496d692d181e981a69fafdf6c088989f"
+
+[[files]]
 file = "kubejs/server_scripts/lib/recipe_helpers.js"
-hash = "3e9ee9d9b557e0321f12ebf34c24d4084a53a2f62b2c0682d90e9bd0ccd7d702"
+hash = "293e4421a803e137183fcbc79abf91f3bd953b51753ab1bc142aa9cbbc349de1"
 
 [[files]]
 file = "kubejs/server_scripts/lib/vein_definitions.js"
-hash = "6729cefb875dfdf1bca03c328b09131e668042e35c95b9f915ef6ae8d7865e1b"
-
-[[files]]
-file = "kubejs/server_scripts/loot.js"
-hash = "d5fabc2ad038730bfcc36252e0731d4e90411532f6daa0bacd730dfebdd097c3"
+hash = "f229271f52fa651a3a6d6ac9be3563abb48d308c4b53a15022cc3cb3ebdae86b"
 
 [[files]]
 file = "kubejs/server_scripts/machines/animal_trap.js"
@@ -2598,7 +2610,7 @@ hash = "54ad2a8b4bfd29b94ae54841bf5b65cc0b393908561a08a606964f44f2088d10"
 
 [[files]]
 file = "kubejs/server_scripts/machines/ebf_coils.js"
-hash = "2a1df3aed7483aad4c42a737ab144ae6ac9af30773e5865e23838be6bad91be9"
+hash = "690286981ac49db51a0b416e4dd4d9cea0fb14f1a5c1adfca3c49a178b8e4197"
 
 [[files]]
 file = "kubejs/server_scripts/machines/forge_hammer.js"
@@ -2614,7 +2626,7 @@ hash = "326376fa6f19edd1eee42bf610a73027c3ee2c6dae765f73316a41b483d6d028"
 
 [[files]]
 file = "kubejs/server_scripts/machines/kiln_recipes.js"
-hash = "e20c395c42c96ac1ddc956cbe0da22065246155d23b5a81974875584578df710"
+hash = "0f5f0f721c864c7b95e72b66ed3006e75de571854428d494f96e6d2424573d89"
 
 [[files]]
 file = "kubejs/server_scripts/machines/large_solar_boiler.js"
@@ -2630,7 +2642,7 @@ hash = "b53e7c9c4411f68f75935d7e8ea99055d241f9f950908a763c2f31f25b1583fd"
 
 [[files]]
 file = "kubejs/server_scripts/machines/primitive_coke_oven.js"
-hash = "cbfc37e1bd2ef3b831107e236da3566e3ad3b0184b2d6260af452899fa032dfe"
+hash = "df8ecbeabe31612ccfd821ba49d29bf4d755cd365b00bc8006d7195cbb22493c"
 
 [[files]]
 file = "kubejs/server_scripts/machines/rain_barrel.js"
@@ -2646,11 +2658,11 @@ hash = "f808473d0915b6c3c3a2f048446406089121d92ab629c0f66977595712b05e70"
 
 [[files]]
 file = "kubejs/server_scripts/machines/steam_blast_furnace.js"
-hash = "17763d51ed5f5263d11ab4a06b92b0fb120cfe324a0b8056633b77e58b31ca16"
+hash = "1da0bc90f8805a3813598f67a1d5f170229851608e7d84e13f8e7797657c475f"
 
 [[files]]
 file = "kubejs/server_scripts/machines/steam_quarry.js"
-hash = "b24f225d7422322d50c48df4768c4ab3874f0e0815535a82f7ccca18894e0cfc"
+hash = "3d740c817568666d767010c5b88c2959843da29c365738637ca9f7f3f2fae237"
 
 [[files]]
 file = "kubejs/server_scripts/machines/stone_age_well.js"
@@ -2666,7 +2678,11 @@ hash = "2b2f951f6041bd25b3c034e1958070bcbabcd92ac94429e1acccc33bcfb703c3"
 
 [[files]]
 file = "kubejs/server_scripts/materials/alloys.js"
-hash = "852575269100c351f631508c3327e81f814aba00c0434d7fcdff67212b6c74d5"
+hash = "6e2d19c9259c08c88c24d31040119b6744d7f8731b3871b70a76f92596f026b8"
+
+[[files]]
+file = "kubejs/server_scripts/materials/boiler_fuel_tags.js"
+hash = "6e8d3a0e691d5877d7c5b7d1d87401a34733905d721716a61d47377804bf92ff"
 
 [[files]]
 file = "kubejs/server_scripts/materials/brick_blocks.js"
@@ -2674,7 +2690,7 @@ hash = "56fb63fbc3ae4eccf532dd9af342728aa09aa7afc300ec1201af9e242a69a7bb"
 
 [[files]]
 file = "kubejs/server_scripts/materials/bricks.js"
-hash = "6dc9d839868d765576b4f6ad3326dfbea00f01b39c63c25df4c09169d854e4e1"
+hash = "a3d0169ca6444cecb1b5a04bf04d4d1118c4ebcf8bd0d42b832713795116bbbb"
 
 [[files]]
 file = "kubejs/server_scripts/materials/chains.js"
@@ -2686,7 +2702,7 @@ hash = "a2468797241de345a79070ba096f808acada43af03a73170011765229282e9d5"
 
 [[files]]
 file = "kubejs/server_scripts/materials/coal_coke.js"
-hash = "af39b153f600611cebdc3e7bf0741b2ae2cbcb242d6968bbb8012995b4a0000f"
+hash = "626b0c902a76a618193b33dcce9f7cb556b53994119b4fe39039e20233887956"
 
 [[files]]
 file = "kubejs/server_scripts/materials/dust_conversions.js"
@@ -2710,7 +2726,7 @@ hash = "0c608f6a09a27c0dfb41853f3cbcd46774de45f64c90baf279d215f0914e0ca0"
 
 [[files]]
 file = "kubejs/server_scripts/materials/ie_graphite_electrode.js"
-hash = "7ce4384979c0f488448c6133ce001af77a4e1895a6087a0d886b0fb19ef48414"
+hash = "2c626977e2ebeb264f001c4f247022026b057c9920610c252351391841efe176"
 
 [[files]]
 file = "kubejs/server_scripts/materials/lime_mortar.js"
@@ -2737,7 +2753,7 @@ file = "kubejs/server_scripts/materials/smelting.js"
 hash = "a629b7b176a9de8bd1bd686e4d9e86ab119cde93182528edfcd7e065db63bd38"
 
 [[files]]
-file = "kubejs/server_scripts/materials/steel_chain.js"
+file = "kubejs/server_scripts/materials/steel.js"
 hash = "6925e7149f6b382c919363b9dd36be57a3f8ce27f5c5721523dcf795acd4a18a"
 
 [[files]]
@@ -2762,7 +2778,7 @@ hash = "711bdcedb4b45ad4b319a137618a6ed84e9ce0808177e7fd26696320e6768d60"
 
 [[files]]
 file = "kubejs/server_scripts/mods/immersive_aircraft.js"
-hash = "f7d3bf7c23ed05ebf1907e587f4147824caed16b8172a26aa423d28f8c2a487d"
+hash = "50f1a9b360128d1c1a0416c58502d2576b8d49376e09d0f623ebae1c6cf60916"
 
 [[files]]
 file = "kubejs/server_scripts/mods/mod_overrides.js"
@@ -2790,19 +2806,23 @@ hash = "8fa7c2a23091f6f81d06ff117b164cbac896a530b8897fda8960196206c74bb6"
 
 [[files]]
 file = "kubejs/server_scripts/tags.js"
-hash = "59934ebed83706315f226647c60a55fb91d0241d6b7076972f737d8997c54657"
+hash = "d3493d873ee00e47efb45db7f27a656432a29b61416dc6a42bb690886892094a"
 
 [[files]]
 file = "kubejs/server_scripts/world/gamerules.js"
 hash = "af1371adb55e7874912c3fc639d25548093111b27d8ebaa52e4736643e30e7c8"
 
 [[files]]
+file = "kubejs/server_scripts/world/loot.js"
+hash = "e562d768650026291d17734df88203a74b259e9c05f3d1808268bd728bf32dfa"
+
+[[files]]
 file = "kubejs/server_scripts/world/veins.js"
-hash = "7177a5943a4a0b7ee00ef444a85936d633f63a8132965aa3c6787536f5250f30"
+hash = "58102b19a296c8eee768d2191f47ef1732a5fc725f4b0aa50baee74ffaa745b3"
 
 [[files]]
 file = "kubejs/server_scripts/world/worldgen.js"
-hash = "d5cb4b679e8f928a7a34c5146b915a15a6a0b040401b481c8948ae248e3d4bdb"
+hash = "d0d4e803951fa4c28e03cb56f2d2fa6b3bdec344c01a9e0612110aea5144a9e4"
 
 [[files]]
 file = "kubejs/startup_scripts/bronze_machines.js"
@@ -2826,11 +2846,15 @@ hash = "15c3404acdbc70a7e4bb74b8fc56dee01693020b93055e932915ef1333119591"
 
 [[files]]
 file = "kubejs/startup_scripts/ebf_coils.js"
-hash = "ab94f574f26d4051443e0ccee25db190eac33bedc3dc926df3f279db6a213c50"
+hash = "936aea50e873f97e13cfbbceed910bac9c59b819d9787e17fc7ea90cc7281b8e"
 
 [[files]]
 file = "kubejs/startup_scripts/fluids.js"
 hash = "47017b1b12cba108e51fc476c4588429eff3422de96cc367e185cf8b51e80187"
+
+[[files]]
+file = "kubejs/startup_scripts/fuel_burn_times.js"
+hash = "f868713bcb50f74041f8d03e7e0fb827e1ca1f7bb78547811bf453df400cb9d2"
 
 [[files]]
 file = "kubejs/startup_scripts/items.js"
@@ -3226,6 +3250,11 @@ hash = "692dd645cc3fde405fb9d930a92e88f1de02f4249c4c52ad72a954176ad167a7"
 metafile = true
 
 [[files]]
+file = "mods/illager-invasion.pw.toml"
+hash = "0df4d594c97a09d3af58009cc93459afa4841b09c756f8fc71debfc83e36937d"
+metafile = true
+
+[[files]]
 file = "mods/immediatelyfast.pw.toml"
 hash = "87d5822fd5757378e66eb480206d9a5b20d6b26be6700afa8c2b08c5898ab80b"
 metafile = true
@@ -3263,6 +3292,16 @@ metafile = true
 [[files]]
 file = "mods/irisshaders.pw.toml"
 hash = "bc0ed43619af3b5e453ccb36412d72aef8d066594946a927155d2fbd440e4b40"
+metafile = true
+
+[[files]]
+file = "mods/irons-artifice.pw.toml"
+hash = "fd0273303acae4072f8ddc88089c270bd0c550c85d57a263395ba79b05503f6f"
+metafile = true
+
+[[files]]
+file = "mods/irons-lib.pw.toml"
+hash = "01e7bccb2e9592d445afa073b52ef4d83c3dc02f1d9269a0b7e937a16245023c"
 metafile = true
 
 [[files]]
@@ -3493,6 +3532,11 @@ metafile = true
 [[files]]
 file = "mods/productive-metalworks.pw.toml"
 hash = "694d12649998576224bbaa1b13939e1fd6e099320d73a0c5304e442f3c037652"
+metafile = true
+
+[[files]]
+file = "mods/puzzles-lib.pw.toml"
+hash = "611f589f0874ce5db4a2241421ce4453f9efb5bedf57e3f24c039a16a0e604c5"
 metafile = true
 
 [[files]]

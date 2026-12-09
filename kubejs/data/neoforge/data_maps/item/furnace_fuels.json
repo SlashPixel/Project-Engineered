@@ -1,0 +1,11 @@
+{
+  "values": {
+    "minecraft:charcoal": { "burn_time": 800 },
+    "minecraft:coal_block": { "burn_time": 14400 },
+    "mekanism:block_charcoal": { "burn_time": 7200 },
+    "justdirethings:charcoal": { "burn_time": 7200 },
+    "oritech:biomass": { "burn_time": 250 },
+    "oritech:biomass_block": { "burn_time": 2700 },
+    "oritech:solid_biofuel": { "burn_time": 1200 }
+  }
+}

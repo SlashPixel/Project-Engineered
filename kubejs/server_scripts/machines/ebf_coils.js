@@ -2,25 +2,18 @@ const EBF_KANTHAL_RECIPE = 'modern_industrialization:materials/kanthal/blast_fur
 const EBF_SUPERCONDUCTOR_RECIPE = 'modern_industrialization:materials/blast_furnace/superconductor';
 
 ServerEvents.recipes(event => {
-  const retier = (id, change) => {
-    const recipes = readRecipes(event, { id: id });
-    Object.keys(recipes).forEach(found => {
-      const json = recipes[found];
-      change(json);
-      replaceRecipes(event, [{ id: found, json: electricOnly(json) }], []);
-    });
-  };
-
-  retier(EBF_KANTHAL_RECIPE, json => {
-    json.eu = 64;
+  editRecipe(event, EBF_KANTHAL_RECIPE, json => {
+    json.eu = global.EBF_COIL_TIERS.nichrome.eu;
+    electricOnly(json);
   });
-  retier(EBF_SUPERCONDUCTOR_RECIPE, json => {
-    json.eu = 512;
+  editRecipe(event, EBF_SUPERCONDUCTOR_RECIPE, json => {
+    json.eu = global.EBF_COIL_TIERS.tungsten.eu;
     json.fluid_inputs = [{ fluid: 'modern_industrialization:argon', amount: 1250 }];
+    electricOnly(json);
   });
 
   ['minecraft:smelting', 'minecraft:blasting'].forEach(type => {
-    ['tungsten', 'nichrome'].forEach(material => {
+    Object.keys(global.EBF_COIL_TIERS).forEach(material => {
       event.remove({ type: type, output: `#c:ingots/${material}` });
       event.remove({ type: type, output: `#c:nuggets/${material}` });
     });

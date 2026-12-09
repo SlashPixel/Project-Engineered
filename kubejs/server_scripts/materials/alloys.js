@@ -16,15 +16,6 @@ function counted(value, count) {
   return { basePredicate: value, count: count };
 }
 
-function editRecipe(event, id, edit) {
-  const json = readRecipes(event, { id: id })[id];
-  if (json === undefined) return;
-
-  edit(json);
-  delete json['neoforge:conditions'];
-  replaceRecipes(event, [{ id: id, json: json }], []);
-}
-
 function setMachineAmounts(event, id, parts, inputScale, outputScale) {
   editRecipe(event, id, json => {
     parts.forEach((part, index) => {

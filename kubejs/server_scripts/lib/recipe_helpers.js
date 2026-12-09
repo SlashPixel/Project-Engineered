@@ -32,6 +32,14 @@ function replaceRecipes(event, rewrites, removals) {
   });
 }
 
+function editRecipe(event, id, edit) {
+  const json = readRecipes(event, { id: id })[id];
+  if (json === undefined || edit(json) === false) return;
+
+  delete json['neoforge:conditions'];
+  replaceRecipes(event, [{ id: id, json: json }], []);
+}
+
 function ingredient(value) {
   if (Array.isArray(value)) return value.map(ingredient);
   if (typeof value == 'object') return value;
@@ -79,6 +87,16 @@ function machineIngredient(machine) {
     components: machineItem(machine).components,
     strict: false
   };
+}
+
+function machineStack(machine) {
+  return Item.of(`custommachinery:custom_machine_item[custommachinery:machine="custommachinery:${machine}"]`);
+}
+
+const BLOCK_REGISTRY = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries').BLOCK;
+
+function isMachineBlock(context, id) {
+  return String(BLOCK_REGISTRY.getKey(context.getBlockEntity().getBlockState().getBlock())) == id;
 }
 
 function addRecipe(id, json, options) {

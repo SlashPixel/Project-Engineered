@@ -272,6 +272,19 @@
         "hostilenetworks:data_center_io_port"
       ]
     },
+    "illagerinvasion": {
+      "items": [
+        "illagerinvasion:imbuing_table",
+        "illagerinvasion:platinum_chunk",
+        "illagerinvasion:platinum_sheet",
+        "illagerinvasion:platinum_infused_hatchet",
+        "illagerinvasion:lost_candle"
+      ],
+      "recipes": [
+        "illagerinvasion:imbuing_table",
+        "illagerinvasion:platinum_sheet"
+      ]
+    },
     "immersiveengineering": {
       "items": [
         "immersiveengineering:blastbrick_reinforced",
@@ -835,7 +848,9 @@
         "mekanism:module_shearing_unit",
         "mekanism:module_silk_touch_unit",
         "mekanism:module_teleportation_unit",
-        "mekanism:module_vein_mining_unit"
+        "mekanism:module_vein_mining_unit",
+        "mekanism:bio_fuel",
+        "mekanism:block_bio_fuel"
       ],
       "recipes": [
         "mekanism:transmitter/universal_cable/basic",
@@ -864,7 +879,61 @@
         "mekanism:module_shearing_unit",
         "mekanism:module_silk_touch_unit",
         "mekanism:module_teleportation_unit",
-        "mekanism:module_vein_mining_unit"
+        "mekanism:module_vein_mining_unit",
+        "mekanism:bio_fuel",
+        "mekanism:crushing/biofuel/apple",
+        "mekanism:crushing/biofuel/baked_potato",
+        "mekanism:crushing/biofuel/bamboo",
+        "mekanism:crushing/biofuel/berries",
+        "mekanism:crushing/biofuel/big_dripleaf",
+        "mekanism:crushing/biofuel/bread",
+        "mekanism:crushing/biofuel/cake",
+        "mekanism:crushing/biofuel/carved_pumpkin",
+        "mekanism:crushing/biofuel/cookie",
+        "mekanism:crushing/biofuel/crimson_roots",
+        "mekanism:crushing/biofuel/crops",
+        "mekanism:crushing/biofuel/crops_tags",
+        "mekanism:crushing/biofuel/dried_kelp",
+        "mekanism:crushing/biofuel/dried_kelp_block",
+        "mekanism:crushing/biofuel/fern",
+        "mekanism:crushing/biofuel/fungus",
+        "mekanism:crushing/biofuel/glow_lichen",
+        "mekanism:crushing/biofuel/hanging_roots",
+        "mekanism:crushing/biofuel/hay_block",
+        "mekanism:crushing/biofuel/kelp",
+        "mekanism:crushing/biofuel/large_fern",
+        "mekanism:crushing/biofuel/leaves",
+        "mekanism:crushing/biofuel/lily_pad",
+        "mekanism:crushing/biofuel/mangrove_roots",
+        "mekanism:crushing/biofuel/melon",
+        "mekanism:crushing/biofuel/melon_slice",
+        "mekanism:crushing/biofuel/moss_block",
+        "mekanism:crushing/biofuel/moss_carpet",
+        "mekanism:crushing/biofuel/mushroom_blocks",
+        "mekanism:crushing/biofuel/mushrooms",
+        "mekanism:crushing/biofuel/nether_sprouts",
+        "mekanism:crushing/biofuel/nether_wart_block",
+        "mekanism:crushing/biofuel/pink_petals",
+        "mekanism:crushing/biofuel/pitcher_pod",
+        "mekanism:crushing/biofuel/pumpkin",
+        "mekanism:crushing/biofuel/pumpkin_pie",
+        "mekanism:crushing/biofuel/rotten_flesh",
+        "mekanism:crushing/biofuel/saplings",
+        "mekanism:crushing/biofuel/sea_pickle",
+        "mekanism:crushing/biofuel/seagrass",
+        "mekanism:crushing/biofuel/seeds",
+        "mekanism:crushing/biofuel/short_grass",
+        "mekanism:crushing/biofuel/shroomlight",
+        "mekanism:crushing/biofuel/small_dripleaf",
+        "mekanism:crushing/biofuel/small_flowers",
+        "mekanism:crushing/biofuel/spore_blossom",
+        "mekanism:crushing/biofuel/sugar_cane",
+        "mekanism:crushing/biofuel/tall_flowers",
+        "mekanism:crushing/biofuel/tall_grass",
+        "mekanism:crushing/biofuel/vines",
+        "mekanism:crushing/biofuel/warped_roots",
+        "mekanism:crushing/biofuel/warped_wart_block",
+        "mekanism:storage_blocks/bio_fuel"
       ]
     },
     "mekanismgenerators": {
@@ -1448,6 +1517,22 @@
     "immersiveengineering:blast_furnace_fuel",
     "immersiveengineering:coke_oven",
     "farmersdelight:cooking",
-    "farmersdelight:cutting"
+    "farmersdelight:cutting",
+    "industrialforegoing:mycellial_furnace",
+    "industrialforegoing:mycellial_slimey",
+    "industrialforegoing:mycellial_culinary",
+    "industrialforegoing:mycellial_potion",
+    "industrialforegoing:mycellial_disenchantment",
+    "industrialforegoing:mycellial_ender",
+    "industrialforegoing:mycellial_explosive",
+    "industrialforegoing:mycellial_frosty",
+    "industrialforegoing:mycellial_halitosis",
+    "industrialforegoing:mycellial_magma",
+    "industrialforegoing:mycellial_pink",
+    "industrialforegoing:mycellial_netherstar",
+    "industrialforegoing:mycellial_death",
+    "industrialforegoing:mycellial_rocket",
+    "industrialforegoing:mycellial_crimed",
+    "industrialforegoing:mycellial_meatallurgic"
   ]
 }

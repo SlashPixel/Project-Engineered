@@ -261,11 +261,7 @@ const PAM_SWAP_RECIPES = [
 ];
 
 function addPamRecipe(id, tool, result, ingredients) {
-  addRecipe(id, {
-    type: 'minecraft:crafting_shapeless',
-    ingredients: ['#c:tool_' + tool].concat(ingredients).map(ingredient),
-    result: stack(result)
-  });
+  crafting.shapeless(id, { ingredients: ['#c:tool_' + tool].concat(ingredients), out: result });
 }
 
 function swapItems(node, replace) {

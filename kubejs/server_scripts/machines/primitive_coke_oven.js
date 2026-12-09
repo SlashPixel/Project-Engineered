@@ -16,17 +16,17 @@ ServerEvents.recipes(event => {
   });
 
   MI_COKE_OVEN_COAL_RECIPES.forEach(id => {
-    const json = readRecipes(event, { id: id })[id];
-    if (!json || !json.fluid_outputs) return;
-    json.duration = MI_COKING_TICKS;
-    unifyCoke(json);
-    const isList = Array.isArray(json.fluid_outputs);
-    const outputs = (isList ? json.fluid_outputs : [json.fluid_outputs]).map(output => ({
-      fluid: output.fluid,
-      amount: CREOSOTE_PER_COAL_COKING
-    }));
-    json.fluid_outputs = isList ? outputs : outputs[0];
-    replaceRecipes(event, [{ id: id, json: json }], []);
+    editRecipe(event, id, json => {
+      if (!json.fluid_outputs) return false;
+      json.duration = MI_COKING_TICKS;
+      unifyCoke(json);
+      const isList = Array.isArray(json.fluid_outputs);
+      const outputs = (isList ? json.fluid_outputs : [json.fluid_outputs]).map(output => ({
+        fluid: output.fluid,
+        amount: CREOSOTE_PER_COAL_COKING
+      }));
+      json.fluid_outputs = isList ? outputs : outputs[0];
+    });
   });
 
   mi.primitive_coke_oven('primitive_coke_oven/logs_to_charcoal', {

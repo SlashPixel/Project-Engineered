@@ -48,6 +48,13 @@ const FARMERSDELIGHT = [
   }
 ];
 
+const ILLAGERINVASION = [
+  { table: 'illagerinvasion:chests/labyrinth_map', remove: ['illagerinvasion:lost_candle'] },
+  { table: 'illagerinvasion:entities/inquisitor', remove: ['illagerinvasion:platinum_chunk'] },
+  { table: 'illagerinvasion:entities/inject/pillager', remove: ['illagerinvasion:platinum_chunk'] },
+  { table: 'illagerinvasion:entities/inject/ravager', remove: ['illagerinvasion:platinum_chunk'] }
+];
+
 const FTBMATERIALS_DIMENSIONS = ['end', 'nether'];
 
 const FTBMATERIALS_VEIN_ORES = ['ftbmaterials:antimony_nether_ore'];
@@ -92,11 +99,17 @@ ServerEvents.generateData('after_mods', event => {
 
 LootJS.modifiers(event => {
   event.removeGlobalModifiers(/^artifacts:.*/);
+  event.removeGlobalModifiers('relics:relic_loot');
   event.addTableModifier(/.*/).removeLoot('@artifacts');
+  event.addTableModifier(/.*/).removeLoot('@relics');
+});
+
+EntityEvents.drops('illagerinvasion:marauder', event => {
+  event.drops.removeIf(drop => String(drop.item.id) === 'illagerinvasion:platinum_infused_hatchet');
 });
 
 LootJS.lootTables(event => {
-  [MINECRAFT, PAMHC2CROPS, FARMERSDELIGHT].forEach(rules =>
+  [MINECRAFT, PAMHC2CROPS, FARMERSDELIGHT, ILLAGERINVASION].forEach(rules =>
     rules.forEach(rule => {
       const table = event.getLootTable(rule.table);
 
