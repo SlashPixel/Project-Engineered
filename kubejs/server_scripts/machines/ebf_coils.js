@@ -39,18 +39,15 @@ ServerEvents.recipes(event => {
     out: [['modern_industrialization:tungsten_nugget', 1]]
   });
 
-  [
-    ['dust', 1],
-    ['tiny_dust', 1]
-  ].forEach(form => {
-    mi.mixer(`mixer/nichrome_${form[0]}`, {
+  ['dust', 'tiny_dust'].forEach(form => {
+    mi.mixer(`mixer/nichrome_${form}`, {
       eu: 2,
       duration: 100,
       items: [
-        [`#c:${form[0]}s/nickel`, 4],
-        [`#c:${form[0]}s/chromium`, 1]
+        [`#c:${form}s/nickel`, 4],
+        [`#c:${form}s/chromium`, 1]
       ],
-      out: [[`modern_industrialization:nichrome_${form[0]}`, 5]]
+      out: [[`modern_industrialization:nichrome_${form}`, 5]]
     });
   });
   mi.blast_furnace('blast_furnace/nichrome_ingot', {

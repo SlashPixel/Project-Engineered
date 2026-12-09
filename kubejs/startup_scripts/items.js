@@ -1,3 +1,5 @@
+global.SURVEY_BODIES = ['mercury', 'venus', 'mars', 'pluto', 'io', 'europa', 'titan'];
+
 StartupEvents.registry('item', event => {
   event.create('brick_mould').maxDamage(256).unstackable().texture('kubejs:item/generated/brick_mould');
 
@@ -15,9 +17,7 @@ StartupEvents.registry('item', event => {
   event.create('slaked_lime');
   event.create('mortar');
 
-  ['mercury', 'venus', 'mars', 'pluto', 'io', 'europa', 'titan'].forEach(body =>
-    event.create(`${body}_survey`).texture('minecraft:item/map')
-  );
+  global.SURVEY_BODIES.forEach(body => event.create(`${body}_survey`).texture('minecraft:item/map'));
 
   ['beef', 'chicken', 'fish', 'mutton', 'pork', 'rabbit'].forEach(meat =>
     event

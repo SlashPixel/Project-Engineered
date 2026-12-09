@@ -2,7 +2,7 @@ const REMOVE_ORES_ACTUALLYADDITIONS = ['ore_black_quartz'];
 
 const REMOVE_ORES_ADV_ROCKETRY = ['aluminum_ore', 'dilithium_ore', 'iridium_ore', 'tin_ore', 'titanium_ore'];
 
-const REMOVE_ORES_CREATE = ['zinc_ore', 'striated_ores_nether', 'striated_ores_overworld'];
+const REMOVE_ORES_CREATE = ['zinc_ore'];
 
 const REMOVE_ORES_IMMERSIVEENGINEERING = ['bauxite', 'deep_nickel', 'lead', 'nickel', 'silver', 'uranium'];
 

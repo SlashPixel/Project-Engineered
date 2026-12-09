@@ -4,11 +4,20 @@ const MINECRAFT = [
 ];
 
 const PAMHC2CROPS = [
-  { table: 'pamhc2crops:blocks/frostgarden', remove: ['pamhc2crops:cabbageitem'] },
-  { table: 'pamhc2crops:blocks/shadedgarden', remove: ['pamhc2crops:tomatoitem'] },
-  { table: 'pamhc2crops:blocks/soggygarden', remove: ['pamhc2crops:riceitem'] },
-  { table: 'pamhc2crops:blocks/tropicalgarden', remove: ['pamhc2crops:coffeebeanitem'] },
-  { table: 'pamhc2crops:blocks/windygarden', remove: ['pamhc2crops:canolaitem', 'pamhc2crops:onionitem'] }
+  { table: 'pamhc2crops:blocks/frostgarden', replace: { 'pamhc2crops:cabbageitem': 'farmersdelight:cabbage_seeds' } },
+  { table: 'pamhc2crops:blocks/shadedgarden', replace: { 'pamhc2crops:tomatoitem': 'farmersdelight:tomato_seeds' } },
+  { table: 'pamhc2crops:blocks/soggygarden', replace: { 'pamhc2crops:riceitem': 'farmersdelight:rice' } },
+  {
+    table: 'pamhc2crops:blocks/tropicalgarden',
+    replace: { 'pamhc2crops:coffeebeanitem': 'actuallyadditions:coffee_beans' }
+  },
+  {
+    table: 'pamhc2crops:blocks/windygarden',
+    replace: {
+      'pamhc2crops:canolaitem': 'actuallyadditions:canola_seeds',
+      'pamhc2crops:onionitem': 'farmersdelight:onion'
+    }
+  }
 ];
 
 const FARMERSDELIGHT = [

@@ -1,4 +1,6 @@
-const VEIN_NETHER_ORES = ['barite', 'cobaltite', 'realgar', 'pyrite'];
+const VEIN_NETHER_ORES = JSON.parse(JsonIO.toString(JsonIO.read('kubejs/config/vein_minerals.json')))
+  .minerals.filter(mineral => mineral.ores.netherrack)
+  .map(mineral => mineral.id);
 
 const VEIN_NETHER_ROCK = [
   'minecraft:netherrack',

@@ -262,7 +262,7 @@ hash = "0415affb019dee8bf9e394d56429cef4c6bcd8cfd7e7af22c99f93676f74e38a"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/en_us.json"
-hash = "4e1f7b87f2947f80956d9406aef91ccb63eb0daea4dcc82adca4ee8a9d648da4"
+hash = "f124e9e541f4fe09200aff24b1910f2aaf2f4b66ab56fe5592cbcad2e1fabad2"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/stone_age_well.json"
@@ -1601,10 +1601,6 @@ file = "kubejs/config/nutrient_overrides.json"
 hash = "9ed5873d879aa5c063ce252c370f384a4b7777ff95cb610cfeee7debe9894f4e"
 
 [[files]]
-file = "kubejs/config/probe-settings.json"
-hash = "735599ec2db216a8fd145d32b565d990936fbb9bcc1aa10225cc065280f5611b"
-
-[[files]]
 file = "kubejs/config/removed_content.json"
 hash = "d3dc09b06aebe342b601aa58b5bcd898dfad646b9d12b64040570b1fa0763ef9"
 
@@ -2574,7 +2570,7 @@ hash = "f14c0986717176049bc40350328f419140d18dce7b849ed5050304063580ca7c"
 
 [[files]]
 file = "kubejs/server_scripts/lib/recipe_helpers.js"
-hash = "a39daf3f221100b090f80591e08e3c308e0f39eb8237e2f6871fcaa2ced09768"
+hash = "3e9ee9d9b557e0321f12ebf34c24d4084a53a2f62b2c0682d90e9bd0ccd7d702"
 
 [[files]]
 file = "kubejs/server_scripts/lib/vein_definitions.js"
@@ -2602,7 +2598,7 @@ hash = "54ad2a8b4bfd29b94ae54841bf5b65cc0b393908561a08a606964f44f2088d10"
 
 [[files]]
 file = "kubejs/server_scripts/machines/ebf_coils.js"
-hash = "3575bd81a92044813b0d7436ec1d1bac5b6e13ba8760baf79fdc7b50ee3e6d66"
+hash = "2a1df3aed7483aad4c42a737ab144ae6ac9af30773e5865e23838be6bad91be9"
 
 [[files]]
 file = "kubejs/server_scripts/machines/forge_hammer.js"
@@ -2758,7 +2754,7 @@ hash = "2cecdd183d527f5b9a8c09eabddfd907b0ef03fb5c3076b2a8502f50a8819a34"
 
 [[files]]
 file = "kubejs/server_scripts/mods/advanced_rocketry.js"
-hash = "0101b89a847d4523e34964ea502e8e3a3ec6ede50f9198f494a7fb0bf838ad7b"
+hash = "f2a562567b0bfffa34287ac0004311bffafc85c4cf2eb32e009af05e5dec9335"
 
 [[files]]
 file = "kubejs/server_scripts/mods/backports.js"
@@ -2802,7 +2798,7 @@ hash = "af1371adb55e7874912c3fc639d25548093111b27d8ebaa52e4736643e30e7c8"
 
 [[files]]
 file = "kubejs/server_scripts/world/veins.js"
-hash = "a4de15b5435a1eb6a310730f2c1fb2a6a6546270cf6545454635ca9cffd39f3c"
+hash = "7177a5943a4a0b7ee00ef444a85936d633f63a8132965aa3c6787536f5250f30"
 
 [[files]]
 file = "kubejs/server_scripts/world/worldgen.js"
@@ -2838,7 +2834,7 @@ hash = "47017b1b12cba108e51fc476c4588429eff3422de96cc367e185cf8b51e80187"
 
 [[files]]
 file = "kubejs/startup_scripts/items.js"
-hash = "74e213f2d1f196a8654e66ddc8f3cdfc5455978386859543c65cafdd9a2ceee0"
+hash = "376e5e6b065685450d8556d3632d76429f6d0a2ead4f8377b37bf33884dca198"
 
 [[files]]
 file = "kubejs/startup_scripts/materials.js"

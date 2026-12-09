@@ -47,7 +47,6 @@ emi.json
 !config/regions_unexplored/**
 config/regions_unexplored/client.json
 config/projectengineered-client.toml
-!config/terralith.json
 !config/tectonic.json
 !config/reliable_replacer/**
 !config/ftbquests/**

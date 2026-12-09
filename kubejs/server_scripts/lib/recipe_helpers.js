@@ -210,42 +210,8 @@ const crafting = {
   }
 };
 
-function cmItem(entry, mode, slots) {
-  return {
-    type: 'custommachinery:item',
-    mode: mode,
-    ingredient: Object.assign(ingredient(entry[0]), { count: entry[1] }),
-    slots: slots
-  };
-}
-
-function cmTool(tool) {
-  return {
-    type: 'custommachinery:durability',
-    mode: 'input',
-    ingredient: ingredient(tool.in),
-    amount: tool.damage,
-    break: true,
-    slots: tool.slots
-  };
-}
-
 const cm = {
-  builder: (machine, time) => RECIPE_EVENT.recipes.custommachinery.custom_machine(machine, time),
-  recipe: (id, o) =>
-    addRecipe(
-      id,
-      {
-        type: 'custommachinery:custom_machine',
-        machine: o.machine,
-        time: o.time,
-        requirements: o.items
-          .map(entry => cmItem(entry, 'input', o.slots))
-          .concat(o.tool ? [cmTool(o.tool)] : [])
-          .concat(o.out.map(entry => cmItem(entry, 'output', o.outSlots)))
-      },
-      o
-    )
+  builder: (machine, time) => RECIPE_EVENT.recipes.custommachinery.custom_machine(machine, time)
 };
 
 const cooking = {};
