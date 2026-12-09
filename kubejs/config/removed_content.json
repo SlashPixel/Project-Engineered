@@ -103,7 +103,8 @@
       "items": [
         "adv_rocketry:coal_generator",
         "adv_rocketry:fuel_generator",
-        "adv_rocketry:plate_press"
+        "adv_rocketry:plate_press",
+        "adv_rocketry:solar_array"
       ],
       "recipes": [
         "adv_rocketry:legacy/coalgenerator",
@@ -135,7 +136,8 @@
         "adv_rocketry:processing/press_plates_tin",
         "adv_rocketry:processing/press_plates_titanium",
         "adv_rocketry:processing/press_plates_titanium_aluminide",
-        "adv_rocketry:processing/press_plates_titanium_iridium"
+        "adv_rocketry:processing/press_plates_titanium_iridium",
+        "adv_rocketry:legacy/solararray"
       ]
     },
     "ae2": {
@@ -183,14 +185,26 @@
     "enderio": {
       "items": [
         "enderio:soul_engine",
-        "enderio:stirling_generator"
+        "enderio:stirling_generator",
+        "enderio:energetic_photovoltaic_module",
+        "enderio:pulsating_photovoltaic_module",
+        "enderio:vibrant_photovoltaic_module"
       ],
       "recipes": [
         "enderio:erase_soul_engine",
         "enderio:soul_engine",
         "enderio:soulbinding/soul_engine",
         "enderio:erase_stirling_generator",
-        "enderio:stirling_generator"
+        "enderio:stirling_generator",
+        "enderio:erase_energetic_photovoltaic_module",
+        "enderio:energetic_photovoltaic_module",
+        "enderio:soulbinding/energetic_photovoltaic_module",
+        "enderio:erase_pulsating_photovoltaic_module",
+        "enderio:pulsating_photovoltaic_module",
+        "enderio:soulbinding/pulsating_photovoltaic_module",
+        "enderio:erase_vibrant_photovoltaic_module",
+        "enderio:vibrant_photovoltaic_module",
+        "enderio:soulbinding/vibrant_photovoltaic_module"
       ]
     },
     "farmersdelight": {
@@ -1079,7 +1093,11 @@
         "nuclearcraftneohaul:tough_hoe",
         "nuclearcraftneohaul:tough_leggings",
         "nuclearcraftneohaul:tough_shovel",
-        "nuclearcraftneohaul:tough_sword"
+        "nuclearcraftneohaul:tough_sword",
+        "nuclearcraftneohaul:solar_panel_basic",
+        "nuclearcraftneohaul:solar_panel_advanced",
+        "nuclearcraftneohaul:solar_panel_elite",
+        "nuclearcraftneohaul:solar_panel_du"
       ],
       "recipes": [
         "nuclearcraftneohaul:alloy_furnace/steel_alloy",
@@ -1122,7 +1140,11 @@
         "nuclearcraftneohaul:tough_hoe",
         "nuclearcraftneohaul:tough_leggings",
         "nuclearcraftneohaul:tough_shovel",
-        "nuclearcraftneohaul:tough_sword"
+        "nuclearcraftneohaul:tough_sword",
+        "nuclearcraftneohaul:solar_panel_basic",
+        "nuclearcraftneohaul:solar_panel_advanced",
+        "nuclearcraftneohaul:solar_panel_elite",
+        "nuclearcraftneohaul:solar_panel_du"
       ]
     },
     "oritech": {
@@ -1145,7 +1167,8 @@
         "oritech:pipe_booster_block",
         "oritech:hand_drill",
         "oritech:chainsaw",
-        "oritech:promethium_pickaxe"
+        "oritech:promethium_pickaxe",
+        "oritech:big_solar_panel_block"
       ],
       "recipes": [
         "oritech:crafting/lavagen",
@@ -1192,7 +1215,11 @@
         "oritech:compat/immersiveengineering/alloying/electrum",
         "oritech:compat/immersiveengineering/arcalloying/electrum",
         "oritech:compat/mekanism/infusing/electrum_dust",
-        "oritech:foundry/alloy/compat/create/brass"
+        "oritech:foundry/alloy/compat/create/brass",
+        "oritech:biomass_blockblock",
+        "oritech:biomass_blockblockinv",
+        "oritech:assembler/solidbiofuel",
+        "oritech:crafting/solar"
       ]
     },
     "pamhc2crops": {

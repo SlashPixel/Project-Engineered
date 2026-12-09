@@ -7,6 +7,13 @@ const GENERATED = [
     highlight: [200, 162, 100]
   },
   {
+    id: 'biomass_meal',
+    source: 'minecraft:item/bone_meal',
+    shadow: [52, 46, 24],
+    mid: [112, 104, 54],
+    highlight: [164, 160, 92]
+  },
+  {
     id: 'salted_beef_strips',
     source: 'pamhc2foodcore:item/beefjerkyitem',
     shadow: [110, 30, 32],

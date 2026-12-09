@@ -3,6 +3,8 @@ const BRONZE_MACHINE_ITEMS = ['kubejs:bronze_macerator', 'kubejs:bronze_furnace'
 const MACHINE_ITEM = 'custommachinery:custom_machine_item';
 const WATER_RATES = JSON.parse(JsonIO.toString(JsonIO.read('kubejs/config/water_rates.json')));
 
+const MACHINE_TOOLTIPS = JSON.parse(JsonIO.toString(JsonIO.read('kubejs/config/machine_tooltips.json')));
+
 const rainBarrelTooltip = () => [
   Text.translate('tooltip.kubejs.rain_barrel.produces', WATER_RATES.rainBarrel.clear).gray(),
   Text.translate('tooltip.kubejs.rain_barrel.boosted', WATER_RATES.rainBarrel.rain).gray()
@@ -19,6 +21,9 @@ ItemEvents.modifyTooltips(event => {
   );
   event.add(BRONZE_MACHINE_ITEMS, [Text.translate('tooltip.kubejs.crafting_component_machine').gray()]);
   event.add('kubejs:stone_age_well', wellTooltip());
+  Object.keys(MACHINE_TOOLTIPS).forEach(id =>
+    event.modify(id, tooltip => tooltip.insert(1, machineTooltip(MACHINE_TOOLTIPS[id])))
+  );
 });
 
 ItemEvents.dynamicTooltips(MACHINE_ITEM, event => {

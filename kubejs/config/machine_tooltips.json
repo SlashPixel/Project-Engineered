@@ -1,0 +1,106 @@
+{
+  "mekanismgenerators:solar_generator": {
+    "kind": "solar_generator",
+    "form": "single_block",
+    "tab": "generators",
+    "eu": 4,
+    "fe": 40,
+    "paragraph": "solar_power"
+  },
+  "mekanismgenerators:advanced_solar_generator": {
+    "kind": "solar_generator",
+    "form": "single_block",
+    "tab": "generators",
+    "eu": 16,
+    "fe": 160,
+    "paragraph": "solar_power"
+  },
+  "extended_industrialization:lv_solar_panel": {
+    "kind": "solar_panel",
+    "form": "single_block",
+    "tab": "generators",
+    "eu": 32,
+    "fe": 320,
+    "paragraph": "solar_power"
+  },
+  "extended_industrialization:mv_solar_panel": {
+    "kind": "solar_panel",
+    "form": "single_block",
+    "tab": "generators",
+    "eu": 128,
+    "fe": 1280,
+    "paragraph": "solar_power"
+  },
+  "extended_industrialization:hv_solar_panel": {
+    "kind": "solar_panel",
+    "form": "single_block",
+    "tab": "generators",
+    "eu": 512,
+    "fe": 5120,
+    "paragraph": "solar_power"
+  },
+  "adv_rocketry:solar_panel": {
+    "kind": "solar_panel",
+    "form": "single_block",
+    "tab": "generators",
+    "eu": 0.2,
+    "fe": 2,
+    "paragraph": "solar_power"
+  },
+  "modern_industrialization:bronze_boiler": {
+    "kind": "boiler",
+    "form": "single_block",
+    "tab": "boilers",
+    "eu": 2,
+    "fe": 20,
+    "paragraph": "boiler"
+  },
+  "modern_industrialization:steel_boiler": {
+    "kind": "boiler",
+    "form": "single_block",
+    "tab": "boilers",
+    "eu": 4,
+    "fe": 40,
+    "paragraph": "boiler"
+  },
+  "modern_industrialization:medium_steam_boiler": {
+    "kind": "boiler",
+    "form": "multiblock",
+    "tab": "boilers",
+    "eu": 16,
+    "fe": 160,
+    "paragraph": "boiler"
+  },
+  "modern_industrialization:large_steam_boiler": {
+    "kind": "boiler",
+    "form": "multiblock",
+    "tab": "boilers",
+    "eu": 64,
+    "fe": 640,
+    "paragraph": "boiler"
+  },
+  "extended_industrialization:bronze_solar_boiler": {
+    "kind": "solar_boiler",
+    "form": "single_block",
+    "tab": "boilers",
+    "eu": 1,
+    "fe": 10,
+    "paragraph": "solar_boiler"
+  },
+  "extended_industrialization:steel_solar_boiler": {
+    "kind": "solar_boiler",
+    "form": "single_block",
+    "tab": "boilers",
+    "eu": 2,
+    "fe": 20,
+    "paragraph": "solar_boiler"
+  },
+  "modern_industrialization:large_solar_boiler": {
+    "kind": "solar_boiler",
+    "form": "multiblock",
+    "tab": "boilers",
+    "eu": "2,048 to 4,096",
+    "fe": "20,480 to 40,960",
+    "paragraph": "solar_boiler"
+  }
+}

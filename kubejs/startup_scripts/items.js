@@ -16,6 +16,7 @@ StartupEvents.registry('item', event => {
   event.create('quicklime');
   event.create('slaked_lime');
   event.create('mortar');
+  event.create('biomass_meal').texture('kubejs:item/generated/biomass_meal');
 
   global.SURVEY_BODIES.forEach(body => event.create(`${body}_survey`).texture('minecraft:item/map'));
 

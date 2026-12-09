@@ -54,11 +54,15 @@ const $AbstractArrow = Java.loadClass('net.minecraft.world.entity.projectile.Abs
 const $Player = Java.loadClass('net.minecraft.world.entity.player.Player');
 
 NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.entity.living.LivingIncomingDamageEvent'), event => {
-  const arrow = event.source.getDirectEntity();
-  if (!(arrow instanceof $AbstractArrow) || !(event.source.getEntity() instanceof $Player)) return;
+  try {
+    const source = event.source;
+    const arrow = source.directEntity;
+    if (!(arrow instanceof $AbstractArrow) || !(source.entity instanceof $Player)) return;
 
-  const weapon = arrow.getWeaponItem();
-  if (weapon === null || RANGED.indexOf(String(weapon.id)) < 0) return;
+    const weapon = arrow.weaponItem;
+    if (weapon === null || weapon === undefined || RANGED.indexOf(String(weapon.id)) < 0) return;
 
-  event.amount = event.amount * NERF.attackDamage;
+    event.amount = event.amount * NERF.attackDamage;
+  } catch (e) {
+  }
 });

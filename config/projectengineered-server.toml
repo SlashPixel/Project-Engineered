@@ -16,13 +16,13 @@
 	# Range: 1 ~ 1000
 	highPressureDivisor = 2
 	#Solid fuel efficiency of the steel boiler as a percent of the bronze boiler
-	# Default: 125
+	# Default: 100
 	# Range: 1 ~ 1000
 	steelBoilerFuelPercent = 100
 	#Divides the steam output of the Extended Industrialization solar boilers. 1 disables
 	# Default: 2
 	# Range: 1 ~ 1000
-	solarBoilerDivisor = 2
+	solarBoilerDivisor = 4
 	#Steam in mB the large solar boiler stores when its output hatches are full. 0 disables
 	# Default: 64000
 	# Range: > 0
