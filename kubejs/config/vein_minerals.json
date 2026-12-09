@@ -1,0 +1,24 @@
+{
+  "minerals": [
+    { "id": "magnetite", "name": "Magnetite", "color": "#2C3038", "ores": { "stone": "coal", "deepslate": "coal" } },
+    { "id": "chalcopyrite", "name": "Chalcopyrite", "color": "#C9A23C", "ores": { "stone": "copper", "deepslate": "copper" } },
+    { "id": "pentlandite", "name": "Pentlandite", "color": "#B8964A", "ores": { "stone": "iron", "deepslate": "iron" } },
+    { "id": "pyrite", "name": "Pyrite", "color": "#C8B35A", "ores": { "stone": "gold", "deepslate": "gold", "netherrack": "nether_gold" } },
+    { "id": "graphite", "name": "Graphite", "color": "#4A4E55", "drop": "ftbmaterials:graphite_dust", "ores": { "stone": "coal", "deepslate": "coal" } },
+    { "id": "barite", "name": "Barite", "color": "#E8E2D4", "ores": { "netherrack": "quartz" } },
+    { "id": "cobaltite", "name": "Cobaltite", "color": "#C9C3C6", "ores": { "netherrack": "nether_gold" } },
+    { "id": "realgar", "name": "Realgar", "color": "#D6452B", "ores": { "netherrack": "quartz" } },
+    { "id": "hematite", "name": "Hematite", "color": "#8E3B32" },
+    { "id": "limonite", "name": "Limonite", "color": "#B5822F" },
+    { "id": "malachite", "name": "Malachite", "color": "#2F9E6E" },
+    { "id": "azurite", "name": "Azurite", "color": "#2F5DA8" },
+    { "id": "cassiterite", "name": "Cassiterite", "color": "#5E4B3C" },
+    { "id": "teallite", "name": "Teallite", "color": "#7C8790" },
+    { "id": "galena", "name": "Galena", "color": "#7A7F8A" },
+    { "id": "sphalerite", "name": "Sphalerite", "color": "#8A6B3F" },
+    { "id": "autunite", "name": "Autunite", "color": "#B7D93B" },
+    { "id": "stibnite", "name": "Stibnite", "color": "#8C93A0" },
+    { "id": "nether_gold", "name": "Nether Gold", "color": "#E8C34A" },
+    { "id": "ancient_debris", "name": "Ancient Debris", "color": "#6E4A41" }
+  ]
+}

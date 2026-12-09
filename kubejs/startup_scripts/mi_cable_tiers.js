@@ -6,21 +6,9 @@ const MI_CABLE_TIERS = [
   { id: 't_viii', short: 'T-VIII', long: 'Tier VIII', eu: 1024000000, color: 0xe8913a }
 ];
 
-StartupEvents.registry('block', event => {
-  MI_CABLE_TIERS.forEach(tier => {
-    event
-      .create(`${tier.id}_machine_hull`)
-      .texture(`kubejs:block/generated/${tier.id}_machine_hull`)
-      .hardness(5)
-      .resistance(6)
-      .requiresTool()
-      .tagBlock('minecraft:mineable/pickaxe');
-  });
-});
-
 MIRegistrationEvents.registerCableTiers(event => {
   MI_CABLE_TIERS.forEach(tier => {
-    event.register(tier.id, tier.short, tier.long, tier.eu, `kubejs:${tier.id}_machine_hull`);
+    event.register(tier.id, tier.short, tier.long, tier.eu, `modern_industrialization:${tier.id}_machine_hull`);
   });
 });
 
@@ -31,7 +19,11 @@ MIMachineEvents.registerHatches(event => {
 MIMaterialEvents.addMaterials(event => {
   MI_CABLE_TIERS.forEach(tier => {
     event.createMaterial(`${tier.short} Conductor`, `${tier.id}_conductor`, tier.color, builder => {
-      builder.materialSet('metallic').addParts('wire').cable(tier.id);
+      builder
+        .materialSet('metallic')
+        .addParts('wire')
+        .cable(tier.id)
+        .machineCasing(`${tier.short} Machine Hull`, `${tier.id}_machine_hull`);
     });
   });
 });

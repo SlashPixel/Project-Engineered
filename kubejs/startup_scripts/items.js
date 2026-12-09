@@ -1,19 +1,23 @@
 StartupEvents.registry('item', event => {
   event.create('brick_mould').maxDamage(256).unstackable().texture('kubejs:item/generated/brick_mould');
 
-  event.create('unfired_brick').texture('kubejs:item/generated/unfired_brick');
-  event.create('unfired_nether_brick').texture('kubejs:item/generated/unfired_nether_brick');
-  event.create('unfired_fire_clay_brick').texture('kubejs:item/generated/unfired_fire_clay_brick');
-  event.create('unfired_fire_brick').texture('kubejs:item/generated/unfired_fire_brick');
+  event.create('unfired_brick');
+  event.create('unfired_nether_brick');
+  event.create('unfired_fire_clay_brick');
+  event.create('unfired_fire_brick');
 
   event.create('unfired_clay_kiln');
   event.create('stone_age_well');
 
-  event.create('unfired_stone_brick').texture('kubejs:item/generated/unfired_stone_brick');
-  event.create('stone_brick').texture('kubejs:item/generated/stone_brick');
-  event.create('quicklime').texture('kubejs:item/generated/quicklime');
-  event.create('slaked_lime').texture('kubejs:item/generated/slaked_lime');
-  event.create('mortar').texture('kubejs:item/generated/mortar');
+  event.create('unfired_stone_brick');
+  event.create('stone_brick');
+  event.create('quicklime');
+  event.create('slaked_lime');
+  event.create('mortar');
+
+  ['mercury', 'venus', 'mars', 'pluto', 'io', 'europa', 'titan'].forEach(body =>
+    event.create(`${body}_survey`).texture('minecraft:item/map')
+  );
 
   ['beef', 'chicken', 'fish', 'mutton', 'pork', 'rabbit'].forEach(meat =>
     event
