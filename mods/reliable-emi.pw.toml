@@ -1,13 +1,13 @@
 name = "Reliable EMI (REMI)"
-filename = "remi-neoforge-1.21.1-4.9.0.jar"
+filename = "remi-neoforge-1.21.1-4.9.2.jar"
 side = "client"
 
 [download]
 hash-format = "sha1"
-hash = "3c00db09ed4fadc3b7ba01c5a4e34e14dc51522a"
+hash = "7ab9921819562a74724a31580978306e3c68b462"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9712538
+file-id = 10107291
 project-id = 1411826
