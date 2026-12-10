@@ -35,7 +35,7 @@ function swapCores(node) {
 
 ServerEvents.recipes(event => {
   Object.keys(CORE_SWAPS).forEach(vanilla => {
-    event.replaceInput({}, vanilla, CORE_SWAPS[vanilla]);
+    event.replaceInput({ input: vanilla }, vanilla, CORE_SWAPS[vanilla]);
   });
 
   const recipes = readRecipes(event, { or: REWRITE_IDS.map(id => ({ id: id })) });

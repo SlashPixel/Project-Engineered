@@ -14,7 +14,7 @@
 	#Divides the steam output rate of high pressure boilers (large, advanced large). Heat-up time is unchanged. 1 disables
 	# Default: 2
 	# Range: 1 ~ 1000
-	highPressureDivisor = 2
+	highPressureDivisor = 1
 	#Scales the energy the bronze boiler gets from each fuel unit, solid and liquid. 1 is the normal value, 2 doubles it, 0.5 halves it. Output rate is unchanged. Applies when the boiler is loaded
 	# Default: 1.0
 	# Range: 0.01 ~ 100.0
@@ -47,11 +47,11 @@
 	# Default: 2
 	# Range: 1 ~ 1000
 	solarBoilerDivisor = 4
-	#Steam in mB the large solar boiler stores when its output hatches are full. 0 disables
+	#Steam in mB the heliostat tower stores when its output hatches are full. 0 disables
 	# Default: 64000
 	# Range: > 0
 	solarBufferCapacity = 64000
-	#Minutes of producing on undistilled water before the large solar boiler starts to calcify
+	#Minutes of producing on undistilled water before the heliostat tower starts to calcify
 	# Default: 180
 	# Range: 0 ~ 100000
 	solarCalcificationStartMinutes = 180
@@ -59,7 +59,7 @@
 	# Default: 180
 	# Range: 1 ~ 100000
 	solarCalcificationDurationMinutes = 180
-	#Output of a fully calcified large solar boiler as a percent of a clean one. 100 disables
+	#Output of a fully calcified heliostat tower as a percent of a clean one. 100 disables
 	# Default: 33
 	# Range: 0 ~ 100
 	solarCalcificationFloorPercent = 33
@@ -89,7 +89,7 @@
 	# Default: 25
 	# Range: 0 ~ 100
 	solarHazeFloorPercent = 25
-	#Log each large solar boiler's sunlight, haze, calcification, heat input and stored steam every 200 ticks
+	#Log each heliostat tower's sunlight, haze, calcification, heat input and stored steam every 200 ticks
 	solarDebug = false
 	effectsVisual = true
 

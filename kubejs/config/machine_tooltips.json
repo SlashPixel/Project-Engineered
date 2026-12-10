@@ -79,6 +79,30 @@
     "fe": 640,
     "paragraph": "boiler"
   },
+  "modern_industrialization:advanced_large_steam_boiler": {
+    "kind": "boiler",
+    "form": "multiblock",
+    "tab": "boilers",
+    "eu": 256,
+    "fe": 2560,
+    "paragraph": "boiler"
+  },
+  "modern_industrialization:high_pressure_large_steam_boiler": {
+    "kind": "high_pressure_boiler",
+    "form": "multiblock",
+    "tab": "boilers",
+    "eu": 2048,
+    "fe": 20480,
+    "paragraph": "high_pressure_boiler"
+  },
+  "modern_industrialization:high_pressure_advanced_large_steam_boiler": {
+    "kind": "high_pressure_boiler",
+    "form": "multiblock",
+    "tab": "boilers",
+    "eu": 8192,
+    "fe": 81920,
+    "paragraph": "high_pressure_boiler"
+  },
   "extended_industrialization:bronze_solar_boiler": {
     "kind": "solar_boiler",
     "form": "single_block",
@@ -99,8 +123,74 @@
     "kind": "solar_boiler",
     "form": "multiblock",
     "tab": "boilers",
-    "eu": "2,048 to 4,096",
-    "fe": "20,480 to 40,960",
+    "eu": 16,
+    "fe": 160,
     "paragraph": "solar_boiler"
+  },
+  "immersiveengineering:windmill": {
+    "kind": "windmill",
+    "form": "single_block",
+    "tab": "generators",
+    "eu": "2.4 to 4.9",
+    "fe": "24 to 49",
+    "paragraph": "windmill"
+  },
+  "immersiveengineering:watermill": {
+    "kind": "waterwheel",
+    "form": "single_block",
+    "tab": "generators",
+    "eu": "0 to 2.4",
+    "fe": "0 to 24",
+    "paragraph": "waterwheel"
+  },
+  "immersiveengineering:thermoelectric_generator": {
+    "kind": "thermoelectric_generator",
+    "form": "single_block",
+    "tab": "generators",
+    "eu": "1 to 3",
+    "fe": "10 to 30",
+    "paragraph": "thermoelectric_generator"
+  },
+  "immersiveengineering:diesel_generator": {
+    "kind": "diesel_generator",
+    "form": "multiblock",
+    "tab": "generators",
+    "eu": 512,
+    "fe": 5120
+  },
+  "modern_industrialization:lv_diesel_generator": {
+    "kind": "diesel_generator",
+    "form": "single_block",
+    "tab": "generators",
+    "eu": 64,
+    "fe": 640
+  },
+  "modern_industrialization:mv_diesel_generator": {
+    "kind": "diesel_generator",
+    "form": "single_block",
+    "tab": "generators",
+    "eu": 256,
+    "fe": 2560
+  },
+  "modern_industrialization:hv_diesel_generator": {
+    "kind": "diesel_generator",
+    "form": "single_block",
+    "tab": "generators",
+    "eu": 1024,
+    "fe": 10240
+  },
+  "modern_industrialization:large_diesel_generator": {
+    "kind": "diesel_generator",
+    "form": "multiblock",
+    "tab": "generators",
+    "eu": 16384,
+    "fe": 163840
+  },
+  "immersivepetroleum:gas_generator": {
+    "kind": "portable_generator",
+    "form": "single_block",
+    "tab": "generators",
+    "eu": 25.6,
+    "fe": 256
   }
 }

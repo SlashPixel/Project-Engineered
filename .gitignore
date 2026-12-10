@@ -33,6 +33,7 @@ node_modules/
 !config/oritech-startup.toml
 !config/modern_industrialization-client.toml
 !config/modern_industrialization-server.toml
+!config/modern_industrialization-startup.toml
 !config/nuclearcraftneohaul-common.toml
 !config/adv_rocketry-client.toml
 !config/adv_rocketry-server.toml
