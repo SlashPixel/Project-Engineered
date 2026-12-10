@@ -1,0 +1,13 @@
+name = "Simply Harvesting"
+filename = "SimplyHarvesting-1.21-3.0.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "74719cd4d2954e1a5583743a107d2c0e52f37000"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8808798
+project-id = 701347

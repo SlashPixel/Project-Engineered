@@ -8,7 +8,11 @@ const C_ITEM_TAGS = [
   { tag: 'c:crops', values: ['#c:crops/linseed', '#c:crops/wild_flax'] },
   { tag: 'c:crops/coffee', values: ['pamhc2crops:coffeebeanitem'] },
   { tag: 'c:crops/coffeebean', values: ['actuallyadditions:coffee_beans'] },
-  { tag: 'c:crops/flax', values: ['silentgear:flax_seeds'], remove: ['pamhc2crops:flaxitem', 'supplementaries:flax'] },
+  {
+    tag: 'c:crops/flax',
+    values: ['actuallyadditions:flax_seeds'],
+    remove: ['pamhc2crops:flaxitem', 'supplementaries:flax']
+  },
   { tag: 'c:crops/linseed', values: ['pamhc2crops:flaxitem'] },
   { tag: 'c:crops/rice', values: ['actuallyadditions:rice_seeds'] },
   { tag: 'c:crops/wild_flax', values: ['supplementaries:flax'] },
@@ -40,6 +44,7 @@ const C_ITEM_TAGS = [
   { tag: 'c:ores_in_ground/netherrack', values: ['#c:ores_in_ground/nether', 'rftoolsbase:dimensionalshard_nether'] },
   { tag: 'c:paper_plants/rice', values: ['farmersdelight:rice'] },
   { tag: 'c:protein/rice', values: ['farmersdelight:rice'] },
+  { tag: 'c:raw_materials/iron', remove: ['geolosys:iron_cluster'] },
   { tag: 'c:rootvegetables/onion', values: ['farmersdelight:onion'] },
   { tag: 'c:salad_ingredients/cabbage', values: ['farmersdelight:cabbage'] },
   { tag: 'c:salad_ingredients/tomato', values: ['farmersdelight:tomato'] },

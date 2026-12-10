@@ -1,15 +1,8 @@
 const FLAX_FLAG = { type: 'supplementaries:flag', flag: 'flax' };
 const FLAX_CROPS = ['#c:crops/flax', '#c:crops/wild_flax'];
 
-ServerEvents.recipes(() => {
-  crafting.shapeless('silentgear:flax_string', {
-    ingredients: [
-      ['silentgear:flax_fiber', '#c:crops/flax'],
-      ['silentgear:flax_fiber', '#c:crops/flax']
-    ],
-    out: 'silentgear:flax_string',
-    category: 'misc'
-  });
+ServerEvents.recipes(event => {
+  event.replaceInput({ id: 'silentgear:crude_mixer' }, 'silentgear:flax_string', '#c:strings');
 
   crafting.shaped('supplementaries:doormat_2', {
     pattern: ['11 ', '   ', '   '],

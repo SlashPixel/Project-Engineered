@@ -1,5 +1,6 @@
 const MINECRAFT = [
   { table: 'minecraft:chests/village/village_snowy_house', replace: { 'minecraft:furnace': 'kubejs:decor_furnace' } },
+  { table: 'minecraft:entities/iron_golem', replace: { 'minecraft:iron_ingot': 'geolosys:iron_cluster' } },
   { table: 'minecraft:blocks/glass', addWithoutSilkTouch: ['modern_industrialization:silica_dust'] }
 ];
 

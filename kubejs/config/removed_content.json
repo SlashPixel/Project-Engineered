@@ -405,7 +405,13 @@
         "immersiveengineering:smelting/nugget_steel_recycle_steel_leggings",
         "immersiveengineering:smelting/nugget_steel_recycle_steel_leggings_from_blasting",
         "immersiveengineering:smelting/nugget_steel_recycle_steel_boots",
-        "immersiveengineering:smelting/nugget_steel_recycle_steel_boots_from_blasting"
+        "immersiveengineering:smelting/nugget_steel_recycle_steel_boots_from_blasting",
+        "immersiveengineering:thermoelectric/blue_ice",
+        "immersiveengineering:thermoelectric/packed_ice",
+        "immersiveengineering:thermoelectric/ice",
+        "immersiveengineering:thermoelectric/snow",
+        "immersiveengineering:thermoelectric/magma",
+        "immersiveengineering:thermoelectric/uranium"
       ]
     },
     "industrialforegoing": {
@@ -1387,6 +1393,9 @@
     "silentgear": {
       "items": [
         "silentgear:flax_seeds",
+        "silentgear:flax_fiber",
+        "silentgear:flax_string",
+        "silentgear:flax_flowers",
         "silentgear:stone_anvil",
         "silentgear:paxel",
         "silentgear:paxel_head",
@@ -1398,6 +1407,8 @@
         "silentgear:prospector_hammer_template"
       ],
       "recipes": [
+        "silentgear:flax_string",
+        "silentgear:blue_dye_from_flax_flowers",
         "silentgear:stone_anvil",
         "silentgear:gear/paxel",
         "silentgear:gear/paxel_head",
@@ -1496,7 +1507,6 @@
         "geolosys:aluminum_cluster",
         "geolosys:copper_cluster",
         "geolosys:gold_cluster",
-        "geolosys:iron_cluster",
         "geolosys:lead_cluster",
         "geolosys:nickel_cluster",
         "geolosys:osmium_cluster",
