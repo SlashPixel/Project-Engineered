@@ -4,6 +4,9 @@
 	chapter_group.58B1F0F3D1317E3B.title: "Tiers"
 	file.0000000000000001.title: "Project: Engineered"
 	quest.01B3452978C6F0D9.quest_desc: ["You're going to need to find some limestone. If you come across any while exploring make sure to take note of it! You're going to need it a lot to make mortar in the early game."]
+	quest.1627E894CCB7F0EC.quest_desc: ["Horse Powered adds some optional utilities to the beginning of the game that need a horse and saddle. If you can't find a horse, try making an animal trap and attracting one. "]
+	quest.1627E894CCB7F0EC.quest_subtitle: "Can't find a horse?"
+	quest.1627E894CCB7F0EC.title: "Horse Powered"
 	quest.1D8ACB9E83E871EC.quest_desc: ["Welcome to the Stone Age! In this tier, you will learning some of the mechanics of the pack and start progressing towards the milestone of this chapter: a steam boiler! To get started you should create a crude knife out of flint."]
 	quest.1D8ACB9E83E871EC.quest_subtitle: "I should start getting some tools, let me fashion a crude knife from some flint."
 	quest.1D8ACB9E83E871EC.title: "Getting Started"

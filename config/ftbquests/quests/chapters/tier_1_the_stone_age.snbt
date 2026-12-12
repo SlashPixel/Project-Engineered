@@ -110,7 +110,7 @@
 			y: 0.5d
 		}
 		{
-			dependencies: ["0685B558BC4CF3C1"]
+			dependencies: ["01B3452978C6F0D9"]
 			id: "6B182414FC0BE01F"
 			tasks: [{
 				id: "3D19EB02A0CC7E64"
@@ -118,32 +118,37 @@
 				type: "item"
 			}]
 			x: 10.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["0685B558BC4CF3C1"]
+			id: "01B3452978C6F0D9"
+			rewards: [{
+				count: 16
+				id: "59F9BF776A6D7012"
+				item: {
+					count: 1
+					id: "create:limestone"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "42F47D924ED37CF3"
+					item: { count: 1, id: "create:limestone" }
+					type: "item"
+				}
+				{
+					id: "2A7C4358D16F77EA"
+					item: { count: 1, id: "kubejs:mortar" }
+					type: "item"
+				}
+			]
+			x: 10.5d
 			y: 0.5d
 		}
 		{
-			dependencies: ["667B01B1CBE34D73"]
-			id: "01B3452978C6F0D9"
-			tasks: [{
-				id: "42F47D924ED37CF3"
-				item: { count: 1, id: "create:limestone" }
-				type: "item"
-			}]
-			x: 6.5d
-			y: -1.5d
-		}
-		{
-			dependencies: ["01B3452978C6F0D9"]
-			id: "6AAA3CC6AB0748B8"
-			tasks: [{
-				id: "1163308E6F22F613"
-				item: { count: 1, id: "kubejs:mortar" }
-				type: "item"
-			}]
-			x: 8.5d
-			y: -1.5d
-		}
-		{
-			dependencies: ["6B182414FC0BE01F"]
+			dependencies: ["5C7073238AA42701"]
 			id: "52EF606D64119DAF"
 			tasks: [{
 				id: "4A5589C7CD702060"
@@ -151,17 +156,20 @@
 				type: "item"
 			}]
 			x: 12.5d
-			y: 0.5d
+			y: -1.5d
 		}
 		{
-			dependencies: ["52EF606D64119DAF"]
+			dependencies: [
+				"52EF606D64119DAF"
+				"01B3452978C6F0D9"
+			]
 			id: "6EF55570EB909543"
 			tasks: [{
 				id: "3D4DA9D01E3B4E25"
 				item: { count: 1, id: "productivemetalworks:black_foundry_controller" }
 				type: "item"
 			}]
-			x: 14.5d
+			x: 12.5d
 			y: 0.5d
 		}
 		{
@@ -173,12 +181,12 @@
 				type: "item"
 			}]
 			x: 14.5d
-			y: 2.5d
+			y: 0.5d
 		}
 		{
 			dependencies: [
 				"3CA5E8DC35C5994F"
-				"0685B558BC4CF3C1"
+				"5C7073238AA42701"
 			]
 			id: "72EEA507AFE398CD"
 			tasks: [{
@@ -186,18 +194,7 @@
 				item: { count: 1, id: "modern_industrialization:fire_clay_brick" }
 				type: "item"
 			}]
-			x: 10.5d
-			y: -1.5d
-		}
-		{
-			dependencies: ["72EEA507AFE398CD"]
-			id: "517845C4EC3CDDF3"
-			tasks: [{
-				id: "0D94CE6253D018A0"
-				item: { count: 1, id: "mi_tweaks:primitive_coke_oven" }
-				type: "item"
-			}]
-			x: 12.5d
+			x: 14.5d
 			y: -1.5d
 		}
 		{
@@ -214,46 +211,25 @@
 				type: "item"
 			}]
 			x: 8.5d
-			y: 4.5d
-		}
-		{
-			dependencies: ["0685B558BC4CF3C1"]
-			id: "451924847D6907B2"
-			tasks: [{
-				id: "4B41467756526E78"
-				item: { count: 1, id: "immersiveengineering:alloybrick" }
-				type: "item"
-			}]
-			x: 10.5d
-			y: 4.5d
+			y: 2.5d
 		}
 		{
 			dependencies: [
-				"451924847D6907B2"
-				"2315892E7A8C3A53"
+				"167FE5249B23D448"
+				"347CE4BDFD2BCCB8"
 			]
 			id: "5B7D9D916A43EECF"
 			tasks: [{
+				count: 64L
 				id: "54606567E90DCAE0"
 				item: { count: 1, id: "modern_industrialization:bronze_ingot" }
 				type: "item"
 			}]
-			x: 14.5d
-			y: 4.5d
+			x: 18.5d
+			y: 0.5d
 		}
 		{
-			dependencies: ["517845C4EC3CDDF3"]
-			id: "59F8F77A2A9712F4"
-			tasks: [{
-				id: "4F5FD4C41EC59AB3"
-				item: { count: 1, id: "immersiveengineering:coal_coke" }
-				type: "item"
-			}]
-			x: 14.5d
-			y: -1.5d
-		}
-		{
-			dependencies: ["4B50CB709E58745D"]
+			dependencies: ["6A50B5594CE4D5D7"]
 			id: "5C7073238AA42701"
 			tasks: [
 				{
@@ -267,14 +243,14 @@
 					type: "item"
 				}
 			]
-			x: 18.5d
-			y: 0.5d
+			x: 12.5d
+			y: -3.5d
 		}
 		{
 			dependencies: [
-				"5B7D9D916A43EECF"
-				"5C7073238AA42701"
-				"59F8F77A2A9712F4"
+				"402C07C0D19AABC7"
+				"7C502CC152B989BD"
+				"5077D6448B0F15E3"
 			]
 			id: "7BC6C68418B51E1C"
 			tasks: [{
@@ -286,15 +262,167 @@
 			y: 0.5d
 		}
 		{
-			dependencies: ["6EF55570EB909543"]
-			id: "4B50CB709E58745D"
+			dependencies: ["5B7D9D916A43EECF"]
+			id: "402C07C0D19AABC7"
 			tasks: [{
-				id: "7680D5E712807003"
-				item: { count: 1, id: "productivemetalworks:plate_cast" }
+				count: 12L
+				id: "40D802553DAC40A1"
+				item: { count: 1, id: "modern_industrialization:bronze_plate" }
+				type: "item"
+			}]
+			x: 20.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["2315892E7A8C3A53"]
+			id: "167FE5249B23D448"
+			tasks: [
+				{
+					id: "31BCE261889ECA45"
+					item: { count: 1, id: "geolosys:tin_ingot" }
+					type: "item"
+				}
+				{
+					id: "28E4DCBFE9388046"
+					item: { count: 1, id: "minecraft:copper_ingot" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["6B182414FC0BE01F"]
+			id: "6A50B5594CE4D5D7"
+			tasks: [{
+				id: "599980A20B9FFAFD"
+				item: { count: 1, id: "minecraft:iron_ingot" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["5C7073238AA42701"]
+			id: "7996586C61C4C0D8"
+			optional: true
+			tasks: [{
+				id: "3D84EDDEBF5E5F74"
+				item: { count: 1, id: "horsepowered:chopper" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["5C7073238AA42701"]
+			id: "2A5B0FE07675EB3C"
+			optional: true
+			tasks: [{
+				id: "7F780B0740E2E075"
+				item: { count: 1, id: "horsepowered:grindstone" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"7996586C61C4C0D8"
+				"2A5B0FE07675EB3C"
+			]
+			dependency_requirement: "one_completed"
+			id: "1627E894CCB7F0EC"
+			optional: true
+			tasks: [
+				{
+					id: "1E0FB88276EB1685"
+					type: "checkmark"
+				}
+				{
+					id: "2CDA5350D06BE8B4"
+					item: { count: 1, id: "horsepowered:animal_trap" }
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["72EEA507AFE398CD"]
+			id: "347CE4BDFD2BCCB8"
+			tasks: [{
+				count: 8L
+				id: "6DAF2795293269D5"
+				item: { count: 1, id: "immersiveengineering:alloybrick" }
 				type: "item"
 			}]
 			x: 16.5d
-			y: 0.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["6EF55570EB909543"]
+			id: "1E797D9CC671E85B"
+			tasks: [
+				{
+					id: "15108644235D1F02"
+					item: { count: 1, id: "modern_industrialization:silica_dust" }
+					type: "item"
+				}
+				{
+					id: "448374B56A89366D"
+					item: { count: 1, id: "modern_industrialization:wood_ash_dust" }
+					type: "item"
+				}
+				{
+					id: "5E0EA81C6DEB2F89"
+					item: { count: 1, id: "modern_industrialization:limestone_dust" }
+					type: "item"
+				}
+			]
+			x: 14.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["1E797D9CC671E85B"]
+			id: "7C502CC152B989BD"
+			tasks: [
+				{
+					id: "5D385A89856DD4B6"
+					item: { count: 1, id: "modern_industrialization:glass_dust" }
+					type: "item"
+				}
+				{
+					id: "21BE81A904ED754F"
+					item: { count: 1, id: "minecraft:glass" }
+					type: "item"
+				}
+			]
+			x: 16.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["6B182414FC0BE01F"]
+			hide_dependency_lines: true
+			id: "1A0EBD23C6E77E97"
+			tasks: [{
+				id: "4AAC115809062CED"
+				item: { count: 1, id: "mi_tweaks:primitive_coke_oven" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["1A0EBD23C6E77E97"]
+			id: "5077D6448B0F15E3"
+			tasks: [{
+				id: "6A34ADE71C4A0787"
+				item: { count: 1, id: "immersiveengineering:coal_coke" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: -3.5d
 		}
 	]
 }

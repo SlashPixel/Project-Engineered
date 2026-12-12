@@ -11,5 +11,6 @@ ServerEvents.recipes(() => {
   kiln('create:limestone', 'modern_industrialization:quicklime_dust');
   kiln('ceramicbucket:unfired_clay_bucket', 'ceramicbucket:ceramic_bucket');
   kiln('minecraft:cobblestone', 'minecraft:stone');
+  kiln('#minecraft:logs_that_burn', 'modern_industrialization:wood_ash_dust');
   kiln('kubejs:unfired_clay_kiln', machineStack('clay_kiln'));
 });

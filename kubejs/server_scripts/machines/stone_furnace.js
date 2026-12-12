@@ -48,7 +48,7 @@ ServerEvents.recipes(event => {
       outputs.forEach(output => {
         for (let i = 0; i < (output.chance === undefined ? 1 : batch); i++) {
           builder.produceItem(Item.of(output.item, output.chance === undefined ? output.count * batch : output.count), [
-            'output'
+            output.slot || 'output'
           ]);
           if (output.chance !== undefined) builder.chance(output.chance);
         }
@@ -98,6 +98,10 @@ ServerEvents.recipes(event => {
       ['ingots', 'nuggets'].some(part => Ingredient.of(`#c:${part}/${metal}`).test(Item.of(entry.result)))
     );
     if (excluded) return;
-    furnace(`smelting/${entry.id}`, entry.input, [{ item: entry.result, count: entry.count }], entry.time);
+    const outputs = [{ item: entry.result, count: entry.count }];
+    if (entry.result === 'minecraft:charcoal') {
+      outputs.push({ item: 'modern_industrialization:wood_ash_dust', count: 1, slot: 'output_2' });
+    }
+    furnace(`smelting/${entry.id}`, entry.input, outputs, entry.time);
   });
 });

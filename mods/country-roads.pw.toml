@@ -1,0 +1,13 @@
+name = "Country Roads"
+filename = "countryroads-1.0.0-beta.10-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "77c23b0bc5471b4060b6c5231c405409dea36ee8"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9967958
+project-id = 1777943

@@ -109,7 +109,10 @@
         "adv_rocketry:coal_generator",
         "adv_rocketry:fuel_generator",
         "adv_rocketry:plate_press",
-        "adv_rocketry:solar_array"
+        "adv_rocketry:solar_array",
+        "adv_rocketry:energy_cable",
+        "adv_rocketry:fluid_pipe",
+        "adv_rocketry:item_conduit"
       ],
       "recipes": [
         "adv_rocketry:legacy/coalgenerator",
@@ -142,7 +145,10 @@
         "adv_rocketry:processing/press_plates_titanium",
         "adv_rocketry:processing/press_plates_titanium_aluminide",
         "adv_rocketry:processing/press_plates_titanium_iridium",
-        "adv_rocketry:legacy/solararray"
+        "adv_rocketry:legacy/solararray",
+        "adv_rocketry:energy_cable",
+        "adv_rocketry:fluid_pipe",
+        "adv_rocketry:item_conduit"
       ]
     },
     "ae2": {

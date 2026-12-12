@@ -54,6 +54,20 @@
         "LEFT": "OUTPUT",
         "enabled": false
       }
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "output_2",
+      "mode": "output",
+      "config": {
+        "TOP": "NONE",
+        "BOTTOM": "NONE",
+        "FRONT": "NONE",
+        "RIGHT": "OUTPUT",
+        "BACK": "NONE",
+        "LEFT": "OUTPUT",
+        "enabled": false
+      }
     }
   ],
   "gui": [
@@ -99,6 +113,14 @@
       "type": "custommachinery:slot",
       "id": "output",
       "x": 105,
+      "y": 30,
+      "width": 18,
+      "height": 18
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "output_2",
+      "x": 123,
       "y": 30,
       "width": 18,
       "height": 18

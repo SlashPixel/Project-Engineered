@@ -53,6 +53,10 @@ file = "config/ceramicbucket-server.toml"
 hash = "61ae9c5cbc3d29f811684d86ad19237886d0a695b97b30cc6081b67c64c112dd"
 
 [[files]]
+file = "config/create-client.toml"
+hash = "a24ca52e9c93885f97f5cea636b5f34fc7be72d800b20aee21ad4e9bc10b97dc"
+
+[[files]]
 file = "config/create-server.toml"
 hash = "70c5c5d944d7774066b970add57b3d1eb27ec315c2a38c81544486ddc89fcf21"
 
@@ -93,6 +97,10 @@ file = "config/immersiveengineering-server.toml"
 hash = "7181d603700d2e26f499e5e84a5b760586d89f95df69a6dbc340cf412e5c6f54"
 
 [[files]]
+file = "config/integrateddynamics-common.toml"
+hash = "d416445d5ce82b27037f039521accbdfda1acdb3189f15a4b46f71fa7d294990"
+
+[[files]]
 file = "config/modern_industrialization-client.toml"
 hash = "7c42cae48c574ecd32a201b3ed8c09babe28b86366b3dca4bc64d2f7c46bc157"
 
@@ -103,6 +111,10 @@ hash = "d21373b0159ab943d54bc8c18ed28d7c16ffab6bb606d4720b40d0f397287e08"
 [[files]]
 file = "config/modern_industrialization-startup.toml"
 hash = "a46c3ed9bc57e82f7f350a863dbac54355eec519490562d46da92276d8e25491"
+
+[[files]]
+file = "config/moonlight-client.toml"
+hash = "bfd2921f90b12e842aa63b5579068ff6bb6fe6c553d3b3c008a64463b1084b6a"
 
 [[files]]
 file = "config/nuclear_radiation-radiation.toml"
@@ -142,7 +154,7 @@ hash = "a8113e6e767cc77e847db79533f31e9dc1bee529740961afe7fb86c13cae12c5"
 
 [[files]]
 file = "config/remi/remi.json"
-hash = "1e9a919e50346eb36988381a428c4baa67ea7f15f4bf561451bac892aec77b6f"
+hash = "2ff40850f4d821a1268e6209c89955486206f1d14ed98c3766ef80118910368d"
 
 [[files]]
 file = "config/remi/stack_groups/buckets.json"
@@ -169,6 +181,10 @@ file = "config/remi/stack_groups/vanilla_armor.json"
 hash = "7d9674dd2ee559f79d5eb7819375c5884b6a0b1a3c95b0109079a7ddddc16ee4"
 
 [[files]]
+file = "config/securitycraft-server.toml"
+hash = "ad64e7103140cdd8dc32cebcd939ba4a69682bd4982674d3f38c75cacff09137"
+
+[[files]]
 file = "config/silentgear-common.toml"
 hash = "3d29c198ea45de24f1c2581a6c504e32ba0a4d8afefc88dfcf6af16514395858"
 
@@ -179,6 +195,10 @@ hash = "e87eaca7efc09c4f3e4474ebf5c135ddce7226bb6e47dd5d0dec074aefcae73b"
 [[files]]
 file = "config/spark/config.json"
 hash = "230ef74f58b4ebfb809cc474e881be3462ede61d56a86437e935b4a3a1ac99f3"
+
+[[files]]
+file = "config/supplementaries-client.toml"
+hash = "749f139a5e6654b7ff13aea9bc4d13c61694b3bfdc9cf05e4acd872205f3536d"
 
 [[files]]
 file = "config/tectonic.json"
@@ -4022,7 +4042,7 @@ hash = "735599ec2db216a8fd145d32b565d990936fbb9bcc1aa10225cc065280f5611b"
 
 [[files]]
 file = "kubejs/config/removed_content.json"
-hash = "3d78ec4ee8e88de8c1885c27d820e3ab1f605f8025289c81bf5cc2018859ed3a"
+hash = "613103518e552af68dbfa5c8cb452c5e2febf0cc26fed1e330fed863509786ec"
 
 [[files]]
 file = "kubejs/config/vein_minerals.json"
@@ -5301,6 +5321,10 @@ file = "kubejs/data/immersiveengineering/structure/multiblocks/arcfurnace.nbt"
 hash = "8bc0bb19d7f9f3d77d725c555570cf3cd865ad3f15a9e2ddb68b4236fbc51b38"
 
 [[files]]
+file = "kubejs/data/immersivepetroleum/neoforge/biome_modifier/reservoir.json"
+hash = "e96c42aacf3d44cd8633d756fdd31bfdf0809b1681ab6227291e6b9726621ebc"
+
+[[files]]
 file = "kubejs/data/industrialization_overdrive/data_maps/block/pyrolyse_oven_tier.json"
 hash = "f128cfd96f433be2d80b72d1ae08c3b5a1a06f0470bdf453738fca51895843e8"
 
@@ -5323,6 +5347,10 @@ hash = "832d9feeb6ff41ceed2165400a8b772cdab37ffec70b591ca964afa238e53f71"
 [[files]]
 file = "kubejs/data/minecraft/tags/item/piglin_loved.json"
 hash = "b08e3187bd9c66a6dc600d0f3c34ce21fa5196d8d54425f4f28dd5876ce52016"
+
+[[files]]
+file = "kubejs/data/minecraft/worldgen/processor_list/empty.json"
+hash = "9c8478efe869845d08a0b60685b68c7a11e85b833169e6f1f2ccc35ef59067f0"
 
 [[files]]
 file = "kubejs/data/modern_industrialization/data_maps/fluid/fluid_fuels.json"
@@ -9618,6 +9646,11 @@ hash = "66a93f816beceddae4ed56e172ca1952b4eda2ec5d368e15faa950260a55ac11"
 metafile = true
 
 [[files]]
+file = "mods/choicetheorems-overhauled-village.pw.toml"
+hash = "f57e49c9f51ad7cc781f912f27c59a8d8cb165088c67ae832c87b40344d76445"
+metafile = true
+
+[[files]]
 file = "mods/chrono-dawn.pw.toml"
 hash = "a0297c5409025e36241324868cf1f7212dea6f8d7c09fd79a25350ad0102ae4b"
 metafile = true
@@ -9660,6 +9693,11 @@ metafile = true
 [[files]]
 file = "mods/corpse.pw.toml"
 hash = "40fc9e871f9d9b2d327ca708a4881b682ca5fa1b9cfea53e2f67478b64783609"
+metafile = true
+
+[[files]]
+file = "mods/country-roads.pw.toml"
+hash = "f4741b09aa3ec0ecd3293c706f492d071862ccafd90c5cde81a9dc0e76c412a2"
 metafile = true
 
 [[files]]
@@ -9745,11 +9783,6 @@ metafile = true
 [[files]]
 file = "mods/dimstorage.pw.toml"
 hash = "d45218518bb5839d85e9d07673df031847030c1d4b683a163e63d36263ca3591"
-metafile = true
-
-[[files]]
-file = "mods/dungeon-and-taverns.pw.toml"
-hash = "042ff6bd1253a58e93d7ee172a2d565b0c8dedb1b88d0cb5ff7d2c9e73a04141"
 metafile = true
 
 [[files]]
@@ -9883,6 +9916,16 @@ hash = "ad8209e472d463c9fcd19ca708fcd9c1a4a1bc69c9f0ca22efeacb414e9ab7a8"
 metafile = true
 
 [[files]]
+file = "mods/formations-nether.pw.toml"
+hash = "f127d44701d6a94e792d0168e3a899e9f50ae7fa40c0d8abc98a92d8fd5b9cf8"
+metafile = true
+
+[[files]]
+file = "mods/formations.pw.toml"
+hash = "4c74b4ee823da032d8cd4e2cf2e28e22c009a47b57bf4597a2221ede908a97d1"
+metafile = true
+
+[[files]]
 file = "mods/framedblocks.pw.toml"
 hash = "be4d309355c854d8b20aa36276f134270a5c4c1abe6cac955b41deabf83cecb3"
 metafile = true
@@ -9990,6 +10033,11 @@ metafile = true
 [[files]]
 file = "mods/immersive-petroleum.pw.toml"
 hash = "d5496dcb36c7417e52d568e060077d79e2dac2cb7686be9739941c841a644254"
+metafile = true
+
+[[files]]
+file = "mods/improved-village-placement.pw.toml"
+hash = "814aa044e2b8f4da4df78f9cfcff90f17db7570a7468ace97102e40410e3131a"
 metafile = true
 
 [[files]]
@@ -10358,11 +10406,6 @@ hash = "611f589f0874ce5db4a2241421ce4453f9efb5bedf57e3f24c039a16a0e604c5"
 metafile = true
 
 [[files]]
-file = "mods/realm-rpg-fallen-adventurers.pw.toml"
-hash = "3b34bbad74f1d3474391def2c776b83e0b2a1735a2cacf38260a30355b04c4b1"
-metafile = true
-
-[[files]]
 file = "mods/regions-unexplored.pw.toml"
 hash = "c0cbef163bb6f2183f6db52e30a6284679e37a517d8deeeb5b18a2fdd622750c"
 metafile = true
@@ -10618,6 +10661,11 @@ hash = "72a76e8337198b32ba0941ce4b5d03dc29b4080ac7708e226c74b3fc9cd88d8b"
 metafile = true
 
 [[files]]
+file = "mods/variants-and-ventures.pw.toml"
+hash = "8c1aa95604d127a21634ebf246ffa749e172f521250fadf8409844cf71e2acd8"
+metafile = true
+
+[[files]]
 file = "mods/village-spawn-point.pw.toml"
 hash = "546fbccc70b309b88535d2c3d4086ab8fcd2ada4d9f21c83066733b2106cd227"
 metafile = true
@@ -10640,16 +10688,6 @@ metafile = true
 [[files]]
 file = "mods/yet-another-industrialization.pw.toml"
 hash = "b57732b2595a1def6a5062d9a327d8bdcf5e7c22a72c56a8a83668f1560e48b4"
-metafile = true
-
-[[files]]
-file = "mods/yungs-api-neoforge.pw.toml"
-hash = "a7f7162205a99fed65c2191907c00ee6a5f8a8a87cfd661e8d3829ebe346306f"
-metafile = true
-
-[[files]]
-file = "mods/yungs-better-mineshafts-neoforge.pw.toml"
-hash = "1c259e63d4a4a1f2b05eb7e68c8007f92274d2a012e951efdd8958c08985d315"
 metafile = true
 
 [[files]]
