@@ -43,9 +43,6 @@ emi.json
 !config/nutritional-server.toml
 !config/pamhc2crops.toml
 !config/farmingforblockheads-common.toml
-!config/betterinventory-common.toml
-!config/betterinventory-startup.toml
-!config/betterinventory-client.toml
 !config/immersiveengineering-server.toml
 !config/geolosys-common.toml
 !config/ceramicbucket-server.toml

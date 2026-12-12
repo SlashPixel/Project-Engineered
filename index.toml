@@ -49,18 +49,6 @@ file = "config/almostunified/unification/mekanism.json"
 hash = "2ead22253586d8420db4c2a98c39f93ed89cee31efa835348f0145fc12cd873d"
 
 [[files]]
-file = "config/betterinventory-client.toml"
-hash = "73fdc337d58fbbf98b58d8a602f4db6a53a4fdec948ae3990b10c1ba9696e2f2"
-
-[[files]]
-file = "config/betterinventory-common.toml"
-hash = "f5e7e3d01fcbb325528fafdb10519b462005c14ff00708a900bdcb1efff044ca"
-
-[[files]]
-file = "config/betterinventory-startup.toml"
-hash = "58cb4839d58ae311ead96b4c2eeedeec17573ef882a80164fdef70c9c61e34cc"
-
-[[files]]
 file = "config/ceramicbucket-server.toml"
 hash = "61ae9c5cbc3d29f811684d86ad19237886d0a695b97b30cc6081b67c64c112dd"
 
@@ -199,10 +187,6 @@ hash = "4b64d296b2caf287fe03067eb7a17fec10ba08aa1f17a6563bfba17012e3adce"
 [[files]]
 file = "kubejs/assets/actuallyadditions/lang/en_us.json"
 hash = "8c85d08a2a3fc698bf0069749d87c8fb881b577b7ac9b615f6f2c9fce0e4cb0f"
-
-[[files]]
-file = "kubejs/assets/betterinventory/lang/en_us.json"
-hash = "4f40fc5f2d5f23b2e27aa2985b5813ab80338b0bd8706dcf76c391dbff65963d"
 
 [[files]]
 file = "kubejs/assets/custommachinery/models/machine/clay_kiln.json"
@@ -9418,7 +9402,7 @@ hash = "af1371adb55e7874912c3fc639d25548093111b27d8ebaa52e4736643e30e7c8"
 
 [[files]]
 file = "kubejs/server_scripts/world/loot.js"
-hash = "417566848fddea202d118b0738a898601281c1e25f9532c9f649f36f9409999e"
+hash = "a605a1f771cbe6a1ef38b4c44dacd2f5fe5e721812e2fdfef222e3797775d756"
 
 [[files]]
 file = "kubejs/server_scripts/world/veins.js"
@@ -9604,11 +9588,6 @@ hash = "9009bd5cdcdbc6bc47a7fbb203844d9a551accdd796877bdba5233ac14bbd513"
 metafile = true
 
 [[files]]
-file = "mods/better-inventory-and-backpacks.pw.toml"
-hash = "1666dda74f449fbbd1651cbc995ed24fbb0e258298a22d2583c7ad2620e8aa01"
-metafile = true
-
-[[files]]
 file = "mods/bookshelf.pw.toml"
 hash = "cf914684c4151076b726116a66f7bc81a6116655551bcce70a9e64e34e5aa308"
 metafile = true
@@ -9681,6 +9660,11 @@ metafile = true
 [[files]]
 file = "mods/corpse.pw.toml"
 hash = "40fc9e871f9d9b2d327ca708a4881b682ca5fa1b9cfea53e2f67478b64783609"
+metafile = true
+
+[[files]]
+file = "mods/crafting-on-a-stick.pw.toml"
+hash = "9e1fd510d8a87878dd151638ca19474493c814e3576ad3900006b265c28a02df"
 metafile = true
 
 [[files]]
@@ -10599,8 +10583,18 @@ hash = "59dba91bb98d9ec0b16dfd33cb975635a5b33a3c816b6c6a8f56d0416396b5e1"
 metafile = true
 
 [[files]]
+file = "mods/tool-belt.pw.toml"
+hash = "6e858314972147e4748f68e5ad8feb7039bfd8a885b952f9c3bf8d3a845e8dc9"
+metafile = true
+
+[[files]]
 file = "mods/transfer-labels.pw.toml"
 hash = "232a1ad346e632a9455647eb12961c3bea90883e43fd1f18e7bbf36f9b3c4b3d"
+metafile = true
+
+[[files]]
+file = "mods/trashslot.pw.toml"
+hash = "b1908d3251d722ec5c18f2483b8c56743d7cae91f644caa6d82e1b3b5b64f604"
 metafile = true
 
 [[files]]

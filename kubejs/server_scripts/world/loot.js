@@ -85,7 +85,6 @@ ServerEvents.generateData('after_mods', event => {
 LootJS.modifiers(event => {
   event.removeGlobalModifiers(/^artifacts:.*/);
   event.addTableModifier(/.*/).removeLoot('@artifacts');
-  event.addTableModifier(/.*/).removeLoot([1, 2, 3, 4, 5].map(n => `betterinventory:backpack_${n}`));
 });
 
 EntityEvents.drops('illagerinvasion:marauder', event => {
