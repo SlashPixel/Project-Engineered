@@ -72,5 +72,10 @@
   "block.kubejs.decor_blast_furnace_lit": "Decorative Blast Furnace",
   "condition.kubejs.not_steam_blast_furnace": "Cannot be processed in the Steam Blast Furnace",
   "condition.kubejs.only_steam_quarry": "Only processed in the Steam Quarry",
-  "condition.kubejs.not_steam_quarry": "Cannot be processed in the Steam Quarry"
+  "condition.kubejs.not_steam_quarry": "Cannot be processed in the Steam Quarry",
+  "item.kubejs.raw_rubber_dust": "Raw Rubber Dust",
+  "item.kubejs.rubber": "Rubber",
+  "fluid_type.kubejs.citrus_juice": "Citrus Juice",
+  "item.kubejs.citrus_juice_bucket": "Citrus Juice Bucket",
+  "item.kubejs.lemonade": "Lemonade"
 }

@@ -1,0 +1,43 @@
+{
+  "type": "emi:world_interaction",
+  "left": [
+    {
+      "type": "item",
+      "id": "immersiveengineering:sheetmetal_iron",
+      "amount": 9
+    },
+    {
+      "type": "item",
+      "id": "immersiveengineering:steel_scaffolding_standard",
+      "amount": 6
+    },
+    {
+      "type": "item",
+      "id": "immersiveengineering:slab_sheetmetal_iron",
+      "amount": 6
+    },
+    {
+      "type": "item",
+      "id": "immersiveengineering:rs_engineering",
+      "amount": 2
+    },
+    {
+      "type": "item",
+      "id": "immersiveengineering:light_engineering",
+      "amount": 2
+    },
+    {
+      "type": "item",
+      "id": "immersiveengineering:conveyor_basic",
+      "amount": 2
+    }
+  ],
+  "right": {
+    "type": "item",
+    "id": "immersiveengineering:hammer"
+  },
+  "output": {
+    "type": "item",
+    "id": "immersiveengineering:assembler"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "emi:world_interaction",
+  "left": [
+    {
+      "type": "item",
+      "id": "immersiveengineering:steel_scaffolding_standard",
+      "amount": 20
+    },
+    {
+      "type": "item",
+      "id": "immersiveengineering:storage_steel",
+      "amount": 9
+    }
+  ],
+  "right": {
+    "type": "item",
+    "id": "immersiveengineering:hammer"
+  },
+  "output": {
+    "type": "item",
+    "id": "immersiveengineering:bucket_wheel"
+  }
+}

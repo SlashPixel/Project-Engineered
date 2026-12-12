@@ -1,0 +1,23 @@
+{
+  "type": "emi:world_interaction",
+  "left": [
+    {
+      "type": "item",
+      "id": "immersiveengineering:steel_catwalk",
+      "amount": 24
+    },
+    {
+      "type": "item",
+      "id": "immersiveengineering:steel_fence",
+      "amount": 4
+    }
+  ],
+  "right": {
+    "type": "item",
+    "id": "immersiveengineering:hammer"
+  },
+  "output": {
+    "type": "item",
+    "id": "immersiveengineering:shelf"
+  }
+}

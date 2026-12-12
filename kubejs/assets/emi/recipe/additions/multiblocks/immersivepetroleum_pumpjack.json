@@ -1,0 +1,53 @@
+{
+  "type": "emi:world_interaction",
+  "left": [
+    {
+      "type": "item",
+      "id": "immersiveengineering:steel_scaffolding_standard",
+      "amount": 11
+    },
+    {
+      "type": "item",
+      "id": "immersiveengineering:treated_fence",
+      "amount": 6
+    },
+    {
+      "type": "item",
+      "id": "immersiveengineering:sheetmetal_steel",
+      "amount": 4
+    },
+    {
+      "type": "item",
+      "id": "immersiveengineering:fluid_pipe",
+      "amount": 4
+    },
+    {
+      "type": "item",
+      "id": "immersiveengineering:light_engineering",
+      "amount": 2
+    },
+    {
+      "type": "item",
+      "id": "immersiveengineering:heavy_engineering",
+      "amount": 2
+    },
+    {
+      "type": "item",
+      "id": "immersiveengineering:storage_steel",
+      "amount": 2
+    },
+    {
+      "type": "item",
+      "id": "immersiveengineering:rs_engineering",
+      "amount": 1
+    }
+  ],
+  "right": {
+    "type": "item",
+    "id": "immersiveengineering:hammer"
+  },
+  "output": {
+    "type": "item",
+    "id": "immersivepetroleum:pumpjack"
+  }
+}

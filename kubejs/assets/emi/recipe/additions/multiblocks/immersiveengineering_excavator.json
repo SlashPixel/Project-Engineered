@@ -1,0 +1,48 @@
+{
+  "type": "emi:world_interaction",
+  "left": [
+    {
+      "type": "item",
+      "id": "immersiveengineering:steel_scaffolding_standard",
+      "amount": 26
+    },
+    {
+      "type": "item",
+      "id": "immersiveengineering:sheetmetal_steel",
+      "amount": 16
+    },
+    {
+      "type": "item",
+      "id": "immersiveengineering:storage_steel",
+      "amount": 9
+    },
+    {
+      "type": "item",
+      "id": "immersiveengineering:light_engineering",
+      "amount": 9
+    },
+    {
+      "type": "item",
+      "id": "immersiveengineering:heavy_engineering",
+      "amount": 4
+    },
+    {
+      "type": "item",
+      "id": "immersiveengineering:radiator",
+      "amount": 3
+    },
+    {
+      "type": "item",
+      "id": "immersiveengineering:rs_engineering",
+      "amount": 1
+    }
+  ],
+  "right": {
+    "type": "item",
+    "id": "immersiveengineering:hammer"
+  },
+  "output": {
+    "type": "item",
+    "id": "immersiveengineering:excavator"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "items": [
+    "immersiveengineering:alloy_smelter",
+    "immersiveengineering:metal_press",
+    "immersiveengineering:crusher",
+    "immersiveengineering:sawmill",
+    "immersiveengineering:tank",
+    "immersiveengineering:silo",
+    "immersiveengineering:assembler",
+    "immersiveengineering:auto_workbench",
+    "immersiveengineering:bottling_machine",
+    "immersiveengineering:squeezer",
+    "immersiveengineering:fermenter",
+    "immersiveengineering:refinery",
+    "immersiveengineering:diesel_generator",
+    "immersiveengineering:excavator",
+    "immersiveengineering:bucket_wheel",
+    "immersiveengineering:arc_furnace",
+    "immersiveengineering:lightning_rod",
+    "immersiveengineering:mixer",
+    "immersiveengineering:radio_tower",
+    "immersiveengineering:shelf",
+    "immersiveengineering:chunk_loader",
+    "immersivepetroleum:coker_unit",
+    "immersivepetroleum:derrick",
+    "immersivepetroleum:distillation_tower",
+    "immersivepetroleum:hydrotreater",
+    "immersivepetroleum:oiltank",
+    "immersivepetroleum:pumpjack"
+  ]
+}

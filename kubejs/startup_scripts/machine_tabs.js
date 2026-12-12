@@ -1,5 +1,7 @@
 const MACHINE_ENTRIES = JSON.parse(JsonIO.toString(JsonIO.read('kubejs/config/machine_tooltips.json')));
 
+const MULTIBLOCKS = JSON.parse(JsonIO.toString(JsonIO.read('kubejs/config/multiblocks.json'))).items;
+
 const MACHINE_TABS = [
   { id: 'machines', icon: 'modern_industrialization:large_steam_boiler', includes: () => true },
   { id: 'generators', icon: 'mekanismgenerators:solar_generator', includes: spec => spec.tab == 'generators' },
@@ -16,4 +18,8 @@ StartupEvents.registry('creative_mode_tab', event => {
         .icon(() => tab.icon)
         .content(() => ids);
   });
+  event
+    .create('multiblocks')
+    .icon(() => 'immersiveengineering:diesel_generator')
+    .content(() => MULTIBLOCKS);
 });

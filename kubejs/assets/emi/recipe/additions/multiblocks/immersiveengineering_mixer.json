@@ -1,0 +1,43 @@
+{
+  "type": "emi:world_interaction",
+  "left": [
+    {
+      "type": "item",
+      "id": "immersiveengineering:steel_scaffolding_standard",
+      "amount": 5
+    },
+    {
+      "type": "item",
+      "id": "immersiveengineering:light_engineering",
+      "amount": 4
+    },
+    {
+      "type": "item",
+      "id": "immersiveengineering:sheetmetal_iron",
+      "amount": 4
+    },
+    {
+      "type": "item",
+      "id": "immersiveengineering:fluid_pipe",
+      "amount": 3
+    },
+    {
+      "type": "item",
+      "id": "immersiveengineering:rs_engineering",
+      "amount": 1
+    },
+    {
+      "type": "item",
+      "id": "immersiveengineering:steel_fence",
+      "amount": 1
+    }
+  ],
+  "right": {
+    "type": "item",
+    "id": "immersiveengineering:hammer"
+  },
+  "output": {
+    "type": "item",
+    "id": "immersiveengineering:mixer"
+  }
+}
