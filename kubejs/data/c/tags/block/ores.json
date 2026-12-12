@@ -12,6 +12,8 @@
     "#c:ores/magnetite",
     "#c:ores/pentlandite",
     "#c:ores/pyrite",
-    "#c:ores/realgar"
+    "#c:ores/realgar",
+    "#c:ores/magnesite",
+    "#c:ores/mica"
   ]
 }

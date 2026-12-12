@@ -8,6 +8,8 @@
     "modern_industrialization:graphite_ore",
     "modern_industrialization:magnetite_ore",
     "modern_industrialization:pentlandite_ore",
-    "modern_industrialization:pyrite_ore"
+    "modern_industrialization:pyrite_ore",
+    "modern_industrialization:magnesite_ore",
+    "modern_industrialization:mica_ore"
   ]
 }

@@ -149,6 +149,7 @@ const MI_MACHINES = [
   'packer',
   'polarizer',
   'primitive_coke_oven',
+  'squeezer',
   'unpacker',
   'vacuum_freezer',
   'wiremill'
@@ -271,6 +272,18 @@ const hp = {
         ingredient: ingredient(o.in),
         result: stack(o.out),
         time: o.time
+      },
+      o
+    ),
+  pressing: (id, o) =>
+    addRecipe(
+      id,
+      {
+        type: 'horsepowered:pressing',
+        ingredient: ingredient(o.in),
+        inputCount: o.inputCount,
+        result: o.out ? stack(o.out) : undefined,
+        fluidResult: o.fluidOut ? { id: o.fluidOut[0], amount: o.fluidOut[1] } : undefined
       },
       o
     ),

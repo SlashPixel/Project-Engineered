@@ -19,11 +19,12 @@ ServerEvents.generateData('after_mods', event => {
   const links = {};
   Object.keys(VEIN_DEFINITIONS).forEach(name => {
     const vein = VEIN_DEFINITIONS[name];
-    const key = vein.ores
-      .slice(0, 2)
-      .map(ore => VEIN_KINDS[ore[0]].block)
-      .join('+');
-    links[key] = `projectengineered:mineral/${name}`;
+    vein.ores
+      .filter((ore, index) => index > 0 && ore[1] === vein.ores[1][1])
+      .forEach(second => {
+        const key = `${VEIN_KINDS[vein.ores[0][0]].block}+${VEIN_KINDS[second[0]].block}`;
+        links[key] = `projectengineered:mineral/${name}`;
+      });
 
     event.json(`projectengineered:deposits/${name}`, veinDeposit(name));
     if (vein.biomes) event.json(`projectengineered:tags/worldgen/biome/vein/${name}`, { values: vein.biomes });

@@ -8,6 +8,8 @@
     { "id": "barite", "name": "Barite", "color": "#E8E2D4", "ores": { "netherrack": "quartz" } },
     { "id": "cobaltite", "name": "Cobaltite", "color": "#C9C3C6", "ores": { "netherrack": "nether_gold" } },
     { "id": "realgar", "name": "Realgar", "color": "#D6452B", "ores": { "netherrack": "quartz" } },
+    { "id": "mica", "name": "Mica", "color": "#B9A878", "ores": { "stone": "iron", "deepslate": "iron" } },
+    { "id": "magnesite", "name": "Magnesite", "color": "#E3DDD0", "ores": { "stone": "quartz", "deepslate": "quartz" } },
     { "id": "hematite", "name": "Hematite", "color": "#8E3B32" },
     { "id": "limonite", "name": "Limonite", "color": "#B5822F" },
     { "id": "malachite", "name": "Malachite", "color": "#2F9E6E" },

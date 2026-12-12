@@ -54,6 +54,20 @@ const GENERATED = [
     shadow: [130, 58, 56],
     mid: [190, 104, 96],
     highlight: [230, 156, 146]
+  },
+  {
+    id: 'raw_rubber_dust',
+    source: 'minecraft:item/gunpowder',
+    shadow: [96, 76, 44],
+    mid: [156, 130, 80],
+    highlight: [204, 180, 122]
+  },
+  {
+    id: 'rubber',
+    source: 'industrialforegoing:item/rubber',
+    shadow: [12, 12, 14],
+    mid: [32, 32, 36],
+    highlight: [68, 68, 74]
   }
 ];
 

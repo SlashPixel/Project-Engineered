@@ -157,6 +157,21 @@ const VEIN_KINDS = {
     block: 'modern_industrialization:netherrack_cobaltite_ore',
     drop: 'modern_industrialization:raw_cobaltite'
   },
+  mica: {
+    block: 'modern_industrialization:mica_ore',
+    deepslate: 'modern_industrialization:deepslate_mica_ore',
+    drop: 'modern_industrialization:raw_mica'
+  },
+  magnesite: {
+    block: 'modern_industrialization:magnesite_ore',
+    deepslate: 'modern_industrialization:deepslate_magnesite_ore',
+    drop: 'modern_industrialization:raw_magnesite'
+  },
+  silver: {
+    block: 'ftbmaterials:silver_stone_ore',
+    deepslate: 'ftbmaterials:silver_deepslate_ore',
+    drop: 'ftbmaterials:silver_raw_ore'
+  },
   tungsten: {
     block: 'ftbmaterials:tungsten_stone_ore',
     deepslate: 'ftbmaterials:tungsten_deepslate_ore',
@@ -171,7 +186,6 @@ const VEIN_DEFINITIONS = {
     radius: 40,
     depth: 4,
     weight: 40,
-    biomes: ['#minecraft:is_forest', '#c:is_swamp', '#c:is_plains'],
     sample: 'geolosys:lignite_ore_sample',
     ores: [
       ['lignite', 0.5],
@@ -185,7 +199,6 @@ const VEIN_DEFINITIONS = {
     radius: 40,
     depth: 4,
     weight: 20,
-    biomeTag: 'minecraft:is_mountain',
     sample: 'geolosys:anthracite_coal_ore_sample',
     ores: [
       ['vanilla_coal', 0.6875],
@@ -211,13 +224,12 @@ const VEIN_DEFINITIONS = {
     y: [0, 60],
     size: 128,
     weight: 20,
-    biomeTag: 'minecraft:is_mountain',
     sample: 'geolosys:malachite_ore_sample',
     ores: [
-      ['malachite', 0.5],
-      ['chalcopyrite', 0.25],
-      ['azurite', 0.1875],
-      ['gold', 0.0625]
+      ['chalcopyrite', 0.5],
+      ['pyrite', 0.25],
+      ['quartz', 0.19],
+      ['gold', 0.06]
     ]
   },
   iron: {
@@ -233,26 +245,11 @@ const VEIN_DEFINITIONS = {
       ['quartz', 0.0625]
     ]
   },
-  aluminum: {
-    type: 'dense',
-    y: [50, 100],
-    size: 128,
-    weight: 20,
-    biomes: ['#minecraft:is_jungle', '#minecraft:is_savanna', '#c:is_swamp'],
-    sample: 'geolosys:bauxite_ore_sample',
-    ores: [
-      ['bauxite', 0.5],
-      ['limonite', 0.25],
-      ['hematite', 0.1875],
-      ['vanilla_gold', 0.0625]
-    ]
-  },
   tin: {
     type: 'dense',
     y: [30, 90],
     size: 128,
     weight: 20,
-    biomeTag: 'minecraft:is_mountain',
     sample: 'geolosys:cassiterite_ore_sample',
     ores: [
       ['cassiterite', 0.5],
@@ -270,8 +267,9 @@ const VEIN_DEFINITIONS = {
     ores: [
       ['galena', 0.5],
       ['sphalerite', 0.25],
-      ['fluorite', 0.1875],
-      ['quartz', 0.0625]
+      ['silver', 0.12],
+      ['fluorite', 0.07],
+      ['quartz', 0.06]
     ]
   },
   nickel: {
@@ -287,26 +285,11 @@ const VEIN_DEFINITIONS = {
       ['platinum', 0.0625]
     ]
   },
-  platinum: {
-    type: 'layer',
-    y: [-64, -30],
-    radius: 24,
-    depth: 2,
-    weight: 3,
-    sample: 'geolosys:platinum_ore_sample',
-    ores: [
-      ['platinum', 0.5],
-      ['magnetite', 0.25],
-      ['pentlandite', 0.1875],
-      ['gold', 0.0625]
-    ]
-  },
   gold: {
     type: 'dense',
     y: [10, 60],
     size: 128,
     weight: 20,
-    biomes: ['#minecraft:is_badlands', '#minecraft:is_hill'],
     sample: 'geolosys:gold_ore_sample',
     ores: [
       ['gold', 0.5],
@@ -331,13 +314,12 @@ const VEIN_DEFINITIONS = {
     y: [-30, 40],
     baseRadius: 4,
     weight: 20,
-    biomeTag: 'minecraft:is_mountain',
     sample: 'geolosys:beryl_ore_sample',
     ores: [
-      ['beryl', 0.5],
+      ['mica', 0.4],
+      ['beryl', 0.25],
       ['quartz', 0.25],
-      ['apatite', 0.1875],
-      ['cassiterite', 0.0625]
+      ['apatite', 0.1]
     ]
   },
   lapis: {
@@ -345,13 +327,12 @@ const VEIN_DEFINITIONS = {
     y: [-40, 30],
     size: 128,
     weight: 8,
-    biomeTag: 'minecraft:is_mountain',
     sample: 'geolosys:lapis_ore_sample',
     ores: [
       ['lapis', 0.5],
       ['ruby', 0.25],
-      ['sapphire', 0.1875],
-      ['apatite', 0.0625]
+      ['sapphire', 0.19],
+      ['pyrite', 0.06]
     ]
   },
   salt: {
@@ -360,11 +341,11 @@ const VEIN_DEFINITIONS = {
     radius: 40,
     depth: 4,
     weight: 40,
-    biomes: ['#c:is_desert', '#minecraft:is_badlands', '#minecraft:is_beach'],
     sample: 'projectengineered:salt_ore_sample',
     ores: [
-      ['salt', 0.6875],
-      ['niter', 0.3125]
+      ['salt', 0.5],
+      ['niter', 0.3],
+      ['magnesite', 0.2]
     ]
   },
   apatite: {
@@ -373,7 +354,6 @@ const VEIN_DEFINITIONS = {
     radius: 40,
     depth: 4,
     weight: 20,
-    biomes: ['#c:is_plains', '#minecraft:is_ocean'],
     sample: 'projectengineered:apatite_ore_sample',
     ores: [
       ['apatite', 0.6875],
@@ -386,7 +366,6 @@ const VEIN_DEFINITIONS = {
     y: [-30, 40],
     size: 128,
     weight: 8,
-    biomes: ['#c:is_desert', '#minecraft:is_badlands'],
     sample: 'geolosys:autunite_ore_sample',
     ores: [
       ['autunite', 0.5],
@@ -414,7 +393,6 @@ const VEIN_DEFINITIONS = {
     size: 128,
     weight: 40,
     nether: true,
-    biomes: ['minecraft:basalt_deltas', 'minecraft:soul_sand_valley'],
     sample: 'projectengineered:sulfur_ore_sample',
     ores: [
       ['sulfur_nether', 0.5],
@@ -471,7 +449,6 @@ const VEIN_DEFINITIONS = {
     size: 128,
     weight: 20,
     nether: true,
-    biomes: ['minecraft:crimson_forest', 'minecraft:warped_forest'],
     sample: 'projectengineered:pyrite_ore_sample',
     ores: [
       ['nether_pyrite', 0.5],
@@ -492,19 +469,6 @@ const VEIN_DEFINITIONS = {
       ['nether_quartz', 0.25],
       ['nether_pyrite', 0.1875],
       ['cobaltite', 0.0625]
-    ]
-  },
-  tungsten: {
-    type: 'dense',
-    y: [-16, 48],
-    size: 96,
-    weight: 8,
-    biomeTag: 'minecraft:is_mountain',
-    sample: 'projectengineered:wolframite_ore_sample',
-    ores: [
-      ['tungsten', 0.5],
-      ['cassiterite', 0.3125],
-      ['quartz', 0.1875]
     ]
   }
 };

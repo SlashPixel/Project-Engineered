@@ -5,6 +5,8 @@
     "modern_industrialization:deepslate_graphite_ore",
     "modern_industrialization:deepslate_magnetite_ore",
     "modern_industrialization:deepslate_pentlandite_ore",
-    "modern_industrialization:deepslate_pyrite_ore"
+    "modern_industrialization:deepslate_pyrite_ore",
+    "modern_industrialization:deepslate_magnesite_ore",
+    "modern_industrialization:deepslate_mica_ore"
   ]
 }

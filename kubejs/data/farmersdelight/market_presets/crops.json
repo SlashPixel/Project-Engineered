@@ -1,0 +1,7 @@
+{
+  "enabled": true,
+  "payment": {
+    "ingredient": { "item": "minecraft:emerald" },
+    "count": 1
+  }
+}

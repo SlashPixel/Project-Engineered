@@ -1,9 +1,10 @@
 const MI_CABLE_TIERS = [
-  { id: 't_iv', short: 'T-IV', long: 'Tier IV', eu: 65536, color: 0x2aa198 },
-  { id: 't_v', short: 'T-V', long: 'Tier V', eu: 524288, color: 0x3c78d8 },
-  { id: 't_vi', short: 'T-VI', long: 'Tier VI', eu: 4194304, color: 0x8e5bd0 },
-  { id: 't_vii', short: 'T-VII', long: 'Tier VII', eu: 33554432, color: 0xd05ba8 },
-  { id: 't_viii', short: 'T-VIII', long: 'Tier VIII', eu: 1024000000, color: 0xe8913a }
+  { id: 't_iv', short: 'T-IV', long: 'Tier IV', eu: 131072, color: 0x2aa198 },
+  { id: 't_v', short: 'T-V', long: 'Tier V', eu: 1048576, color: 0x3c78d8 },
+  { id: 't_vi', short: 'T-VI', long: 'Tier VI', eu: 8388608, color: 0x8e5bd0 },
+  { id: 't_vii', short: 'T-VII', long: 'Tier VII', eu: 67108864, color: 0xd05ba8 },
+  { id: 't_viii', short: 'T-VIII', long: 'Tier VIII', eu: 536870912, color: 0xe8913a },
+  { id: 't_ix', short: 'T-IX', long: 'Tier IX', eu: 4294967296, color: 0xd8413a }
 ];
 
 MIRegistrationEvents.registerCableTiers(event => {
