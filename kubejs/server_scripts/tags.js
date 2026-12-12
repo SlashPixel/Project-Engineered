@@ -310,4 +310,5 @@ ServerEvents.tags('block', event => {
     'regions_unexplored:steppe_tall_grass',
     'regions_unexplored:steppe_shrub'
   ]);
+  event.removeAll('sfm:anvil_disenchanting');
 });

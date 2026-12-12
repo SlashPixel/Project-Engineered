@@ -15,7 +15,10 @@ ServerEvents.recipes(event => {
     if (Array.isArray(value)) return value.map(entry => swap(entry, fluidFieldsOnly, inFluidField));
     if (value !== null && typeof value == 'object') {
       return Object.keys(value).reduce((acc, key) => {
-        acc[key] = key.indexOf('chemical') >= 0 ? value[key] : swap(value[key], fluidFieldsOnly, inFluidField || key.indexOf('fluid') >= 0);
+        acc[key] =
+          key.indexOf('chemical') >= 0
+            ? value[key]
+            : swap(value[key], fluidFieldsOnly, inFluidField || key.indexOf('fluid') >= 0);
         return acc;
       }, {});
     }
@@ -27,7 +30,11 @@ ServerEvents.recipes(event => {
     const original = JsonIO.toString(recipe.originalJson);
     if (!Object.keys(replacements).some(id => original.indexOf('"' + id + '"') >= 0)) return;
     const parsed = JSON.parse(original);
-    const json = swap(parsed, String(parsed.type).startsWith('mekanism') && parsed.type != 'mekanism:evaporating', false);
+    const json = swap(
+      parsed,
+      String(parsed.type).startsWith('mekanism') && parsed.type != 'mekanism:evaporating',
+      false
+    );
     if (JSON.stringify(json) == JSON.stringify(parsed)) return;
     rewrites.push({ id: String(recipe.getId()), json: json });
   });
