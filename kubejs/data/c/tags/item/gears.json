@@ -1,0 +1,29 @@
+{
+  "replace": false,
+  "values": [
+    "#c:gears/chromium",
+    "#c:gears/diamond",
+    "#c:gears/electrum",
+    "#c:gears/iridium",
+    "#c:gears/lead",
+    "#c:gears/nickel",
+    "#c:gears/platinum",
+    "#c:gears/plutonium",
+    "#c:gears/quartz",
+    "#c:gears/silicon",
+    "#c:gears/silver",
+    "#c:gears/tungsten",
+    "#c:gears/uranium",
+    "#c:gears/brass",
+    "#c:gears/constantan",
+    "#c:gears/graphite",
+    "#c:gears/lumium",
+    "#c:gears/netherite",
+    "#c:gears/obsidian",
+    "#c:gears/osmium",
+    "#c:gears/refined_glowstone",
+    "#c:gears/titanium_aluminide",
+    "#c:gears/titanium_iridium",
+    "#c:gears/zinc"
+  ]
+}

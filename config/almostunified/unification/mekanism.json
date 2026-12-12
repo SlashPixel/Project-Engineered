@@ -1,8 +1,7 @@
 {
   "mod_priorities": [
     "mekanism",
-    "ae2",
-    "ftbmaterials"
+    "ae2"
   ],
   "priority_overrides": {
     "c:dusts/ender_pearl": "ae2"
@@ -10,16 +9,6 @@
   "stone_variants": [],
   "tags": [
     "c:crystals/{material}",
-    "c:ingots/refined_obsidian",
-    "c:nuggets/refined_obsidian",
-    "c:dusts/refined_obsidian",
-    "c:storage_blocks/refined_obsidian",
-    "c:ingots/refined_glowstone",
-    "c:nuggets/refined_glowstone",
-    "c:dusts/refined_glowstone",
-    "c:storage_blocks/refined_glowstone",
-    "c:dusts/charcoal",
-    "c:storage_blocks/charcoal",
     "c:dusts/wood",
     "c:dusts/ender_pearl"
   ],

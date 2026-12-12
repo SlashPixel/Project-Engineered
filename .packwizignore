@@ -63,6 +63,7 @@ config/spark/tmp-client/**
 config/spark/activity.json
 
 !kubejs/config/web_server.json
+!kubejs/config/mi_materials.json
 patchouli_data.json
 kubejs/package.json
 kubejs/*_scripts/jsconfig.json

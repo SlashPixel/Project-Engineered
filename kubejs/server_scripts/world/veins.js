@@ -57,8 +57,11 @@ const VEIN_ORE_DROPS = {
     'geolosys:deepslate_coal_ore'
   ],
   'modern_industrialization:lignite_coal': ['geolosys:lignite_ore', 'geolosys:deepslate_lignite_ore'],
-  'modern_industrialization:raw_stibnite': ['ftbmaterials:antimony_nether_ore'],
-  'modern_industrialization:raw_tungsten': ['ftbmaterials:tungsten_deepslate_ore', 'ftbmaterials:tungsten_stone_ore'],
+  'modern_industrialization:raw_stibnite': ['modern_industrialization:netherrack_antimony_ore'],
+  'modern_industrialization:raw_tungsten': [
+    'modern_industrialization:deepslate_tungsten_ore',
+    'modern_industrialization:tungsten_ore'
+  ],
   'modern_industrialization:raw_ancient_debris': ['geolosys:ancient_debris_ore'],
   'modern_industrialization:raw_autunite': ['geolosys:autunite_ore', 'geolosys:deepslate_autunite_ore'],
   'modern_industrialization:raw_azurite': ['geolosys:azurite_ore', 'geolosys:deepslate_azurite_ore'],
@@ -69,7 +72,7 @@ const VEIN_ORE_DROPS = {
   'modern_industrialization:raw_hematite': ['geolosys:deepslate_hematite_ore', 'geolosys:hematite_ore'],
   'modern_industrialization:raw_limonite': ['geolosys:deepslate_limonite_ore', 'geolosys:limonite_ore'],
   'modern_industrialization:raw_malachite': ['geolosys:deepslate_malachite_ore', 'geolosys:malachite_ore'],
-  'ftbmaterials:platinum_raw_ore': ['geolosys:deepslate_platinum_ore', 'geolosys:platinum_ore'],
+  'modern_industrialization:raw_platinum': ['geolosys:deepslate_platinum_ore', 'geolosys:platinum_ore'],
   'modern_industrialization:raw_sphalerite': ['geolosys:deepslate_sphalerite_ore', 'geolosys:sphalerite_ore'],
   'modern_industrialization:raw_teallite': ['geolosys:deepslate_teallite_ore', 'geolosys:teallite_ore'],
   'modern_industrialization:raw_nether_gold': ['geolosys:nether_gold_ore'],
@@ -79,7 +82,7 @@ const VEIN_ORE_DROPS = {
     'modern_industrialization:deepslate_chalcopyrite_ore'
   ],
   'modern_industrialization:raw_cobaltite': ['modern_industrialization:netherrack_cobaltite_ore'],
-  'ftbmaterials:graphite_dust': [
+  'modern_industrialization:graphite_dust': [
     'modern_industrialization:deepslate_graphite_ore',
     'modern_industrialization:graphite_ore'
   ],
@@ -113,16 +116,16 @@ const VEIN_SAMPLE_DROPS = {
   'modern_industrialization:raw_limonite': ['geolosys:limonite_ore_sample'],
   'modern_industrialization:raw_malachite': ['geolosys:malachite_ore_sample'],
   'modern_industrialization:raw_nether_gold': ['geolosys:nether_gold_ore_sample'],
-  'ftbmaterials:platinum_raw_ore': ['geolosys:platinum_ore_sample'],
+  'modern_industrialization:raw_platinum': ['geolosys:platinum_ore_sample'],
   'modern_industrialization:raw_sphalerite': ['geolosys:sphalerite_ore_sample'],
   'modern_industrialization:raw_teallite': ['geolosys:teallite_ore_sample'],
-  'ftbmaterials:apatite_gem': ['projectengineered:apatite_ore_sample'],
+  'modern_industrialization:raw_apatite': ['projectengineered:apatite_ore_sample'],
   'modern_industrialization:raw_barite': ['projectengineered:barite_ore_sample'],
   'modern_industrialization:raw_pentlandite': ['projectengineered:pentlandite_ore_sample'],
   'modern_industrialization:raw_pyrite': ['projectengineered:pyrite_ore_sample'],
   'modern_industrialization:salt_dust': ['projectengineered:salt_ore_sample'],
   'modern_industrialization:raw_stibnite': ['projectengineered:stibnite_ore_sample'],
-  'ftbmaterials:sulfur_gem': ['projectengineered:sulfur_ore_sample'],
+  'modern_industrialization:sulfur_dust': ['projectengineered:sulfur_ore_sample'],
   'modern_industrialization:raw_tungsten': ['projectengineered:wolframite_ore_sample']
 };
 

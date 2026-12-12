@@ -1,20 +1,8 @@
 {
-  "mod_priorities": ["minecraft", "kubejs", "modern_industrialization", "ftbmaterials"],
+  "mod_priorities": ["minecraft", "kubejs", "modern_industrialization"],
   "priority_overrides": {
-    "c:dusts/fluorite": "mekanism",
-    "c:dusts/lithium": "nuclearcraftneohaul",
     "c:gems/fluorite": "mekanism",
-    "c:ores/fluorite": "mekanism",
-    "c:storage_blocks/fluorite": "mekanism",
-    "c:gems/silicon": "nuclearcraftneohaul",
-    "c:ores/iridium": "ftbmaterials",
-    "c:ores/platinum": "ftbmaterials",
-    "c:ores/quartz": "ftbmaterials",
-    "c:ores/titanium": "ftbmaterials",
-    "c:raw_materials/iridium": "ftbmaterials",
-    "c:raw_materials/platinum": "ftbmaterials",
-    "c:raw_materials/silver": "ftbmaterials",
-    "c:raw_materials/titanium": "ftbmaterials"
+    "c:gems/silicon": "nuclearcraftneohaul"
   },
   "stone_variants": [
     "stone",
@@ -26,6 +14,7 @@
     "end_stone"
   ],
   "tags": [
+    "c:blades/{material}",
     "c:dusts/{material}",
     "c:gears/{material}",
     "c:gems/{material}",
@@ -57,8 +46,6 @@
     "modern_industrialization:raw_stibnite",
     "modern_industrialization:raw_nether_gold",
     "modern_industrialization:raw_ancient_debris",
-    "ftbmaterials:tungsten_deepslate_ore",
-    "ftbmaterials:tungsten_stone_ore",
     "geolosys:anthracite_coal_ore",
     "geolosys:autunite_ore",
     "geolosys:azurite_ore",

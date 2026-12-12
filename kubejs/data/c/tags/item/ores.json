@@ -14,6 +14,14 @@
     "#c:ores/pyrite",
     "#c:ores/realgar",
     "#c:ores/magnesite",
-    "#c:ores/mica"
+    "#c:ores/mica",
+    "#c:ores/antimony",
+    "#c:ores/apatite",
+    "#c:ores/cinnabar",
+    "#c:ores/niter",
+    "#c:ores/ruby",
+    "#c:ores/sapphire",
+    "#c:ores/silver",
+    "#c:ores/sulfur"
   ]
 }

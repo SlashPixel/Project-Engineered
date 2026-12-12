@@ -25,7 +25,7 @@ ServerEvents.recipes(() => {
 
   cooking.campfire_cooking('campfire_wood_ash', {
     in: '#minecraft:logs_that_burn',
-    out: 'kubejs:wood_ash',
+    out: 'modern_industrialization:wood_ash_dust',
     xp: 0.1,
     time: 600,
     category: 'misc'

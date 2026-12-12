@@ -1,0 +1,513 @@
+{
+  "extend": {
+    "antimony": {
+      "ores": {
+        "netherrack": "iron"
+      }
+    },
+    "bronze": {
+      "parts": [
+        "wire"
+      ]
+    },
+    "chromium": {
+      "parts": [
+        "rod",
+        "bolt",
+        "ring",
+        "gear",
+        "curved_plate",
+        "blade",
+        "wire"
+      ]
+    },
+    "coal": {
+      "parts": [
+        "plate"
+      ]
+    },
+    "diamond": {
+      "parts": [
+        "nugget",
+        "rod",
+        "bolt",
+        "ring",
+        "gear"
+      ]
+    },
+    "electrum": {
+      "parts": [
+        "rod",
+        "bolt",
+        "ring",
+        "gear"
+      ]
+    },
+    "gold": {
+      "parts": [
+        "wire"
+      ]
+    },
+    "graphite": {
+      "parts": [
+        "ingot",
+        "nugget",
+        "tiny_dust",
+        "plate",
+        "rod",
+        "bolt",
+        "ring",
+        "gear",
+        "wire"
+      ],
+      "block": "iron",
+      "recipes": true
+    },
+    "invar": {
+      "parts": [
+        "wire"
+      ]
+    },
+    "iridium": {
+      "parts": [
+        "rod",
+        "bolt",
+        "ring",
+        "gear",
+        "wire"
+      ]
+    },
+    "iron": {
+      "parts": [
+        "curved_plate",
+        "blade",
+        "wire"
+      ]
+    },
+    "lead": {
+      "parts": [
+        "rod",
+        "bolt",
+        "ring",
+        "gear",
+        "wire"
+      ]
+    },
+    "nickel": {
+      "parts": [
+        "rod",
+        "bolt",
+        "ring",
+        "gear",
+        "wire"
+      ]
+    },
+    "platinum": {
+      "parts": [
+        "rod",
+        "bolt",
+        "ring",
+        "gear"
+      ]
+    },
+    "plutonium": {
+      "parts": [
+        "plate",
+        "rod",
+        "bolt",
+        "ring",
+        "gear"
+      ]
+    },
+    "quartz": {
+      "parts": [
+        "nugget",
+        "plate",
+        "rod",
+        "bolt",
+        "ring",
+        "gear"
+      ]
+    },
+    "ruby": {
+      "ores": {
+        "stone": "diamond",
+        "deepslate": "diamond"
+      },
+      "raw": "iron",
+      "rawBlock": false
+    },
+    "silicon": {
+      "parts": [
+        "rod",
+        "bolt",
+        "ring",
+        "gear"
+      ]
+    },
+    "silver": {
+      "parts": [
+        "rod",
+        "bolt",
+        "ring",
+        "gear",
+        "curved_plate",
+        "blade"
+      ],
+      "ores": {
+        "stone": "iron",
+        "deepslate": "iron"
+      }
+    },
+    "stainless_steel": {
+      "parts": [
+        "wire"
+      ]
+    },
+    "steel": {
+      "parts": [
+        "wire"
+      ]
+    },
+    "sulfur": {
+      "ores": {
+        "netherrack": "quartz"
+      },
+      "xp": [
+        1,
+        3
+      ]
+    },
+    "titanium": {
+      "parts": [
+        "wire"
+      ]
+    },
+    "tungsten": {
+      "parts": [
+        "wire",
+        "coil",
+        "rod",
+        "bolt",
+        "ring",
+        "gear"
+      ],
+      "cable": "hv"
+    },
+    "uranium": {
+      "parts": [
+        "plate",
+        "bolt",
+        "ring",
+        "gear"
+      ]
+    }
+  },
+  "create": {
+    "apatite": {
+      "name": "Apatite",
+      "color": "#47ADE1",
+      "set": "stone",
+      "parts": [],
+      "ores": {
+        "stone": "lapis",
+        "deepslate": "lapis"
+      },
+      "raw": "iron",
+      "rawBlock": false
+    },
+    "brass": {
+      "name": "Brass",
+      "color": "#F2C94C",
+      "set": "shiny",
+      "parts": [
+        "ingot",
+        "nugget",
+        "dust",
+        "tiny_dust",
+        "plate",
+        "curved_plate",
+        "rod",
+        "bolt",
+        "ring",
+        "gear",
+        "blade",
+        "wire"
+      ],
+      "block": "iron"
+    },
+    "charcoal": {
+      "name": "Charcoal",
+      "color": "#4A4030",
+      "set": "stone",
+      "main": "dust",
+      "parts": [
+        "dust",
+        "tiny_dust"
+      ],
+      "block": "coal"
+    },
+    "cinnabar": {
+      "name": "Cinnabar",
+      "color": "#CF5D63",
+      "set": "stone",
+      "parts": [],
+      "ores": {
+        "netherrack": "quartz"
+      },
+      "raw": "iron",
+      "rawBlock": false
+    },
+    "constantan": {
+      "name": "Constantan",
+      "color": "#FF8A66",
+      "set": "metallic",
+      "parts": [
+        "ingot",
+        "nugget",
+        "dust",
+        "tiny_dust",
+        "plate",
+        "rod",
+        "bolt",
+        "ring",
+        "gear",
+        "wire"
+      ],
+      "block": "copper"
+    },
+    "dilithium": {
+      "name": "Dilithium",
+      "color": "#E090E0",
+      "set": "shiny",
+      "main": "gem",
+      "parts": [
+        "dust",
+        "tiny_dust"
+      ],
+      "external": {
+        "gem": "adv_rocketry:dilithium_crystal"
+      }
+    },
+    "fluorite": {
+      "name": "Fluorite",
+      "color": "#D8F0EC",
+      "set": "shiny",
+      "main": "gem",
+      "parts": [
+        "dust",
+        "tiny_dust"
+      ],
+      "block": "diamond",
+      "external": {
+        "gem": "mekanism:fluorite_gem"
+      }
+    },
+    "lithium": {
+      "name": "Lithium",
+      "color": "#D8C4B5",
+      "set": "dull",
+      "main": "dust",
+      "parts": [
+        "dust",
+        "tiny_dust"
+      ]
+    },
+    "lumium": {
+      "name": "Lumium",
+      "color": "#FFE39C",
+      "set": "shiny",
+      "parts": [
+        "ingot",
+        "nugget",
+        "dust",
+        "tiny_dust",
+        "plate",
+        "rod",
+        "bolt",
+        "ring",
+        "gear",
+        "wire"
+      ],
+      "block": "iron"
+    },
+    "netherite": {
+      "name": "Netherite",
+      "color": "#5A5458",
+      "set": "metallic",
+      "external": {
+        "ingot": "minecraft:netherite_ingot",
+        "block": "minecraft:netherite_block"
+      },
+      "parts": [
+        "nugget",
+        "dust",
+        "tiny_dust",
+        "plate",
+        "rod",
+        "bolt",
+        "ring",
+        "gear",
+        "wire"
+      ]
+    },
+    "niter": {
+      "name": "Niter",
+      "color": "#D9CDDC",
+      "set": "stone",
+      "parts": [],
+      "ores": {
+        "stone": "redstone",
+        "deepslate": "redstone"
+      },
+      "raw": "iron",
+      "rawBlock": false
+    },
+    "obsidian": {
+      "name": "Obsidian",
+      "color": "#3C2C5C",
+      "set": "stone",
+      "main": "dust",
+      "external": {
+        "block": "minecraft:obsidian"
+      },
+      "parts": [
+        "dust",
+        "tiny_dust",
+        "plate",
+        "rod",
+        "bolt",
+        "ring",
+        "gear"
+      ]
+    },
+    "osmium": {
+      "name": "Osmium",
+      "color": "#B4CCE0",
+      "set": "metallic",
+      "parts": [
+        "ingot",
+        "nugget",
+        "dust",
+        "tiny_dust",
+        "plate",
+        "rod",
+        "bolt",
+        "ring",
+        "gear",
+        "wire"
+      ],
+      "block": "iron",
+      "raw": "iron"
+    },
+    "refined_glowstone": {
+      "name": "Refined Glowstone",
+      "color": "#FFE58A",
+      "set": "shiny",
+      "parts": [
+        "ingot",
+        "nugget",
+        "dust",
+        "tiny_dust",
+        "plate",
+        "rod",
+        "bolt",
+        "ring",
+        "gear",
+        "wire"
+      ],
+      "block": "iron"
+    },
+    "refined_obsidian": {
+      "name": "Refined Obsidian",
+      "color": "#6C4F96",
+      "set": "metallic",
+      "parts": [
+        "ingot",
+        "nugget",
+        "dust",
+        "tiny_dust"
+      ],
+      "block": "netherite"
+    },
+    "sapphire": {
+      "name": "Sapphire",
+      "color": "#5A7EE0",
+      "set": "stone",
+      "parts": [],
+      "ores": {
+        "stone": "diamond",
+        "deepslate": "diamond"
+      },
+      "raw": "iron",
+      "rawBlock": false
+    },
+    "signalum": {
+      "name": "Signalum",
+      "color": "#FF6500",
+      "set": "shiny",
+      "parts": [
+        "ingot",
+        "nugget",
+        "dust",
+        "tiny_dust",
+        "plate",
+        "wire"
+      ],
+      "block": "iron"
+    },
+    "titanium_aluminide": {
+      "name": "Titanium Aluminide",
+      "color": "#C4C0D8",
+      "set": "metallic",
+      "parts": [
+        "ingot",
+        "nugget",
+        "dust",
+        "tiny_dust",
+        "plate",
+        "rod",
+        "bolt",
+        "ring",
+        "gear"
+      ],
+      "block": "iron"
+    },
+    "titanium_iridium": {
+      "name": "Titanium Iridium",
+      "color": "#D0D8E8",
+      "set": "metallic",
+      "parts": [
+        "ingot",
+        "nugget",
+        "dust",
+        "tiny_dust",
+        "plate",
+        "rod",
+        "bolt",
+        "ring",
+        "gear"
+      ],
+      "block": "iron"
+    },
+    "zinc": {
+      "name": "Zinc",
+      "color": "#BFD4C4",
+      "set": "metallic",
+      "parts": [
+        "ingot",
+        "nugget",
+        "dust",
+        "tiny_dust",
+        "plate",
+        "rod",
+        "bolt",
+        "ring",
+        "gear",
+        "wire"
+      ],
+      "block": "iron",
+      "raw": "iron"
+    }
+  }
+}

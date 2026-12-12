@@ -56,22 +56,6 @@ const ILLAGERINVASION = [
   { table: 'illagerinvasion:entities/inject/ravager', remove: ['illagerinvasion:platinum_chunk'] }
 ];
 
-const FTBMATERIALS_DIMENSIONS = ['end', 'nether'];
-
-const FTBMATERIALS_VEIN_ORES = ['ftbmaterials:antimony_nether_ore'];
-
-const FTBMATERIALS_DROPS = {
-  antimony: 'modern_industrialization:raw_antimony',
-  bauxite: 'modern_industrialization:bauxite_dust',
-  coal: 'minecraft:coal',
-  lead: 'modern_industrialization:raw_lead',
-  monazite: 'modern_industrialization:monazite_dust',
-  nickel: 'modern_industrialization:raw_nickel',
-  tin: 'modern_industrialization:raw_tin',
-  tungsten: 'modern_industrialization:raw_tungsten',
-  uranium: 'modern_industrialization:raw_uranium'
-};
-
 const KUBEJS_LIT_DROPS = {
   'kubejs:blocks/decor_blast_furnace_lit': 'kubejs:decor_blast_furnace',
   'kubejs:blocks/decor_furnace_lit': 'kubejs:decor_furnace',
@@ -129,14 +113,6 @@ LootJS.lootTables(event => {
           pool.addEntry(LootEntry.of(Item.of(id)));
         })
       );
-    })
-  );
-
-  FTBMATERIALS_DIMENSIONS.forEach(dimension =>
-    Object.keys(FTBMATERIALS_DROPS).forEach(ore => {
-      const block = `ftbmaterials:${ore}_${dimension}_ore`;
-      if (FTBMATERIALS_VEIN_ORES.indexOf(block) >= 0) return;
-      oreLoot(event, block, FTBMATERIALS_DROPS[ore]);
     })
   );
 

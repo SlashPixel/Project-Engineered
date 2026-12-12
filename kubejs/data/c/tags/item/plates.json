@@ -1,5 +1,21 @@
 {
   "values": [
-    "#c:plates/nichrome"
+    "#c:plates/nichrome",
+    "#c:plates/coal",
+    "#c:plates/plutonium",
+    "#c:plates/quartz",
+    "#c:plates/uranium",
+    "#c:plates/brass",
+    "#c:plates/constantan",
+    "#c:plates/graphite",
+    "#c:plates/lumium",
+    "#c:plates/netherite",
+    "#c:plates/obsidian",
+    "#c:plates/osmium",
+    "#c:plates/refined_glowstone",
+    "#c:plates/signalum",
+    "#c:plates/titanium_aluminide",
+    "#c:plates/titanium_iridium",
+    "#c:plates/zinc"
   ]
 }

@@ -3,20 +3,10 @@ global.SURVEY_BODIES = ['mercury', 'venus', 'mars', 'pluto', 'io', 'europa', 'ti
 StartupEvents.registry('item', event => {
   event.create('brick_mould').maxDamage(256).unstackable().texture('kubejs:item/generated/brick_mould');
 
-  event.create('unfired_brick');
-  event.create('unfired_nether_brick');
-  event.create('unfired_fire_clay_brick');
-  event.create('unfired_fire_brick');
-
   event.create('unfired_clay_kiln');
   event.create('stone_age_well');
 
-  event.create('unfired_stone_brick');
-  event.create('stone_brick');
-  event.create('quicklime');
-  event.create('slaked_lime');
   event.create('mortar');
-  event.create('biomass_meal').texture('kubejs:item/generated/biomass_meal');
   event.create('rubber').texture('kubejs:item/generated/rubber');
   event
     .create('lemonade')

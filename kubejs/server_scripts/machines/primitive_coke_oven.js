@@ -35,7 +35,7 @@ ServerEvents.recipes(event => {
     items: [['#minecraft:logs_that_burn', 1]],
     out: [
       ['minecraft:charcoal', 1],
-      ['kubejs:wood_ash', 1]
+      ['modern_industrialization:wood_ash_dust', 1]
     ]
   });
 
@@ -45,7 +45,7 @@ ServerEvents.recipes(event => {
     items: [['#minecraft:logs_that_burn', 1]],
     out: [
       ['minecraft:charcoal', 1],
-      ['kubejs:wood_ash', 1]
+      ['modern_industrialization:wood_ash_dust', 1]
     ]
   });
 

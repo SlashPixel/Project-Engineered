@@ -26,6 +26,8 @@
     "#c:raw_materials/stibnite",
     "#c:raw_materials/teallite",
     "#c:raw_materials/magnesite",
-    "#c:raw_materials/mica"
+    "#c:raw_materials/mica",
+    "#c:raw_materials/osmium",
+    "#c:raw_materials/zinc"
   ]
 }

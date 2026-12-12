@@ -4,7 +4,7 @@
     { "id": "chalcopyrite", "name": "Chalcopyrite", "color": "#C9A23C", "ores": { "stone": "copper", "deepslate": "copper" } },
     { "id": "pentlandite", "name": "Pentlandite", "color": "#B8964A", "ores": { "stone": "iron", "deepslate": "iron" } },
     { "id": "pyrite", "name": "Pyrite", "color": "#C8B35A", "ores": { "stone": "gold", "deepslate": "gold", "netherrack": "nether_gold" } },
-    { "id": "graphite", "name": "Graphite", "color": "#4A4E55", "drop": "ftbmaterials:graphite_dust", "ores": { "stone": "coal", "deepslate": "coal" } },
+    { "id": "graphite", "name": "Graphite", "color": "#4A4E55", "main": "dust", "xp": [1, 3], "ores": { "stone": "coal", "deepslate": "coal" } },
     { "id": "barite", "name": "Barite", "color": "#E8E2D4", "ores": { "netherrack": "quartz" } },
     { "id": "cobaltite", "name": "Cobaltite", "color": "#C9C3C6", "ores": { "netherrack": "nether_gold" } },
     { "id": "realgar", "name": "Realgar", "color": "#D6452B", "ores": { "netherrack": "quartz" } },

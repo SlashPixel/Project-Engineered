@@ -1,6 +1,17 @@
 {
   "values": [
     "#c:ingots/nichrome",
-    "#c:ingots/wrought_iron"
+    "#c:ingots/wrought_iron",
+    "#c:ingots/brass",
+    "#c:ingots/constantan",
+    "#c:ingots/graphite",
+    "#c:ingots/lumium",
+    "#c:ingots/osmium",
+    "#c:ingots/refined_glowstone",
+    "#c:ingots/refined_obsidian",
+    "#c:ingots/signalum",
+    "#c:ingots/titanium_aluminide",
+    "#c:ingots/titanium_iridium",
+    "#c:ingots/zinc"
   ]
 }

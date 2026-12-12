@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "R": {
+      "tag": "c:rods/nickel"
+    },
+    "b": {
+      "item": "modern_industrialization:nickel_bolt"
+    }
+  },
+  "pattern": [
+    "bRb",
+    "R R",
+    "bRb"
+  ],
+  "result": {
+    "count": 2,
+    "id": "modern_industrialization:nickel_ring"
+  }
+}

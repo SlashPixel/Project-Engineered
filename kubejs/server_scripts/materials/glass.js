@@ -1,5 +1,9 @@
 const GLASS_DUST = 'modern_industrialization:glass_dust';
-const MIX = ['modern_industrialization:silica_dust', 'kubejs:wood_ash', 'modern_industrialization:limestone_dust'];
+const MIX = [
+  'modern_industrialization:silica_dust',
+  'modern_industrialization:wood_ash_dust',
+  'modern_industrialization:limestone_dust'
+];
 
 ServerEvents.recipes(event => {
   ['minecraft:smelting', 'minecraft:blasting'].forEach(type => event.remove({ output: 'minecraft:glass', type }));

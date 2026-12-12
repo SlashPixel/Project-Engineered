@@ -4,6 +4,27 @@
     "#c:tiny_dusts/limestone",
     "#c:tiny_dusts/nichrome",
     "#c:tiny_dusts/silica",
-    "#c:tiny_dusts/wrought_iron"
+    "#c:tiny_dusts/wrought_iron",
+    "#c:tiny_dusts/apatite",
+    "#c:tiny_dusts/brass",
+    "#c:tiny_dusts/charcoal",
+    "#c:tiny_dusts/cinnabar",
+    "#c:tiny_dusts/constantan",
+    "#c:tiny_dusts/dilithium",
+    "#c:tiny_dusts/fluorite",
+    "#c:tiny_dusts/graphite",
+    "#c:tiny_dusts/lithium",
+    "#c:tiny_dusts/lumium",
+    "#c:tiny_dusts/netherite",
+    "#c:tiny_dusts/niter",
+    "#c:tiny_dusts/obsidian",
+    "#c:tiny_dusts/osmium",
+    "#c:tiny_dusts/refined_glowstone",
+    "#c:tiny_dusts/refined_obsidian",
+    "#c:tiny_dusts/sapphire",
+    "#c:tiny_dusts/signalum",
+    "#c:tiny_dusts/titanium_aluminide",
+    "#c:tiny_dusts/titanium_iridium",
+    "#c:tiny_dusts/zinc"
   ]
 }

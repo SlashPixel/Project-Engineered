@@ -13,7 +13,7 @@ const VEIN_KINDS = {
   graphite: {
     block: 'modern_industrialization:graphite_ore',
     deepslate: 'modern_industrialization:deepslate_graphite_ore',
-    drop: 'ftbmaterials:graphite_dust'
+    drop: 'modern_industrialization:graphite_dust'
   },
   vanilla_coal: { block: 'minecraft:coal_ore', deepslate: 'minecraft:deepslate_coal_ore', drop: 'minecraft:coal' },
   quartz: { block: 'geolosys:quartz_ore', deepslate: 'geolosys:deepslate_quartz_ore', drop: 'minecraft:quartz' },
@@ -93,7 +93,7 @@ const VEIN_KINDS = {
   platinum: {
     block: 'geolosys:platinum_ore',
     deepslate: 'geolosys:deepslate_platinum_ore',
-    drop: 'ftbmaterials:platinum_raw_ore'
+    drop: 'modern_industrialization:raw_platinum'
   },
   cinnabar: {
     block: 'geolosys:cinnabar_ore',
@@ -107,20 +107,20 @@ const VEIN_KINDS = {
   },
   beryl: { block: 'geolosys:beryl_ore', deepslate: 'geolosys:deepslate_beryl_ore', drop: 'minecraft:emerald' },
   apatite: {
-    block: 'ftbmaterials:apatite_stone_ore',
-    deepslate: 'ftbmaterials:apatite_deepslate_ore',
-    drop: 'ftbmaterials:apatite_gem'
+    block: 'modern_industrialization:apatite_ore',
+    deepslate: 'modern_industrialization:deepslate_apatite_ore',
+    drop: 'modern_industrialization:raw_apatite'
   },
   lapis: { block: 'geolosys:lapis_ore', deepslate: 'geolosys:deepslate_lapis_ore', drop: 'minecraft:lapis_lazuli' },
   ruby: {
-    block: 'ftbmaterials:ruby_stone_ore',
-    deepslate: 'ftbmaterials:ruby_deepslate_ore',
-    drop: 'ftbmaterials:ruby_gem'
+    block: 'modern_industrialization:ruby_ore',
+    deepslate: 'modern_industrialization:deepslate_ruby_ore',
+    drop: 'modern_industrialization:raw_ruby'
   },
   sapphire: {
-    block: 'ftbmaterials:sapphire_stone_ore',
-    deepslate: 'ftbmaterials:sapphire_deepslate_ore',
-    drop: 'ftbmaterials:sapphire_gem'
+    block: 'modern_industrialization:sapphire_ore',
+    deepslate: 'modern_industrialization:deepslate_sapphire_ore',
+    drop: 'modern_industrialization:raw_sapphire'
   },
   salt: {
     block: 'modern_industrialization:salt_ore',
@@ -128,9 +128,9 @@ const VEIN_KINDS = {
     drop: 'modern_industrialization:salt_dust'
   },
   niter: {
-    block: 'ftbmaterials:niter_stone_ore',
-    deepslate: 'ftbmaterials:niter_deepslate_ore',
-    drop: 'ftbmaterials:niter_gem'
+    block: 'modern_industrialization:niter_ore',
+    deepslate: 'modern_industrialization:deepslate_niter_ore',
+    drop: 'modern_industrialization:raw_niter'
   },
   autunite: {
     block: 'geolosys:autunite_ore',
@@ -142,14 +142,23 @@ const VEIN_KINDS = {
     deepslate: 'minecraft:deepslate_redstone_ore',
     drop: 'minecraft:redstone'
   },
-  sulfur_nether: { block: 'ftbmaterials:sulfur_nether_ore', drop: 'ftbmaterials:sulfur_gem' },
+  sulfur_nether: {
+    block: 'modern_industrialization:netherrack_sulfur_ore',
+    drop: 'modern_industrialization:sulfur_dust'
+  },
   nether_pyrite: {
     block: 'modern_industrialization:netherrack_pyrite_ore',
     drop: 'modern_industrialization:raw_pyrite'
   },
   realgar: { block: 'modern_industrialization:netherrack_realgar_ore', drop: 'modern_industrialization:raw_realgar' },
-  cinnabar_nether: { block: 'ftbmaterials:cinnabar_nether_ore', drop: 'ftbmaterials:cinnabar_gem' },
-  antimony_nether: { block: 'ftbmaterials:antimony_nether_ore', drop: 'modern_industrialization:raw_stibnite' },
+  cinnabar_nether: {
+    block: 'modern_industrialization:netherrack_cinnabar_ore',
+    drop: 'modern_industrialization:raw_cinnabar'
+  },
+  antimony_nether: {
+    block: 'modern_industrialization:netherrack_antimony_ore',
+    drop: 'modern_industrialization:raw_stibnite'
+  },
   nether_gold: { block: 'geolosys:nether_gold_ore', drop: 'modern_industrialization:raw_nether_gold' },
   nether_quartz: { block: 'minecraft:nether_quartz_ore', drop: 'minecraft:quartz' },
   barite: { block: 'modern_industrialization:netherrack_barite_ore', drop: 'modern_industrialization:raw_barite' },
@@ -168,13 +177,13 @@ const VEIN_KINDS = {
     drop: 'modern_industrialization:raw_magnesite'
   },
   silver: {
-    block: 'ftbmaterials:silver_stone_ore',
-    deepslate: 'ftbmaterials:silver_deepslate_ore',
-    drop: 'ftbmaterials:silver_raw_ore'
+    block: 'modern_industrialization:silver_ore',
+    deepslate: 'modern_industrialization:deepslate_silver_ore',
+    drop: 'modern_industrialization:raw_silver'
   },
   tungsten: {
-    block: 'ftbmaterials:tungsten_stone_ore',
-    deepslate: 'ftbmaterials:tungsten_deepslate_ore',
+    block: 'modern_industrialization:tungsten_ore',
+    deepslate: 'modern_industrialization:deepslate_tungsten_ore',
     drop: 'modern_industrialization:raw_tungsten'
   }
 };

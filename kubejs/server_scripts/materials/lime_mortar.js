@@ -1,20 +1,20 @@
 ServerEvents.recipes(() => {
   cooking.smelting('smelting/quicklime', {
     in: 'create:limestone',
-    out: 'kubejs:quicklime',
+    out: 'modern_industrialization:quicklime_dust',
     xp: 0.1,
     time: 200,
     category: 'misc'
   });
 
   crafting.shapeless('slaked_lime', {
-    ingredients: ['kubejs:quicklime', WATER_BUCKET],
-    out: ['kubejs:slaked_lime', 2],
+    ingredients: ['modern_industrialization:quicklime_dust', WATER_BUCKET],
+    out: ['modern_industrialization:slaked_lime_dust', 2],
     category: 'misc'
   });
 
   crafting.shapeless('mortar', {
-    ingredients: ['kubejs:slaked_lime', '#c:sands', '#c:sands', '#c:sands'],
+    ingredients: ['modern_industrialization:slaked_lime_dust', '#c:sands', '#c:sands', '#c:sands'],
     out: ['kubejs:mortar', 2],
     category: 'misc'
   });
@@ -22,16 +22,16 @@ ServerEvents.recipes(() => {
   mi.mixer('mixer/slaked_lime', {
     eu: 2,
     duration: 100,
-    items: [['kubejs:quicklime', 1]],
+    items: [['modern_industrialization:quicklime_dust', 1]],
     fluids: [['minecraft:water', 1000]],
-    out: [['kubejs:slaked_lime', 2]]
+    out: [['modern_industrialization:slaked_lime_dust', 2]]
   });
 
   mi.mixer('mixer/mortar', {
     eu: 2,
     duration: 100,
     items: [
-      ['kubejs:slaked_lime', 1],
+      ['modern_industrialization:slaked_lime_dust', 1],
       ['#c:sands', 3]
     ],
     fluids: [['minecraft:water', 250]],
@@ -42,7 +42,7 @@ ServerEvents.recipes(() => {
     eu: 2,
     duration: 150,
     items: [
-      ['kubejs:quicklime', 1],
+      ['modern_industrialization:quicklime_dust', 1],
       ['#c:sands', 3]
     ],
     fluids: [['minecraft:water', 1000]],
@@ -66,14 +66,14 @@ ServerEvents.recipes(() => {
   mi.assembler('assembler/stone_bricks', {
     eu: 8,
     duration: 200,
-    items: [['kubejs:stone_brick', 4]],
+    items: [['modern_industrialization:stone_brick_ingot', 4]],
     fluids: [['kubejs:liquid_mortar', 250]],
     out: [['minecraft:stone_bricks', 2]]
   });
 
   crafting.shaped('minecraft:stone_bricks', {
     pattern: ['BBB', 'BMB', 'BBB'],
-    key: { B: 'kubejs:stone_brick', M: 'kubejs:mortar' },
+    key: { B: 'modern_industrialization:stone_brick_ingot', M: 'kubejs:mortar' },
     out: ['minecraft:stone_bricks', 2],
     category: 'building'
   });

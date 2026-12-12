@@ -1,5 +1,19 @@
 {
   "values": [
-    "#c:nuggets/nichrome"
+    "#c:nuggets/nichrome",
+    "#c:nuggets/diamond",
+    "#c:nuggets/quartz",
+    "#c:nuggets/brass",
+    "#c:nuggets/constantan",
+    "#c:nuggets/graphite",
+    "#c:nuggets/lumium",
+    "#c:nuggets/netherite",
+    "#c:nuggets/osmium",
+    "#c:nuggets/refined_glowstone",
+    "#c:nuggets/refined_obsidian",
+    "#c:nuggets/signalum",
+    "#c:nuggets/titanium_aluminide",
+    "#c:nuggets/titanium_iridium",
+    "#c:nuggets/zinc"
   ]
 }

@@ -328,18 +328,6 @@
         "farmingforblockheads:market/farmingforblockheads/yellow_fertilizer"
       ]
     },
-    "ftbmaterials": {
-      "items": [
-        "ftbmaterials:coal_coke_gem",
-        "ftbmaterials:coal_coke_dust",
-        "ftbmaterials:coal_coke_block"
-      ],
-      "recipes": [
-        "ftbmaterials:steel_ingot_from_smelting_steel_dust",
-        "ftbmaterials:steel_ingot_from_blasting_steel_dust",
-        "ftbmaterials:steel_ingot"
-      ]
-    },
     "horsepowered": {
       "items": [
         "horsepowered:flint_and_tinder",

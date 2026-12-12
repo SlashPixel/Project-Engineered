@@ -7,8 +7,8 @@ ServerEvents.recipes(() => {
       .id(`kubejs:kiln/${String(input).replace(/[^a-z0-9]+/g, '_')}`);
   };
 
-  BRICKS.forEach(brick => kiln(`kubejs:unfired_${brick.id}`, brick.output));
-  kiln('create:limestone', 'kubejs:quicklime');
+  BRICKS.forEach(brick => kiln(`modern_industrialization:unfired_${brick.id}_ingot`, brick.output));
+  kiln('create:limestone', 'modern_industrialization:quicklime_dust');
   kiln('ceramicbucket:unfired_clay_bucket', 'ceramicbucket:ceramic_bucket');
   kiln('minecraft:cobblestone', 'minecraft:stone');
   kiln('kubejs:unfired_clay_kiln', machineStack('clay_kiln'));

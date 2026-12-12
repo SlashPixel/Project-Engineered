@@ -235,7 +235,7 @@
 			id: "5B7D9D916A43EECF"
 			tasks: [{
 				id: "54606567E90DCAE0"
-				item: { count: 1, id: "ftbmaterials:bronze_ingot" }
+				item: { count: 1, id: "modern_industrialization:bronze_ingot" }
 				type: "item"
 			}]
 			x: 14.5d

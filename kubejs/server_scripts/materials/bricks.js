@@ -12,7 +12,7 @@ ServerEvents.recipes(event => {
   event.remove({ id: 'productivemetalworks:crafting/fire_clay' });
 
   BRICKS.forEach(brick => {
-    const unfired = `kubejs:unfired_${brick.id}`;
+    const unfired = `modern_industrialization:unfired_${brick.id}_ingot`;
 
     COOKING_TYPES.forEach(type => event.remove({ output: brick.output, type, not: { input: unfired } }));
 

@@ -1,5 +1,25 @@
 {
   "values": [
-    "#c:storage_blocks/nichrome"
+    "#c:storage_blocks/nichrome",
+    "#c:storage_blocks/apatite",
+    "#c:storage_blocks/brass",
+    "#c:storage_blocks/charcoal",
+    "#c:storage_blocks/cinnabar",
+    "#c:storage_blocks/constantan",
+    "#c:storage_blocks/fluorite",
+    "#c:storage_blocks/graphite",
+    "#c:storage_blocks/lumium",
+    "#c:storage_blocks/niter",
+    "#c:storage_blocks/osmium",
+    "#c:storage_blocks/raw_osmium",
+    "#c:storage_blocks/raw_zinc",
+    "#c:storage_blocks/refined_glowstone",
+    "#c:storage_blocks/refined_obsidian",
+    "#c:storage_blocks/ruby",
+    "#c:storage_blocks/sapphire",
+    "#c:storage_blocks/signalum",
+    "#c:storage_blocks/titanium_aluminide",
+    "#c:storage_blocks/titanium_iridium",
+    "#c:storage_blocks/zinc"
   ]
 }

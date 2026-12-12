@@ -1,0 +1,28 @@
+{
+  "replace": false,
+  "values": [
+    "#c:rods/chromium",
+    "#c:rods/diamond",
+    "#c:rods/electrum",
+    "#c:rods/iridium",
+    "#c:rods/lead",
+    "#c:rods/nickel",
+    "#c:rods/platinum",
+    "#c:rods/plutonium",
+    "#c:rods/quartz",
+    "#c:rods/silicon",
+    "#c:rods/silver",
+    "#c:rods/tungsten",
+    "#c:rods/brass",
+    "#c:rods/constantan",
+    "#c:rods/graphite",
+    "#c:rods/lumium",
+    "#c:rods/netherite",
+    "#c:rods/obsidian",
+    "#c:rods/osmium",
+    "#c:rods/refined_glowstone",
+    "#c:rods/titanium_aluminide",
+    "#c:rods/titanium_iridium",
+    "#c:rods/zinc"
+  ]
+}

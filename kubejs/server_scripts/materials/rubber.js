@@ -21,14 +21,14 @@ ServerEvents.recipes(() => {
     });
   });
 
-  mi.mixer('mixer/raw_rubber_dust', {
+  mi.mixer('mixer/crude_rubber_dust', {
     eu: 2,
     duration: 100,
     fluids: [
       ['industrialforegoing:latex', 100],
       ['kubejs:citrus_juice', 50]
     ],
-    out: [['kubejs:raw_rubber_dust', 1]]
+    out: [['modern_industrialization:crude_rubber_dust', 1]]
   });
 
   crafting.shapeless('lemonade', {
@@ -61,7 +61,7 @@ ServerEvents.recipes(() => {
     eu: 4,
     duration: 400,
     item_inputs: miInputs([
-      ['kubejs:raw_rubber_dust', 8],
+      ['modern_industrialization:crude_rubber_dust', 8],
       ['#c:dusts/sulfur', 1]
     ]),
     item_outputs: miOutputs([['kubejs:rubber', 9]])
