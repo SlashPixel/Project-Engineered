@@ -14,7 +14,7 @@ hash = "8bab49ea9a4ff611f14c02b0e8792cb5cfd6f1c92625a8c555dc3bc6e570041b"
 
 [[files]]
 file = "config/adv_rocketry-server.toml"
-hash = "37b3c7fd22845181a848d0dfc864c9d0d1cd9fc15a18ba9d3302ab4662bc9659"
+hash = "e9449c5b6f5936dfa14440a5951856512506b29acdc1bef9fb54b802d3895c54"
 
 [[files]]
 file = "config/almostunified/duplicates.json"
@@ -62,19 +62,19 @@ hash = "799fefea552d637004143d8119869e5d00573e5db9b23fa1b8b35976bb1302fd"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
-hash = "532c48369c9c1ac3782352a51cecb9363143df440f9034ce9586e4a9ed0eb9b0"
+hash = "c9663260ba871a1e07fa13b51756fe5221970e08d2a9ae1a275a3ba7196fdbb1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tier_1_the_stone_age.snbt"
-hash = "248c2b73fab98e78e3895d646e573718bdadfb191b0c133d743127f63172b130"
+hash = "952e4efa72414d86688ab35f473fc903902f873c966fc45a22256f6f6d3d4f45"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tiers.snbt"
-hash = "998943a70c4a5fdef90d75c5ac947f05681cc05191a7d7279e94ed5d980ae950"
+hash = "cc7c68146eb066cfe415feb39ba9b2cfe0a76bd87066c8f9ad8483bea0f643d5"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
-hash = "fdc99aa4bb3ee5fd51a5a9f39b7a1d50d6d4d6b19b8526d23ba130e4d493310a"
+hash = "d0b8b2f3b7bf76d3dd086390a69d6acc1ac2b28c8f356bb086e2d9f7f087c536"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
@@ -94,7 +94,7 @@ hash = "7c42cae48c574ecd32a201b3ed8c09babe28b86366b3dca4bc64d2f7c46bc157"
 
 [[files]]
 file = "config/modern_industrialization-server.toml"
-hash = "d21373b0159ab943d54bc8c18ed28d7c16ffab6bb606d4720b40d0f397287e08"
+hash = "e9f49c74fc7f223a5e97faefbd4a7274cc63b7a5aaf4b35b3265996446033cb2"
 
 [[files]]
 file = "config/modern_industrialization-startup.toml"
@@ -106,7 +106,7 @@ hash = "8ab7093c9197ae1b505470b1c9dcf285285b6c3980a73bc1a79790f918a9eab1"
 
 [[files]]
 file = "config/nuclearcraftneohaul-common.toml"
-hash = "cfc72f5df52fb6dfd1cbde70f6e8205254bca07fc428e0c135f9c12b0ac3c454"
+hash = "7284b65a31e2e99e80119918080e9db1f24f749cbe4cc65369c42cfdbd2e10ce"
 
 [[files]]
 file = "config/nutritional-server.toml"
@@ -1838,7 +1838,7 @@ hash = "7bb8f4c82569124c29f0a87b99e5dc3355c80b4e31c40982587134be02976272"
 
 [[files]]
 file = "kubejs/config/web_server.json"
-hash = "4a30c9be3f878a9b2ecf59f5e0ada934c9d7e390f09c232597a46d5b4e929a50"
+hash = "3ac083adcfb98e0417681b1318abf9aeb24c8bdac268a6f070bd2eebfa7254ff"
 
 [[files]]
 file = "kubejs/data/actuallyadditions/loot_table/engineer_house.json"

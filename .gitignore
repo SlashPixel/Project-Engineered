@@ -41,6 +41,9 @@ node_modules/
 !config/actuallyadditions-common.toml
 !config/custommachinery-common.toml
 !config/create-server.toml
+!config/create-client.toml
+!config/moonlight-client.toml
+!config/supplementaries-client.toml
 !config/solcarrot-server.toml
 !config/nutritional-server.toml
 !config/pamhc2crops.toml
