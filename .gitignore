@@ -35,6 +35,7 @@ node_modules/
 !config/modern_industrialization-server.toml
 !config/modern_industrialization-startup.toml
 !config/nuclearcraftneohaul-common.toml
+!config/nuclear_radiation-radiation.toml
 !config/adv_rocketry-client.toml
 !config/adv_rocketry-server.toml
 !config/actuallyadditions-common.toml
@@ -63,7 +64,7 @@ config/spark/tmp/
 config/spark/tmp-client/
 config/spark/activity.json
 
-kubejs/config/web_server.json
+!kubejs/config/web_server.json
 patchouli_data.json
 
 .DS_Store
@@ -95,3 +96,5 @@ kubejs/README.txt
 scripts/
 modern_industrialization/runtime_datagen/
 modern_industrialization/generated_resources/
+
+libraries-integratedscripting/

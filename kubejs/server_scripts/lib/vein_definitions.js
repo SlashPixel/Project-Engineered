@@ -183,8 +183,8 @@ const VEIN_DEFINITIONS = {
   coal: {
     type: 'layer',
     y: [40, 120],
-    radius: 40,
-    depth: 4,
+    radius: 150,
+    depth: 5,
     weight: 40,
     sample: 'geolosys:lignite_ore_sample',
     ores: [
@@ -196,8 +196,8 @@ const VEIN_DEFINITIONS = {
   deep_coal: {
     type: 'layer',
     y: [0, 50],
-    radius: 40,
-    depth: 4,
+    radius: 150,
+    depth: 5,
     weight: 20,
     sample: 'geolosys:anthracite_coal_ore_sample',
     ores: [
@@ -301,7 +301,7 @@ const VEIN_DEFINITIONS = {
   diamond: {
     type: 'dike',
     y: [-64, 20],
-    baseRadius: 4,
+    baseRadius: 6,
     weight: 3,
     sample: 'geolosys:kimberlite_ore_sample',
     ores: [
@@ -312,7 +312,7 @@ const VEIN_DEFINITIONS = {
   beryllium: {
     type: 'dike',
     y: [-30, 40],
-    baseRadius: 4,
+    baseRadius: 8,
     weight: 20,
     sample: 'geolosys:beryl_ore_sample',
     ores: [
@@ -338,8 +338,8 @@ const VEIN_DEFINITIONS = {
   salt: {
     type: 'layer',
     y: [40, 90],
-    radius: 40,
-    depth: 4,
+    radius: 150,
+    depth: 5,
     weight: 40,
     sample: 'projectengineered:salt_ore_sample',
     ores: [
@@ -351,8 +351,8 @@ const VEIN_DEFINITIONS = {
   apatite: {
     type: 'layer',
     y: [30, 80],
-    radius: 40,
-    depth: 4,
+    radius: 150,
+    depth: 5,
     weight: 20,
     sample: 'projectengineered:apatite_ore_sample',
     ores: [

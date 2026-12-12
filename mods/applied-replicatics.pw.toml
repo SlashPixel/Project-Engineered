@@ -1,0 +1,13 @@
+name = "Applied Replicatics"
+filename = "Applied-Replicatics-21.1-1.2.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d678cd7e05592467b2a5ad4564a2ad94983cfc1b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9813111
+project-id = 1440118

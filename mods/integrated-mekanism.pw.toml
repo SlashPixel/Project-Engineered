@@ -1,0 +1,13 @@
+name = "Integrated Mekanism"
+filename = "integratedmekanism-1.21.1-neoforge-1.2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4879832288a9f7a754961ecdaeec2a656f918186"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9239411
+project-id = 1332544

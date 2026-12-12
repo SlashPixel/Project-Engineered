@@ -138,8 +138,6 @@ const MINECRAFT_ITEM_TAGS = [
   { tag: 'minecraft:trim_materials', remove: ['illagerinvasion:platinum_sheet'] }
 ];
 
-const RELIQUIFIED_ITEM_TAGS = [{ tag: 'reliquified_artifacts:mimic_loot', replace: true }];
-
 const SG_KNIVES = ['silentgear:knife', 'silentgear:dagger', 'silentgear:crude_knife'];
 
 const KNIFE_ITEM_TAGS = [
@@ -272,14 +270,9 @@ ServerEvents.tags('fluid', event => {
 });
 
 ServerEvents.tags('item', event => {
-  [
-    C_ITEM_TAGS,
-    MINECRAFT_ITEM_TAGS,
-    RELIQUIFIED_ITEM_TAGS,
-    KNIFE_ITEM_TAGS,
-    FOOD_ITEM_TAGS,
-    NUTRITIONAL_ITEM_TAGS
-  ].forEach(tags => tags.forEach(entry => applyTag(event, entry)));
+  [C_ITEM_TAGS, MINECRAFT_ITEM_TAGS, KNIFE_ITEM_TAGS, FOOD_ITEM_TAGS, NUTRITIONAL_ITEM_TAGS].forEach(tags =>
+    tags.forEach(entry => applyTag(event, entry))
+  );
 
   const overrides = JSON.parse(JsonIO.toString(JsonIO.read('kubejs/config/nutrient_overrides.json')));
   ['dairy', 'fruit', 'grain', 'protein', 'vegetable'].forEach(group =>

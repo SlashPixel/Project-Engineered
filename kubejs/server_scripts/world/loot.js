@@ -100,9 +100,7 @@ ServerEvents.generateData('after_mods', event => {
 
 LootJS.modifiers(event => {
   event.removeGlobalModifiers(/^artifacts:.*/);
-  event.removeGlobalModifiers('relics:relic_loot');
   event.addTableModifier(/.*/).removeLoot('@artifacts');
-  event.addTableModifier(/.*/).removeLoot('@relics');
 });
 
 EntityEvents.drops('illagerinvasion:marauder', event => {

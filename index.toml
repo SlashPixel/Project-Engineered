@@ -101,6 +101,10 @@ file = "config/modern_industrialization-startup.toml"
 hash = "a46c3ed9bc57e82f7f350a863dbac54355eec519490562d46da92276d8e25491"
 
 [[files]]
+file = "config/nuclear_radiation-radiation.toml"
+hash = "8ab7093c9197ae1b505470b1c9dcf285285b6c3980a73bc1a79790f918a9eab1"
+
+[[files]]
 file = "config/nuclearcraftneohaul-common.toml"
 hash = "cfc72f5df52fb6dfd1cbde70f6e8205254bca07fc428e0c135f9c12b0ac3c454"
 
@@ -207,114 +211,6 @@ hash = "cacd6c8529578e22ebb29fbc567c30bed19da53d7b2deb587e58bf9858fd01a3"
 [[files]]
 file = "kubejs/assets/dysoncubeproject/lang/en_us.json"
 hash = "b2f26b15ab8b80e2eec28e8d25ade4a85edb1f4511583a5211b5e351a2913b82"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/multiblocks/immersiveengineering_alloy_smelter.json"
-hash = "b2c7818f67fef0332bbe9d548a6639639ef44289bfbfbb3a4ff417438eb2a238"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/multiblocks/immersiveengineering_arc_furnace.json"
-hash = "c189f5a588ca02705c65bd36f929b69cb1539f871dc5070466eb060384986dfc"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/multiblocks/immersiveengineering_assembler.json"
-hash = "d0bee8d6c2eece9c879368441ffab6cd342934d188614d678f27f71f0f589e96"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/multiblocks/immersiveengineering_auto_workbench.json"
-hash = "883973642548a5edb6c2a1a20acd0542e8b7f9e677cf0d191faeec81eb9501fa"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/multiblocks/immersiveengineering_bottling_machine.json"
-hash = "d4e8fdb48482c5878b0acfc27e489cf8a6b7fc97f08f3376160fa5dc0f0c2a70"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/multiblocks/immersiveengineering_bucket_wheel.json"
-hash = "bb9e7428a88f2ea00dfc272da01be216af0a4f3a7e3737db2dc3e6705165ab0d"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/multiblocks/immersiveengineering_chunk_loader.json"
-hash = "31799d18b00438df7dab4c0705d4d31e138f55ed566616bb29595eab2ec65cf5"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/multiblocks/immersiveengineering_crusher.json"
-hash = "314fa9aef90f221395493410841489a4637bb9c2716b2e6ef851d7105bcf2bf1"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/multiblocks/immersiveengineering_diesel_generator.json"
-hash = "10429b16e6dc524e35ea088771428f065d8b31274d3777b1b8c9b3f1d050de98"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/multiblocks/immersiveengineering_excavator.json"
-hash = "51dc3ba3a823ad18f1264d442a7a3e28e87035f68c34033078cc6b366100d6ec"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/multiblocks/immersiveengineering_fermenter.json"
-hash = "5c49a6ea73af088eb037f7d48645ae38849f4e72697abc32cc7bb4b48487860d"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/multiblocks/immersiveengineering_lightning_rod.json"
-hash = "a10bd3e6915f08d296bc77fe58d0f5ccce4d406d6641afb3ff704b2c49f7da4e"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/multiblocks/immersiveengineering_metal_press.json"
-hash = "c20e7ee096be1598bc3bcda7693561cc87696305f81d9592735de0edfdc39688"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/multiblocks/immersiveengineering_mixer.json"
-hash = "8779211ff47729cd823d971fe83e45ca5d866737a47828d2bc295b0310190be1"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/multiblocks/immersiveengineering_radio_tower.json"
-hash = "68a19cac12cad888871875d21a3e565673dd150b93bbe0f62c1c27431a782413"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/multiblocks/immersiveengineering_refinery.json"
-hash = "50816aecefa661fcb3a95518bf44ac23ee6f1c02a48c26c990a2b732c8618d60"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/multiblocks/immersiveengineering_sawmill.json"
-hash = "70ec73313b6d4c5c85f715f95d20b3cb63d0c1fcc4baf3d02ccc3f619ad01ce9"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/multiblocks/immersiveengineering_shelf.json"
-hash = "1798bed9d9e9df77456a29c925f97d4b90178155991338f8fcddf1ccb086b22e"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/multiblocks/immersiveengineering_silo.json"
-hash = "7b39e63437d434adce5792f5e8aca6a8fcfcf4893422db2c75ea33b62ecc912b"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/multiblocks/immersiveengineering_squeezer.json"
-hash = "2888776ee277d2e691b85fa47b1bcce5733009d56538f450edcfe5e640fae1de"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/multiblocks/immersiveengineering_tank.json"
-hash = "b28223f279425011388d21dd21ded98a000f05d9287ebe0a117dba2accfe5734"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/multiblocks/immersivepetroleum_coker_unit.json"
-hash = "1a7e1483d2264793150e24f94163a2abd472b35dcbc3b1dcdbd6097dba382f0c"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/multiblocks/immersivepetroleum_derrick.json"
-hash = "0e9402f9c7a1c26901fb06f7f34cb06a8c936d05904fdd8a3a3d84291cb59069"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/multiblocks/immersivepetroleum_distillation_tower.json"
-hash = "7ce00f46f4ed624072788cdd9d6335f3aa715b05889e72371a1ce5d55b2fe2af"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/multiblocks/immersivepetroleum_hydrotreater.json"
-hash = "315687b6e5ee3ac66a0495c4affff491229c5954cccf446f5f608cb59ea6aa39"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/multiblocks/immersivepetroleum_oiltank.json"
-hash = "2b57cf1d99c5c96b2cb2a483ee9bfce8b455065d1ad3b0598ca82c992491a17c"
-
-[[files]]
-file = "kubejs/assets/emi/recipe/additions/multiblocks/immersivepetroleum_pumpjack.json"
-hash = "7eeac15ad8005a391d869a877816af442f8d07bcf6e08e20d24f31573eefa17a"
 
 [[files]]
 file = "kubejs/assets/emi/recipe/filters/jei_tags.json"
@@ -1941,6 +1837,10 @@ file = "kubejs/config/water_rates.json"
 hash = "7bb8f4c82569124c29f0a87b99e5dc3355c80b4e31c40982587134be02976272"
 
 [[files]]
+file = "kubejs/config/web_server.json"
+hash = "4a30c9be3f878a9b2ecf59f5e0ada934c9d7e390f09c232597a46d5b4e929a50"
+
+[[files]]
 file = "kubejs/data/actuallyadditions/loot_table/engineer_house.json"
 hash = "99a436127f4acb47b378af3c993e9486901c84149cf3a95a8fd2bb2bff95942b"
 
@@ -3010,7 +2910,7 @@ hash = "34c7b3309f57eae07a09b08e304c4c13dfa2bc5e6f75a6a712b6829920d2cbfd"
 
 [[files]]
 file = "kubejs/server_scripts/lib/vein_definitions.js"
-hash = "bcfe7e3238f4f0f28202f03479542fe4af407942a78d6e0e941ee9024a44b05f"
+hash = "e59c65687f84bd6f5561caedee46062e575c1f04ebc44c4db2c750a0e49fc8bf"
 
 [[files]]
 file = "kubejs/server_scripts/machines/animal_trap.js"
@@ -3238,7 +3138,7 @@ hash = "8fa7c2a23091f6f81d06ff117b164cbac896a530b8897fda8960196206c74bb6"
 
 [[files]]
 file = "kubejs/server_scripts/tags.js"
-hash = "bc10363b80c2a563e77f7d563c9934062a2334da324463c93564d30cc3a698e3"
+hash = "f73660f5b04e0e435dfbba4ead9e3e449ba6d8dc495b0c35a1ae581c68b622e0"
 
 [[files]]
 file = "kubejs/server_scripts/world/gamerules.js"
@@ -3246,7 +3146,7 @@ hash = "af1371adb55e7874912c3fc639d25548093111b27d8ebaa52e4736643e30e7c8"
 
 [[files]]
 file = "kubejs/server_scripts/world/loot.js"
-hash = "74cb2589f91f96b6116e43a475e7fc6fd88e9d810e12ece4916a14ad3828da02"
+hash = "f3287c7538f244568d8694eba445a4dbfca41e6031a9d6f6ed23e96d58c896a6"
 
 [[files]]
 file = "kubejs/server_scripts/world/veins.js"
@@ -3336,6 +3236,11 @@ hash = "b09c7ab7f444942bb3de1b8ff8ea4d83b30e19928a268c189eba9722e44059a5"
 metafile = true
 
 [[files]]
+file = "mods/advanced-peripherals.pw.toml"
+hash = "8ad9e191313985caddeb6716f795ada61cb0a509ba92a5d23c3ce80256bb05a5"
+metafile = true
+
+[[files]]
 file = "mods/advanced-rocketry-beyond.pw.toml"
 hash = "9ec870b13695bbdfc0911b3a83dd69029d7b96de2c05aa6b08386d04970551bf"
 metafile = true
@@ -3371,6 +3276,11 @@ hash = "3f910a2722d6884203aba5eee8f5c129ea3c2e0b78bc683b2d7b5604fec755f5"
 metafile = true
 
 [[files]]
+file = "mods/applied-cooking.pw.toml"
+hash = "8026ff2f3b648bd411df78e8c79f2c6c7e350d8393b5e04d7cd4b1e9cceb2c47"
+metafile = true
+
+[[files]]
 file = "mods/applied-energistics-2-wireless-terminals.pw.toml"
 hash = "3c20a0801a1a000e6f55deb28d3c9e6165b4370bff93c7d59b054413f72272e9"
 metafile = true
@@ -3378,6 +3288,16 @@ metafile = true
 [[files]]
 file = "mods/applied-energistics-2.pw.toml"
 hash = "7ef227b056ff62f602db935025c9bf106b22bf1d4b77568d956b71c810c24c23"
+metafile = true
+
+[[files]]
+file = "mods/applied-mekanistics.pw.toml"
+hash = "f15037bbd326999cb63b1267628f64c29ca3df1650c2276e492cb5ff88fbed7e"
+metafile = true
+
+[[files]]
+file = "mods/applied-replicatics.pw.toml"
+hash = "b4ab468e14dd7eee801517b31081b923317ad6f08264871d6278dba33ecb807b"
 metafile = true
 
 [[files]]
@@ -3406,6 +3326,11 @@ hash = "a08668f08c95c4c28f37aeb856d2201512154d4e0cc32f538962ddcc7c017edc"
 metafile = true
 
 [[files]]
+file = "mods/bellsandwhistles.pw.toml"
+hash = "84fd12a30b0fecc1df5c03b6ec1bcbd6263211e65e17f24075a54773af6bfaff"
+metafile = true
+
+[[files]]
 file = "mods/better-advanced-tooltips.pw.toml"
 hash = "9009bd5cdcdbc6bc47a7fbb203844d9a551accdd796877bdba5233ac14bbd513"
 metafile = true
@@ -3418,6 +3343,11 @@ metafile = true
 [[files]]
 file = "mods/bucketlib.pw.toml"
 hash = "ab8a7a9f9f3977624dddbc7f10344c45f52e39ec542f848a125aeaeca40369fa"
+metafile = true
+
+[[files]]
+file = "mods/building-gadgets.pw.toml"
+hash = "2ddd7b954c4a91910405e392b07f059c010dd092e9da096f381e925595ce741f"
 metafile = true
 
 [[files]]
@@ -3448,6 +3378,16 @@ metafile = true
 [[files]]
 file = "mods/collective.pw.toml"
 hash = "17fdb622181a0734da3ac975986c4bb2128fd49e6de914c9832413b8203dfa4b"
+metafile = true
+
+[[files]]
+file = "mods/common-capabilities.pw.toml"
+hash = "f0da6535d61dbbe5c7c62e970a3d2cb02ae4aecb70853f194dc6581374b9a7b8"
+metafile = true
+
+[[files]]
+file = "mods/compact-machines.pw.toml"
+hash = "a1673aee93d354f1e45ff9f0594e24a2440b1daa9a88039707c4a89eca94d420"
 metafile = true
 
 [[files]]
@@ -3486,6 +3426,16 @@ hash = "900880f684238d2489dc6859c354abc7b145c617dbdac42e1873604632b9c831"
 metafile = true
 
 [[files]]
+file = "mods/create-escalated.pw.toml"
+hash = "5e9ad200492c86a93fbb027518c352876e9b3eb362cbbeab63ae735ab6d96ee6"
+metafile = true
+
+[[files]]
+file = "mods/create-vibrant-vaults.pw.toml"
+hash = "edfc5cfd0224c45873c197c9352eadbe17171f737784581fe32ab963f59f27a3"
+metafile = true
+
+[[files]]
 file = "mods/create.pw.toml"
 hash = "4b0ca63279620ec9ba4c63820a9d4f9ceea9b717227137ea19e5c420c820f858"
 metafile = true
@@ -3493,6 +3443,11 @@ metafile = true
 [[files]]
 file = "mods/critters-and-companions.pw.toml"
 hash = "547016d47194fb9518c7736515faec3c9e34eb6fe7e421b5616acfa88481555b"
+metafile = true
+
+[[files]]
+file = "mods/cucumber.pw.toml"
+hash = "a1e99e73f9b3d71358832896d6a08d45c55b7a0037e00df69f98ba6880994341"
 metafile = true
 
 [[files]]
@@ -3516,6 +3471,16 @@ hash = "8d2093dd8c0acfab0a272a211e2590ff8406b1fb6d1a41d098053c7d16a08f4f"
 metafile = true
 
 [[files]]
+file = "mods/cyclops-core.pw.toml"
+hash = "ce4528e66e4fd6bc0825645e195739b15e14f7295ee81b91b6e7c23d83bf00f9"
+metafile = true
+
+[[files]]
+file = "mods/dank-storage.pw.toml"
+hash = "66532136ecc977fd404def815cd18254f5c619e126c1c2aabc5aded6e00f5e6b"
+metafile = true
+
+[[files]]
 file = "mods/dark-paintings.pw.toml"
 hash = "d23122c97b501ff3d1bc4992e911217e027177c17aa17256956b2e02e0254c4f"
 metafile = true
@@ -3523,6 +3488,11 @@ metafile = true
 [[files]]
 file = "mods/default-options.pw.toml"
 hash = "12602d5c4952c42a2390b1d78869777d81e37f0393188a3bb409ded91e18f373"
+metafile = true
+
+[[files]]
+file = "mods/dimstorage.pw.toml"
+hash = "d45218518bb5839d85e9d07673df031847030c1d4b683a163e63d36263ca3591"
 metafile = true
 
 [[files]]
@@ -3538,6 +3508,11 @@ metafile = true
 [[files]]
 file = "mods/easy-villagers.pw.toml"
 hash = "6c96305eaaddf8bb13c9454b7291ee884ebfef4c4b83649a5b99aa7fe1bd95d5"
+metafile = true
+
+[[files]]
+file = "mods/edivadlib.pw.toml"
+hash = "e2271f01117b2e3469832199b0830aacd678be821b4a4121fadd1805e0256195"
 metafile = true
 
 [[files]]
@@ -3576,6 +3551,16 @@ hash = "28d5c0cc35be79b14441223256cc4bceb6befe3cfd5e9c9c50824f4532a14789"
 metafile = true
 
 [[files]]
+file = "mods/energymeter.pw.toml"
+hash = "e7da97d1acbe4f127c819ac887aac30eef2c5868bd4ae1b801581867d4bff0c8"
+metafile = true
+
+[[files]]
+file = "mods/entangled.pw.toml"
+hash = "019d7c110e2fcf7c908d4f58c7abd29ac2adbd20631fa63d77cb35d8dd6c2a45"
+metafile = true
+
+[[files]]
 file = "mods/entityculling.pw.toml"
 hash = "1ab3015569c9134e2a24ea65416eaa90df056dc19a228b8e5885ee95e23673b5"
 metafile = true
@@ -3606,6 +3591,11 @@ hash = "ce332988cf7bf001e5589d3c42e5f59ba096fad100bff7036b06adae898286a2"
 metafile = true
 
 [[files]]
+file = "mods/extended-crafting.pw.toml"
+hash = "ed08e8b297001487853204ec4dfbda883f9568aef6f61c9ba4825bdcd2c90c4b"
+metafile = true
+
+[[files]]
 file = "mods/extended-industrialization.pw.toml"
 hash = "c73ba8ebeae1ea1092d724e4c30fc6d78471729be7a7aab097729842fb8285b9"
 metafile = true
@@ -3633,6 +3623,11 @@ metafile = true
 [[files]]
 file = "mods/flat-bedrock.pw.toml"
 hash = "d17382ebb5d2d2f7e56e9fbb71b4b9d7ec9a61134dec3de9ef8bfaab876c205a"
+metafile = true
+
+[[files]]
+file = "mods/flux-networks.pw.toml"
+hash = "ad8209e472d463c9fcd19ca708fcd9c1a4a1bc69c9f0ca22efeacb414e9ab7a8"
 metafile = true
 
 [[files]]
@@ -3766,6 +3761,41 @@ hash = "d47b1a067def057715d581ddaa88ea30357d85d9c85354b888b905b754e33325"
 metafile = true
 
 [[files]]
+file = "mods/integrated-crafting.pw.toml"
+hash = "a15650ac68edff73c415c790a6743fcd779dd94fd315ddbd6ae80ab5900ab142"
+metafile = true
+
+[[files]]
+file = "mods/integrated-dynamics.pw.toml"
+hash = "75b629f03ddbf314615a94416aaec1a3a3aa4e6fe35213cb0f4b8a7cd290d327"
+metafile = true
+
+[[files]]
+file = "mods/integrated-mekanism.pw.toml"
+hash = "ee74ba9c44c284fbbac9b4774f4e916a37867596681e008e7e0c0241d9a95317"
+metafile = true
+
+[[files]]
+file = "mods/integrated-nbt.pw.toml"
+hash = "0226a8de4fceeb92f088a113fa4c3eec252d2076655ace77cff7203e29abf8d5"
+metafile = true
+
+[[files]]
+file = "mods/integrated-scripting.pw.toml"
+hash = "b52be41b0fa1ed3e527796923dd5bd26344c30dd480ddea99d67ea64b7b1395a"
+metafile = true
+
+[[files]]
+file = "mods/integrated-terminals.pw.toml"
+hash = "37fe5d22a9014e6fee876dd87980000dd6dc84f07f97d7b11f0a19077d2be498"
+metafile = true
+
+[[files]]
+file = "mods/integrated-tunnels.pw.toml"
+hash = "777ff8c716e2eeabf074d3a7f75802ce15acb00538fa96ea554fbd1700fdce49"
+metafile = true
+
+[[files]]
 file = "mods/inventory-essentials.pw.toml"
 hash = "22c8ee8cf4a728f6f5892e9cc569e4b6fb689ca7af219ed5b56d8b6376730d39"
 metafile = true
@@ -3806,6 +3836,11 @@ hash = "fd6d935a0145a7992c3ba365c66f655c65587c9c812db55adab264144e11ce3f"
 metafile = true
 
 [[files]]
+file = "mods/just-enough-immersive-multiblocks.pw.toml"
+hash = "cb94b5548a9ed37b278fc9a951d6bc720406650a1df8e5a7b0319a646379ca3d"
+metafile = true
+
+[[files]]
 file = "mods/just-enough-mekanism-multiblocks.pw.toml"
 hash = "bbb880e43d194d68b3cd5916e7eb8886f3b15ba8a79845ff57f8492a37bcff6e"
 metafile = true
@@ -3823,6 +3858,11 @@ metafile = true
 [[files]]
 file = "mods/kubejs.pw.toml"
 hash = "031e809b62d4d70a66be3e68ab7deeffba17027bb785c83b95c6dcfd4a4e6a8d"
+metafile = true
+
+[[files]]
+file = "mods/laserio.pw.toml"
+hash = "0d7ce37fd00f170025118f0e3fbeef7f4e7147c332b1a5a4e924950eb5e36bc0"
 metafile = true
 
 [[files]]
@@ -3871,6 +3911,11 @@ hash = "d270c535152d5388823cbd3913a0f14b088ef14f91f9eec61444f1102d19bdc1"
 metafile = true
 
 [[files]]
+file = "mods/mekanism-ponders.pw.toml"
+hash = "7d8953b2d12d400bbe80315d0f019d814940f43748153dee213fdf59b4b1f3d2"
+metafile = true
+
+[[files]]
 file = "mods/mekanism-unleashed.pw.toml"
 hash = "ed7741d8542b29cfb3f2dc54e342d809c9fb1a9c4f8e0ce4a5f8cf95db86884e"
 metafile = true
@@ -3878,6 +3923,11 @@ metafile = true
 [[files]]
 file = "mods/mekanism.pw.toml"
 hash = "290b13afab94146d1159d821b73c8c98f5299b4df75fd28e826f9fd409e9bb40"
+metafile = true
+
+[[files]]
+file = "mods/merequester.pw.toml"
+hash = "a08d5ae03bad77fbbf6de663eeffbd04b4dc2fa08748466fe2aea6eeae1252c5"
 metafile = true
 
 [[files]]
@@ -3897,7 +3947,12 @@ metafile = true
 
 [[files]]
 file = "mods/mob-flow-utilities.pw.toml"
-hash = "a1a08beecce292cdd8525fe0f3b95371b1837d6f842d935be8cc6c50d518b68a"
+hash = "ad7f877e03d09cd3fea4a58018a8efa8424dafae47fb330bcece6f76ef720d57"
+metafile = true
+
+[[files]]
+file = "mods/modern-industrialization-sound-addon.pw.toml"
+hash = "82b6e45701f1b74163fe9ea4d3b61cff6da5bdccb66edcb36391380898edc173"
 metafile = true
 
 [[files]]
@@ -3918,6 +3973,11 @@ metafile = true
 [[files]]
 file = "mods/modular-machinery-reborn.pw.toml"
 hash = "979ab08eb187d2755755070ddc69d42846aaa2f66ed9f8fe65e6aa8831c1cbca"
+metafile = true
+
+[[files]]
+file = "mods/morph-o-tool.pw.toml"
+hash = "fa016a32853dc3a277090576e5271200713a937a174cc80c6fa17f097295bbf2"
 metafile = true
 
 [[files]]
@@ -3991,6 +4051,11 @@ hash = "3718e8a37d0dc2939cc350cce74bcb9c36b59f48baf4560e62804f7ca6478185"
 metafile = true
 
 [[files]]
+file = "mods/pipe-connector.pw.toml"
+hash = "7b1a5430629c9f5f6f26563548718e7bf0f9dd3a87c4bc35119b740941e74b39"
+metafile = true
+
+[[files]]
 file = "mods/placebo.pw.toml"
 hash = "1762970777e293ba6d7a6a7b43dde2ac87604820e0fd90dd712beb744d068266"
 metafile = true
@@ -4061,18 +4126,18 @@ hash = "af54074c641de32a7cdc300ae317cb098ffda612844e97b391d17f1a740fa12f"
 metafile = true
 
 [[files]]
-file = "mods/relics-mod.pw.toml"
-hash = "172fe59575e57fff2ffaf461532c74b6bb7b7ce499adefd72b4f4038cc6ac555"
-metafile = true
-
-[[files]]
-file = "mods/reliquified-artifacts.pw.toml"
-hash = "2e73f2341a22c41bf6f536663fee383515c26ba2e64fd94265ee0886a93e90b5"
-metafile = true
-
-[[files]]
 file = "mods/replication.pw.toml"
 hash = "e0d3db92ec5e25b1dbfb8f62b3d5c21008b37e09b90516fc8b8249d52a508666"
+metafile = true
+
+[[files]]
+file = "mods/resourceful-config.pw.toml"
+hash = "89d21f5da7fea8b1197c6e8e5215d45f7400844560e0f7c179d3c6145bd36a95"
+metafile = true
+
+[[files]]
+file = "mods/resourceful-lib.pw.toml"
+hash = "aa83553db30adc47f86010f6443340251323a62ee3f9415a0c4332cb6d502419"
 metafile = true
 
 [[files]]
@@ -4113,6 +4178,11 @@ metafile = true
 [[files]]
 file = "mods/searchables.pw.toml"
 hash = "b210b54498abff891f524a0ce32b7b81bfc88043604065bd4ece9e71c36427f4"
+metafile = true
+
+[[files]]
+file = "mods/security-craft.pw.toml"
+hash = "6da6b2be309785e5ab8e575010b4f30d66a717ace60b10748271333c09aba523"
 metafile = true
 
 [[files]]
@@ -4201,6 +4271,16 @@ hash = "e520ad446364dff7dd50896108a96140f3f5598b72003dade5b17308fa9ef2a9"
 metafile = true
 
 [[files]]
+file = "mods/super-factory-manager-retro.pw.toml"
+hash = "0c07983dce42753cbf1f4f88cdf472b935957645563f2eb8f89ca99e2b990d25"
+metafile = true
+
+[[files]]
+file = "mods/super-factory-manager.pw.toml"
+hash = "c2ce0fb5f77dad39fc9ef103b3a30a8131faa202ab344cb98b399f2704ba8bc2"
+metafile = true
+
+[[files]]
 file = "mods/supermartijn642s-config-lib.pw.toml"
 hash = "2e42245826ce70d4ad673addb0e5244da388841f1484f03ee5a9426ee33b2229"
 metafile = true
@@ -4218,6 +4298,11 @@ metafile = true
 [[files]]
 file = "mods/tectonic.pw.toml"
 hash = "3471aa37f60afd158148e97410c12fc3ab463a846c7d6bd227a1ebafec2223aa"
+metafile = true
+
+[[files]]
+file = "mods/tempad.pw.toml"
+hash = "1c7818890dda9f6d9eeba4642b83a6cbd5c7913acc2738b1c5ee092ee4aefe2e"
 metafile = true
 
 [[files]]
@@ -4251,6 +4336,11 @@ hash = "6e858314972147e4748f68e5ad8feb7039bfd8a885b952f9c3bf8d3a845e8dc9"
 metafile = true
 
 [[files]]
+file = "mods/transfer-labels.pw.toml"
+hash = "232a1ad346e632a9455647eb12961c3bea90883e43fd1f18e7bbf36f9b3c4b3d"
+metafile = true
+
+[[files]]
 file = "mods/trashslot.pw.toml"
 hash = "b1908d3251d722ec5c18f2483b8c56743d7cae91f644caa6d82e1b3b5b64f604"
 metafile = true
@@ -4268,6 +4358,11 @@ metafile = true
 [[files]]
 file = "mods/twigs.pw.toml"
 hash = "757a4a0665a8193e3a81d73836108e85a13d88f7f2a36ca8c39dbdd40f6a625f"
+metafile = true
+
+[[files]]
+file = "mods/underground-bunkers.pw.toml"
+hash = "72a76e8337198b32ba0941ce4b5d03dc29b4080ac7708e226c74b3fc9cd88d8b"
 metafile = true
 
 [[files]]

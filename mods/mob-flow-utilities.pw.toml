@@ -3,11 +3,11 @@ filename = "mobflowutilities-3.1.10.12-mc-1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/N2cTD3Ix/versions/cyqeE1Y8/mobflowutilities-3.1.10.12-mc-1.21.1.jar"
-hash-format = "sha512"
-hash = "dcf96e0734fabf416b696cb91566dba22df3e6a4eaf4373ec74ded128efc33800bd525a2e521cdfc4777cfea16b2c15e10a420ded13b8fcf72c15cf189ecb3da"
+hash-format = "sha1"
+hash = "874523f0c0877bfc875b42c87bfb054ae488b7cc"
+mode = "metadata:curseforge"
 
 [update]
-[update.modrinth]
-mod-id = "N2cTD3Ix"
-version = "cyqeE1Y8"
+[update.curseforge]
+file-id = 9817391
+project-id = 1287570
