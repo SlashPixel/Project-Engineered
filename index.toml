@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "TrashSlotSaveState.json"
+hash = "2ec0deeeafe6502f3a1592e81fa9b7c5918bfb014489897b5353665258c0ca4c"
+
+[[files]]
 file = "config/Mekanism/generators.toml"
 hash = "4c37ef4c4d541417aa617a7c68ce87c3ed10e91cf9554e7cc1429b0688074741"
 
@@ -138,7 +142,7 @@ hash = "a8113e6e767cc77e847db79533f31e9dc1bee529740961afe7fb86c13cae12c5"
 
 [[files]]
 file = "config/remi/remi.json"
-hash = "34b48d9329a643fd36867a15e5dbf6736760d6c9e2a01a23c28c2a212d524a47"
+hash = "5a3e1d072c8f9d51b8da819f7e1537d7983e3eafebc227c65e6670cb96fe50c4"
 
 [[files]]
 file = "config/remi/stack_groups/buckets.json"
@@ -162,7 +166,7 @@ hash = "3d29c198ea45de24f1c2581a6c504e32ba0a4d8afefc88dfcf6af16514395858"
 
 [[files]]
 file = "config/solcarrot-server.toml"
-hash = "0adff2ef17b8912e92dd2e9970cc56b8bd54643ec0851f6947d8b53ea844c782"
+hash = "e87eaca7efc09c4f3e4474ebf5c135ddce7226bb6e47dd5d0dec074aefcae73b"
 
 [[files]]
 file = "config/spark/config.json"
@@ -1754,7 +1758,7 @@ hash = "9bb0c762f67522f8c70a4d549de06219ff238f5b2f3643cd5705f95da081440b"
 
 [[files]]
 file = "kubejs/assets/pneumaticcraft/lang/en_us.json"
-hash = "ef9bf283a63719c889af01eaaba6bedc0a664f7d2b28e3f7f831ff872697d83f"
+hash = "a9ba40358f8530a332c54555a5dd97bd5aab6d0aaa6b72284c27e630761e33f4"
 
 [[files]]
 file = "kubejs/assets/productivemetalworks/lang/en_us.json"
@@ -1838,7 +1842,7 @@ hash = "7bb8f4c82569124c29f0a87b99e5dc3355c80b4e31c40982587134be02976272"
 
 [[files]]
 file = "kubejs/config/web_server.json"
-hash = "3ac083adcfb98e0417681b1318abf9aeb24c8bdac268a6f070bd2eebfa7254ff"
+hash = "4a30c9be3f878a9b2ecf59f5e0ada934c9d7e390f09c232597a46d5b4e929a50"
 
 [[files]]
 file = "kubejs/data/actuallyadditions/loot_table/engineer_house.json"
@@ -2869,6 +2873,14 @@ file = "kubejs/data/oritech/worldgen/configured_feature/resource_node_rare.json"
 hash = "9ddd2403ac610fa3a39cfdfdb410fe664c1fa2840bdf5dd54544dcc63fe15038"
 
 [[files]]
+file = "kubejs/data/pneumaticcraft/neoforge/biome_modifier/oil_lake_surface.json"
+hash = "d47a9327525c734da68f9c5659e4ae15157e8d2cb691c9b910b00e572825cb6e"
+
+[[files]]
+file = "kubejs/data/pneumaticcraft/neoforge/biome_modifier/oil_lake_underground.json"
+hash = "d47a9327525c734da68f9c5659e4ae15157e8d2cb691c9b910b00e572825cb6e"
+
+[[files]]
 file = "kubejs/data/projectengineered/pollution_emitters/boilers.json"
 hash = "4491cd096f200db974bae89c42f0d7ee3d93db6ac24f9f882250bce006a5827a"
 
@@ -3134,7 +3146,7 @@ hash = "0e506e659c521a0726c0cf679de4a47c034c0c5c9a94a82b4e1f52bbbd029458"
 
 [[files]]
 file = "kubejs/server_scripts/starter_tome.js"
-hash = "8fa7c2a23091f6f81d06ff117b164cbac896a530b8897fda8960196206c74bb6"
+hash = "bd8c6037dbb86c40b54d7da4889ee4aecf1759631c44d408f4fa0eeb1e59c249"
 
 [[files]]
 file = "kubejs/server_scripts/tags.js"
@@ -3438,11 +3450,6 @@ metafile = true
 [[files]]
 file = "mods/create.pw.toml"
 hash = "4b0ca63279620ec9ba4c63820a9d4f9ceea9b717227137ea19e5c420c820f858"
-metafile = true
-
-[[files]]
-file = "mods/critters-and-companions.pw.toml"
-hash = "547016d47194fb9518c7736515faec3c9e34eb6fe7e421b5616acfa88481555b"
 metafile = true
 
 [[files]]

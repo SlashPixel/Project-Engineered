@@ -41,6 +41,11 @@ node_modules/
 !config/actuallyadditions-common.toml
 !config/custommachinery-common.toml
 !config/create-server.toml
+!config/integrateddynamics-common.toml
+!config/Advancedperipherals/
+config/Advancedperipherals/*
+!config/Advancedperipherals/world.toml
+!config/securitycraft-server.toml
 !config/create-client.toml
 !config/moonlight-client.toml
 !config/supplementaries-client.toml

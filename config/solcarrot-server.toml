@@ -28,8 +28,6 @@ blacklist = [
     "nuclearcraftneohaul:ground_cocoa_nibs",
     "nuclearcraftneohaul:unsweetened_chocolate",
     "pamhc2crops:papyrusitem",
-    "crittersandcompanions:koi_fish",
-    "crittersandcompanions:acorn",
     "artifacts:eternal_steak",
     "artifacts:everlasting_beef",
 ]
