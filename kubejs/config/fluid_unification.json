@@ -1,0 +1,150 @@
+{
+  "pneumaticcraft:kerosene": [
+    "immersivepetroleum:kerosene"
+  ],
+  "pneumaticcraft:gasoline": [
+    "immersivepetroleum:gasoline"
+  ],
+  "pneumaticcraft:diesel": [
+    "immersivepetroleum:diesel",
+    "modern_industrialization:diesel",
+    "oritech:still_diesel"
+  ],
+  "industrialforegoing:essence": [
+    "pneumaticcraft:memory_essence",
+    "enderio:fluid_xp_juice_still",
+    "justdirethings:xp_fluid_source",
+    "justdirethings:xp_fluid_flowing",
+    "mobflowutilities:liquid_xp",
+    "mobflowutilities:liquid_xp_flowing",
+    "sophisticatedcore:xp_still"
+  ],
+  "immersiveengineering:creosote": [
+    "modern_industrialization:creosote"
+  ],
+  "create:honey": [
+    "extended_industrialization:honey"
+  ],
+  "immersivepetroleum:crudeoil": [
+    "pneumaticcraft:oil",
+    "modern_industrialization:crude_oil",
+    "oritech:still_oil"
+  ],
+  "immersivepetroleum:naphtha": [
+    "modern_industrialization:naphtha",
+    "oritech:still_naphtha"
+  ],
+  "modern_industrialization:lubricant": [
+    "immersivepetroleum:lubricant",
+    "pneumaticcraft:lubricant"
+  ],
+  "pneumaticcraft:ethanol": [
+    "modern_industrialization:ethanol",
+    "immersiveengineering:ethanol"
+  ],
+  "modern_industrialization:plant_oil": [
+    "immersiveengineering:plantoil"
+  ],
+  "productivemetalworks:meat": [
+    "industrialforegoing:meat"
+  ],
+  "productivemetalworks:molten_redstone": [
+    "modern_industrialization:molten_redstone"
+  ],
+  "modern_industrialization:sulfuric_acid": [
+    "mekanism:sulfuric_acid",
+    "mekanism:flowing_sulfuric_acid",
+    "nuclearcraftneohaul:sulfuric_acid",
+    "oritech:still_sulfuric_acid"
+  ],
+  "modern_industrialization:hydrogen": [
+    "mekanism:hydrogen",
+    "mekanism:flowing_hydrogen",
+    "nuclearcraftneohaul:hydrogen",
+    "adv_rocketry:hydrogen",
+    "adv_rocketry:flowing_hydrogen"
+  ],
+  "modern_industrialization:oxygen": [
+    "mekanism:oxygen",
+    "mekanism:flowing_oxygen",
+    "nuclearcraftneohaul:oxygen",
+    "adv_rocketry:oxygen",
+    "adv_rocketry:flowing_oxygen"
+  ],
+  "modern_industrialization:nitrogen": [
+    "nuclearcraftneohaul:nitrogen",
+    "adv_rocketry:nitrogen",
+    "adv_rocketry:flowing_nitrogen"
+  ],
+  "modern_industrialization:helium": [
+    "nuclearcraftneohaul:helium",
+    "adv_rocketry:helium",
+    "adv_rocketry:flowing_helium"
+  ],
+  "modern_industrialization:methane": [
+    "nuclearcraftneohaul:methane",
+    "adv_rocketry:methane",
+    "adv_rocketry:flowing_methane"
+  ],
+  "modern_industrialization:steam": [
+    "mekanism:steam",
+    "mekanism:flowing_steam",
+    "nuclearcraftneohaul:steam",
+    "oritech:still_steam",
+    "oritech:flowing_steam"
+  ],
+  "mekanism:heavy_water": [
+    "modern_industrialization:heavy_water"
+  ],
+  "mekanismgenerators:deuterium": [
+    "modern_industrialization:deuterium",
+    "nuclearcraftneohaul:deuterium"
+  ],
+  "mekanismgenerators:tritium": [
+    "modern_industrialization:tritium",
+    "nuclearcraftneohaul:tritium"
+  ],
+  "modern_industrialization:helium_3": [
+    "nuclearcraftneohaul:helium_3",
+    "adv_rocketry:helium3",
+    "adv_rocketry:flowing_helium3"
+  ],
+  "modern_industrialization:chlorine": [
+    "mekanism:chlorine",
+    "mekanism:flowing_chlorine"
+  ],
+  "nuclearcraftneohaul:ammonia": [
+    "adv_rocketry:ammonia",
+    "adv_rocketry:flowing_ammonia"
+  ],
+  "mekanism:brine": [
+    "adv_rocketry:brine",
+    "adv_rocketry:flowing_brine"
+  ],
+  "mekanism:ethene": [
+    "nuclearcraftneohaul:ethene"
+  ],
+  "nuclearcraftneohaul:lithium": [
+    "mekanism:lithium",
+    "mekanism:flowing_lithium"
+  ],
+  "nuclearcraftneohaul:sodium": [
+    "mekanism:sodium",
+    "mekanism:flowing_sodium"
+  ],
+  "oritech:still_biofuel": [
+    "industrialforegoing:biofuel"
+  ],
+  "nuclearcraftneohaul:hydrofluoric_acid": [
+    "mekanism:hydrofluoric_acid",
+    "mekanism:flowing_hydrofluoric_acid"
+  ],
+  "nuclearcraftneohaul:sulfur_dioxide": [
+    "mekanism:sulfur_dioxide",
+    "mekanism:flowing_sulfur_dioxide"
+  ],
+  "nuclearcraftneohaul:sulfur_trioxide": [
+    "mekanism:sulfur_trioxide",
+    "mekanism:flowing_sulfur_trioxide"
+  ]
+}

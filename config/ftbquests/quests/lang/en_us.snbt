@@ -3,7 +3,15 @@
 	chapter.6F2091602B05064C.title: "Tiers"
 	chapter_group.58B1F0F3D1317E3B.title: "Tiers"
 	file.0000000000000001.title: "Project: Engineered"
-	quest.1D8ACB9E83E871EC.quest_subtitle: "Welcome to the Stone Age!"
+	quest.01B3452978C6F0D9.quest_desc: ["You're going to need to find some limestone. If you come across any while exploring make sure to take note of it! You're going to need it a lot to make mortar in the early game."]
+	quest.1D8ACB9E83E871EC.quest_desc: ["Welcome to the Stone Age! In this tier, you will learning some of the mechanics of the pack and start progressing towards the milestone of this chapter: a steam boiler! To get started you should create a crude knife out of flint."]
+	quest.1D8ACB9E83E871EC.quest_subtitle: "I should start getting some tools, let me fashion a crude knife from some flint."
 	quest.1D8ACB9E83E871EC.title: "Getting Started"
 	quest.3A3859ED61D58A91.title: "Welcome to Project: Engineered"
+	quest.3D66F76EACF15F76.quest_desc: ["This pack revamps a lot of mechanics and machines from the vanilla modded experience. You will not be able to craft a furnace just yet as you need mortar to create stone bricks and the vanilla furnace has been replaced with a custom multiblock. You should probably start with a campfire for now."]
+	quest.3D66F76EACF15F76.quest_subtitle: "Should probably get a fire going..."
+	quest.6512D8D430935253.quest_desc: ["Silent Gear lets you make upgradable, modular tools that don't get destroyed when they break. You can easily swap in parts in the future. Later, you can make reusable blueprints but for now you're going to need to make some template boards. "]
+	quest.654B72FAEC0B9C27.quest_desc: ["You might have noticed by now that there is no infinite water. You can use a Rain Barrel to collect water even if it doesn't rain. Unfortunately you will not be able to pipe out fluid from the barrel."]
+	quest.654B72FAEC0B9C27.quest_subtitle: "I should start collecting some rain water."
+	quest.667B01B1CBE34D73.quest_desc: ["Use any pickaxe material (in this case wood) with the pickaxe template to create a pickaxe head. Then combine it with a stick to create a pickaxe."]
 }

@@ -1,0 +1,35 @@
+{
+  "mod_priorities": [
+    "mekanism",
+    "ae2",
+    "ftbmaterials"
+  ],
+  "priority_overrides": {
+    "c:dusts/ender_pearl": "ae2"
+  },
+  "stone_variants": [],
+  "tags": [
+    "c:crystals/{material}",
+    "c:ingots/refined_obsidian",
+    "c:nuggets/refined_obsidian",
+    "c:dusts/refined_obsidian",
+    "c:storage_blocks/refined_obsidian",
+    "c:ingots/refined_glowstone",
+    "c:nuggets/refined_glowstone",
+    "c:dusts/refined_glowstone",
+    "c:storage_blocks/refined_glowstone",
+    "c:dusts/charcoal",
+    "c:storage_blocks/charcoal",
+    "c:dusts/wood",
+    "c:dusts/ender_pearl"
+  ],
+  "ignored_tags": [],
+  "ignored_items": [],
+  "ignored_recipe_types": [
+    "cucumber:shaped_tag"
+  ],
+  "ignored_recipe_ids": [],
+  "recipe_viewer_hiding": true,
+  "loot_unification": false,
+  "ignored_loot_tables": []
+}

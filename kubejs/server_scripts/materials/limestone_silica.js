@@ -1,4 +1,16 @@
 ServerEvents.recipes(() => {
+  hp.grinding('grinding/limestone_to_dust', {
+    in: 'create:limestone',
+    out: 'modern_industrialization:limestone_dust',
+    time: 16
+  });
+
+  hp.grinding('grinding/sand_to_silica_dust', {
+    in: 'minecraft:sand',
+    out: 'modern_industrialization:silica_dust',
+    time: 16
+  });
+
   mi.forge_hammer('forge_hammer/limestone_to_dust', {
     damage: 20,
     in: 'create:limestone',

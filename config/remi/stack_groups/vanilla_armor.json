@@ -1,0 +1,6 @@
+{
+  "id": "project_engineered:vanilla_armor",
+  "type": "remi:regex",
+  "name": "Vanilla Armor",
+  "regex": "minecraft:.*_(helmet|chestplate|leggings|boots)"
+}

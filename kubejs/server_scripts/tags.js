@@ -6,7 +6,7 @@ const C_BLOCK_TAGS = [
 const C_ITEM_TAGS = [
   { tag: 'c:carbs/rice', values: ['farmersdelight:rice'] },
   { tag: 'c:crops', values: ['#c:crops/linseed', '#c:crops/wild_flax'] },
-  { tag: 'c:crops/coffee', values: ['pamhc2crops:coffeebeanitem'] },
+  { tag: 'c:crops/coffee', values: ['actuallyadditions:coffee_beans'] },
   { tag: 'c:crops/coffeebean', values: ['actuallyadditions:coffee_beans'] },
   {
     tag: 'c:crops/flax',
@@ -14,7 +14,7 @@ const C_ITEM_TAGS = [
     remove: ['pamhc2crops:flaxitem', 'supplementaries:flax']
   },
   { tag: 'c:crops/linseed', values: ['pamhc2crops:flaxitem'] },
-  { tag: 'c:crops/rice', values: ['actuallyadditions:rice_seeds'] },
+  { tag: 'c:crops/rice', values: ['farmersdelight:rice'] },
   { tag: 'c:crops/wild_flax', values: ['supplementaries:flax'] },
   { tag: 'c:dough', values: ['create:dough'] },
   { tag: 'c:dusts/flour', values: ['create:wheat_flour'] },
@@ -70,6 +70,21 @@ const CREATE_BLOCK_TAGS = [
 ];
 
 const CREATE_FLUID_TAGS = [{ tag: 'create:fan_processing_catalysts/blasting', replace: true }];
+
+const C_FLUID_TAGS = [
+  {
+    tag: 'c:plantoil',
+    values: ['modern_industrialization:plant_oil'],
+    remove: ['horsepowered:seed_oil', 'horsepowered:flowing_seed_oil', 'pneumaticcraft:vegetable_oil']
+  },
+  { tag: 'c:crude_oil', values: ['oritech:still_oil'] },
+  { tag: 'c:helium_3', values: ['adv_rocketry:helium3', 'adv_rocketry:flowing_helium3'] },
+  { tag: 'c:seed_oil', values: ['horsepowered:seed_oil', 'horsepowered:flowing_seed_oil'] },
+  { tag: 'c:vegetable_oil', values: ['pneumaticcraft:vegetable_oil'] },
+  { tag: 'c:diesel', remove: ['immersivepetroleum:diesel_sulfur'] },
+  { tag: 'c:biodiesel', remove: ['pneumaticcraft:biodiesel', 'immersiveengineering:biodiesel'] },
+  { tag: 'c:high_power_biodiesel', remove: ['immersiveengineering:high_power_biodiesel'] }
+];
 
 const STONE_TIER_ORES = ['#c:ores/copper', '#c:ores/iron', '#c:ores/tin'];
 
@@ -147,10 +162,10 @@ const KNIFE_ITEM_TAGS = [
 
 const FOOD_ITEM_TAGS = [
   { tag: 'c:bread', values: ['pneumaticcraft:sourdough_bread'] },
-  { tag: 'c:chocolatebar', values: ['create:bar_of_chocolate', 'nuclearcraftneohaul:milk_chocolate'] },
+  { tag: 'c:chocolatebar', values: ['pamhc2foodcore:chocolatebaritem'] },
   { tag: 'c:drinks/milk', values: ['pamhc2foodcore:freshmilkitem'] },
   { tag: 'c:foods/raw_beef', values: ['pamhc2foodcore:groundbeefitem'], remove: ['farmersdelight:minced_beef'] },
-  { tag: 'c:groundmeats/groundbeef', values: ['farmersdelight:minced_beef'] },
+  { tag: 'c:groundmeats/groundbeef', values: ['pamhc2foodcore:groundbeefitem'] },
   { tag: 'c:marshmallow', values: ['pamhc2foodcore:marshmellowsitem', 'nuclearcraftneohaul:marshmallow'] },
   { tag: 'c:milk', values: ['farmersdelight:milk_bottle'] },
   { tag: 'c:pasta', values: ['farmersdelight:raw_pasta'] },
@@ -266,7 +281,7 @@ ServerEvents.tags('block', event => {
 });
 
 ServerEvents.tags('fluid', event => {
-  [CREATE_FLUID_TAGS].forEach(tags => tags.forEach(entry => applyTag(event, entry)));
+  [CREATE_FLUID_TAGS, C_FLUID_TAGS].forEach(tags => tags.forEach(entry => applyTag(event, entry)));
 });
 
 ServerEvents.tags('item', event => {

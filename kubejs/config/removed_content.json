@@ -48,7 +48,8 @@
         "actuallyadditions:paxel_crystal_white",
         "actuallyadditions:paxel_crystal_green",
         "actuallyadditions:crusher",
-        "actuallyadditions:crusher_double"
+        "actuallyadditions:crusher_double",
+        "actuallyadditions:powered_furnace"
       ],
       "recipes": [
         "actuallyadditions:crusher",
@@ -96,7 +97,11 @@
         "actuallyadditions:iron_aiot",
         "actuallyadditions:netherite_aiot",
         "actuallyadditions:stone_aiot",
-        "actuallyadditions:wooden_aiot"
+        "actuallyadditions:wooden_aiot",
+        "actuallyadditions:rice_seeds",
+        "actuallyadditions:compat/cloche_rice",
+        "actuallyadditions:powered_furnace",
+        "actuallyadditions:reset/powered_furnace"
       ]
     },
     "adv_rocketry": {
@@ -191,6 +196,7 @@
         "enderio:vibrant_photovoltaic_module"
       ],
       "recipes": [
+        "enderio:sag_milling/ender_pearl",
         "enderio:erase_soul_engine",
         "enderio:soul_engine",
         "enderio:soulbinding/soul_engine",
@@ -343,7 +349,8 @@
         "horsepowered:hand_grindstone",
         "horsepowered:generator",
         "horsepowered:chopping_block",
-        "horsepowered:creative_battery"
+        "horsepowered:creative_battery",
+        "horsepowered:granite_anvil"
       ],
       "recipes": [
         "horsepowered:crafting/flint_and_tinder",
@@ -354,7 +361,8 @@
         "horsepowered:crafting/hand_grindstone",
         "horsepowered:crafting/generator",
         "horsepowered:crafting/chopping_block",
-        "horsepowered:compat/farmersdelight/chopping/beef_to_minced"
+        "horsepowered:compat/farmersdelight/chopping/beef_to_minced",
+        "horsepowered:crafting/granite_anvil"
       ]
     },
     "hostilenetworks": {
@@ -403,7 +411,9 @@
         "immersiveengineering:armor_steel_leggings",
         "immersiveengineering:axe_steel",
         "immersiveengineering:hoe_steel",
-        "immersiveengineering:shovel_steel"
+        "immersiveengineering:shovel_steel",
+        "immersiveengineering:biodiesel_bucket",
+        "immersiveengineering:high_power_biodiesel_bucket"
       ],
       "recipes": [
         "immersiveengineering:arc_recycling_list",
@@ -477,8 +487,6 @@
         "immersiveengineering:smelting/nugget_steel_recycle_axe_from_blasting",
         "immersiveengineering:smelting/nugget_steel_recycle_shovel",
         "immersiveengineering:smelting/nugget_steel_recycle_shovel_from_blasting",
-        "immersiveengineering:smelting/nugget_steel_recycle_hoe",
-        "immersiveengineering:smelting/nugget_steel_recycle_hoe_from_blasting",
         "immersiveengineering:smelting/nugget_steel_recycle_steel_helmet",
         "immersiveengineering:smelting/nugget_steel_recycle_steel_helmet_from_blasting",
         "immersiveengineering:smelting/nugget_steel_recycle_steel_chestplate",
@@ -492,7 +500,15 @@
         "immersiveengineering:thermoelectric/ice",
         "immersiveengineering:thermoelectric/snow",
         "immersiveengineering:thermoelectric/magma",
-        "immersiveengineering:thermoelectric/uranium"
+        "immersiveengineering:thermoelectric/uranium",
+        "immersiveengineering:refinery/biodiesel",
+        "immersiveengineering:refinery/high_power_biodiesel",
+        "immersiveengineering:generator_fuel/biodiesel",
+        "immersiveengineering:generator_fuel/high_power_biodiesel"
+      ],
+      "fluids": [
+        "immersiveengineering:biodiesel",
+        "immersiveengineering:high_power_biodiesel"
       ]
     },
     "industrialforegoing": {
@@ -516,7 +532,11 @@
         "industrialforegoing:mycelial_slimey",
         "industrialforegoing:pitiful_generator",
         "industrialforegoing:infinity_drill",
-        "industrialforegoing:infinity_saw"
+        "industrialforegoing:infinity_saw",
+        "industrialforegoing:biofuel_generator",
+        "industrialforegoing:resourceful_furnace",
+        "industrialforegoing:bioreactor",
+        "industrialforegoing:biofuel_bucket"
       ],
       "recipes": [
         "industrialforegoing:mycelial_crimed",
@@ -538,7 +558,13 @@
         "industrialforegoing:dissolution_chamber/mycelial_reactor",
         "industrialforegoing:pitiful_generator",
         "industrialforegoing:dissolution_chamber/infinity_drill",
-        "industrialforegoing:dissolution_chamber/infinity_saw"
+        "industrialforegoing:dissolution_chamber/infinity_saw",
+        "industrialforegoing:biofuel_generator",
+        "industrialforegoing:resourceful_furnace",
+        "industrialforegoing:bioreactor"
+      ],
+      "fluids": [
+        "industrialforegoing:biofuel"
       ]
     },
     "justdirethings": {
@@ -1039,10 +1065,14 @@
     },
     "mekanismgenerators": {
       "items": [
-        "mekanismgenerators:wind_generator"
+        "mekanismgenerators:wind_generator",
+        "mekanismgenerators:heat_generator",
+        "mekanismgenerators:bio_generator"
       ],
       "recipes": [
-        "mekanismgenerators:generator/wind"
+        "mekanismgenerators:generator/wind",
+        "mekanismgenerators:generator/heat",
+        "mekanismgenerators:generator/bio"
       ]
     },
     "minecraft": {
@@ -1066,7 +1096,9 @@
         "modern_industrialization:steel_furnace",
         "modern_industrialization:steel_cutting_machine",
         "modern_industrialization:steel_water_pump",
-        "modern_industrialization:steam_mining_drill"
+        "modern_industrialization:steam_mining_drill",
+        "modern_industrialization:steel_compressor",
+        "modern_industrialization:steel_mixer"
       ],
       "recipes": [
         "modern_industrialization:electric_age/transformer/ev_supra/down_asbl",
@@ -1151,7 +1183,19 @@
         "modern_industrialization:materials/titanium/compressor/plate",
         "modern_industrialization:materials/titanium/compressor/ring",
         "modern_industrialization:materials/tungsten/compressor/main",
-        "modern_industrialization:tools/steam_mining_drill"
+        "modern_industrialization:tools/steam_mining_drill",
+        "modern_industrialization:upgrade/craft/steel/compressor",
+        "modern_industrialization:upgrade/packer/steel/compressor",
+        "modern_industrialization:upgrade/unpacker/steel/compressor",
+        "modern_industrialization:steam_age/steel/compressor_asbl",
+        "modern_industrialization:assembler_generated/steam_age/steel/compressor",
+        "modern_industrialization:upgrade/craft/steel/mixer",
+        "modern_industrialization:upgrade/packer/steel/mixer",
+        "modern_industrialization:upgrade/unpacker/steel/mixer",
+        "modern_industrialization:steam_age/steel/mixer_asbl",
+        "modern_industrialization:assembler_generated/steam_age/steel/mixer",
+        "modern_industrialization:materials/coke/craft/block_from_gem",
+        "modern_industrialization:materials/coke/craft/gem_from_block"
       ]
     },
     "nuclearcraftneohaul": {
@@ -1202,7 +1246,8 @@
         "nuclearcraftneohaul:solar_panel_basic",
         "nuclearcraftneohaul:solar_panel_advanced",
         "nuclearcraftneohaul:solar_panel_elite",
-        "nuclearcraftneohaul:solar_panel_du"
+        "nuclearcraftneohaul:solar_panel_du",
+        "nuclearcraftneohaul:nuclear_furnace"
       ],
       "recipes": [
         "nuclearcraftneohaul:alloy_furnace/steel_alloy",
@@ -1249,7 +1294,8 @@
         "nuclearcraftneohaul:solar_panel_basic",
         "nuclearcraftneohaul:solar_panel_advanced",
         "nuclearcraftneohaul:solar_panel_elite",
-        "nuclearcraftneohaul:solar_panel_du"
+        "nuclearcraftneohaul:solar_panel_du",
+        "nuclearcraftneohaul:nuclear_furnace"
       ]
     },
     "oritech": {
@@ -1273,7 +1319,24 @@
         "oritech:hand_drill",
         "oritech:chainsaw",
         "oritech:promethium_pickaxe",
-        "oritech:big_solar_panel_block"
+        "oritech:big_solar_panel_block",
+        "oritech:bio_generator_block",
+        "oritech:powered_furnace_block",
+        "oritech:pulverizer_block",
+        "oritech:reactor_controller",
+        "oritech:reactor_wall",
+        "oritech:reactor_rod",
+        "oritech:reactor_double_rod",
+        "oritech:reactor_quad_rod",
+        "oritech:reactor_vent",
+        "oritech:reactor_reflector",
+        "oritech:reactor_heat_pipe",
+        "oritech:reactor_condenser",
+        "oritech:reactor_fuel_port",
+        "oritech:reactor_absorber_port",
+        "oritech:reactor_energy_port",
+        "oritech:reactor_redstone_port",
+        "oritech:still_biofuel_bucket"
       ],
       "recipes": [
         "oritech:crafting/lavagen",
@@ -1324,7 +1387,43 @@
         "oritech:biomass_blockblock",
         "oritech:biomass_blockblockinv",
         "oritech:assembler/solidbiofuel",
-        "oritech:crafting/solar"
+        "oritech:crafting/solar",
+        "oritech:compat/energizedpower/assemblingmachine/superconductor",
+        "oritech:crafting/biogen",
+        "oritech:crafting/electricfurnace",
+        "oritech:crafting/electricfurnacealt",
+        "oritech:crafting/pulverizer",
+        "oritech:crafting/pulverizeralt",
+        "oritech:crafting/controller",
+        "oritech:crafting/reactorplatingcrafting",
+        "oritech:crafting/singlerod",
+        "oritech:crafting/doublerod",
+        "oritech:crafting/quadrod",
+        "oritech:crafting/reactorvent",
+        "oritech:crafting/reflector",
+        "oritech:crafting/reactorheatpipe",
+        "oritech:crafting/condenser",
+        "oritech:crafting/fuelport",
+        "oritech:crafting/absorberport",
+        "oritech:crafting/energyport",
+        "oritech:crafting/redstoneport",
+        "oritech:assembler/reactorplatingalt",
+        "oritech:centrifuge/fluid/biofuel",
+        "oritech:centrifuge/fluid/compat/industrialforegoing/turbofuel",
+        "oritech:fuelgen/compat/industrialforegoing/biofuel",
+        "oritech:compat/actuallyadditions/fuel/biofuel",
+        "oritech:compat/actuallyadditions/pressing/biomass",
+        "oritech:refinery/biodiesel",
+        "oritech:compat/productivemetalworks/alloying/biosteel",
+        "oritech:compat/productivemetalworks/alloying/turbofuel",
+        "oritech:compat/productivemetalworks/casting/block/biomass",
+        "oritech:compat/productivemetalworks/casting/bucket/biofuel",
+        "oritech:compat/productivemetalworks/casting/glob/biomass",
+        "oritech:compat/productivemetalworks/melting/block/bio",
+        "oritech:compat/productivemetalworks/melting/glob/bio"
+      ],
+      "fluids": [
+        "oritech:still_biofuel"
       ]
     },
     "pamhc2crops": {
@@ -1346,7 +1445,10 @@
         "pamhc2crops:coffeebeanseeditem",
         "pamhc2crops:onionseeditem",
         "pamhc2crops:riceseeditem",
-        "pamhc2crops:bread_grain"
+        "pamhc2crops:bread_grain",
+        "pamhc2crops:cabbageseeditem",
+        "pamhc2crops:canolaseeditem",
+        "pamhc2crops:tomatoseeditem"
       ]
     },
     "pamhc2foodcore": {
@@ -1395,7 +1497,11 @@
         "pneumaticcraft:medium_tank",
         "pneumaticcraft:large_tank",
         "pneumaticcraft:huge_tank",
-        "pneumaticcraft:wheat_flour"
+        "pneumaticcraft:wheat_flour",
+        "pneumaticcraft:fluid_mixer",
+        "pneumaticcraft:biodiesel_bucket",
+        "pneumaticcraft:refinery",
+        "pneumaticcraft:refinery_output"
       ],
       "recipes": [
         "pneumaticcraft:seismic_sensor",
@@ -1405,7 +1511,20 @@
         "pneumaticcraft:large_tank",
         "pneumaticcraft:huge_tank",
         "pneumaticcraft:pressure_chamber/wheat_flour",
-        "pneumaticcraft:explosion_crafting/wheat_flour"
+        "pneumaticcraft:explosion_crafting/wheat_flour",
+        "pneumaticcraft:fluid_mixer",
+        "pneumaticcraft:fluid_mixer/biodiesel",
+        "pneumaticcraft:fluid_mixer/mix_obsidian",
+        "pneumaticcraft:thermo_plant/plastic_from_biodiesel",
+        "pneumaticcraft:thermo_plant/lubricant_from_biodiesel",
+        "pneumaticcraft:refinery",
+        "pneumaticcraft:refinery_output",
+        "pneumaticcraft:refinery/oil_2",
+        "pneumaticcraft:refinery/oil_3",
+        "pneumaticcraft:refinery/oil_4"
+      ],
+      "fluids": [
+        "pneumaticcraft:biodiesel"
       ]
     },
     "productivemetalworks": {
@@ -1616,14 +1735,31 @@
         "aquaculture:neptunium_boots"
       ],
       "recipes": [
-        "aquaculture:neptunium_ingot_from_blasting"
+        "aquaculture:neptunium_ingot_from_blasting",
+        "aquaculture:neptunes_bounty",
+        "aquaculture:neptunium_axe",
+        "aquaculture:neptunium_boots",
+        "aquaculture:neptunium_bow",
+        "aquaculture:neptunium_chestplate",
+        "aquaculture:neptunium_fillet_knife",
+        "aquaculture:neptunium_fishing_rod",
+        "aquaculture:neptunium_helmet",
+        "aquaculture:neptunium_hoe",
+        "aquaculture:neptunium_leggings",
+        "aquaculture:neptunium_pickaxe",
+        "aquaculture:neptunium_shovel",
+        "aquaculture:neptunium_sword"
       ]
     },
     "create": {
       "items": [
-        "create:bar_of_chocolate"
+        "create:bar_of_chocolate",
+        "create:chocolate_bucket",
+        "create:honey_bucket"
       ],
-      "recipes": []
+      "recipes": [
+        "create:emptying/honey_bottle"
+      ]
     },
     "geolosys": {
       "items": [
@@ -1680,12 +1816,27 @@
         "geolosys:smelting/gold_nugget_from_poor_cluster_smelting",
         "geolosys:smelting/netherite_scrap_from_cluster_smelting"
       ]
+    },
+    "integrateddynamics": {
+      "items": [
+        "integrateddynamics:coal_generator"
+      ],
+      "recipes": [
+        "integrateddynamics:crafting/coal_generator"
+      ]
     }
   },
   "categories": [
     "create:automatic_shaped",
+    "create:automatic_shapeless",
     "create:fan_blasting",
     "create:fan_smoking",
+    "create:sawing",
+    "create:mechanical_crafting",
+    "create:mixing",
+    "create:spout_filling",
+    "create:deploying",
+    "create:draining",
     "immersiveengineering:blast_furnace",
     "immersiveengineering:blast_furnace_fuel",
     "immersiveengineering:coke_oven",
@@ -1706,6 +1857,17 @@
     "industrialforegoing:mycellial_death",
     "industrialforegoing:mycellial_rocket",
     "industrialforegoing:mycellial_crimed",
-    "industrialforegoing:mycellial_meatallurgic"
+    "industrialforegoing:mycellial_meatallurgic",
+    "horsepowered:manual_grinding",
+    "pneumaticcraft:fluid_mixer",
+    "pneumaticcraft:refinery",
+    "oritech:bio_generator",
+    "oritech:pulverizer",
+    "oritech:reactor"
+  ],
+  "viewer_recipes": [
+    "jeimultiblocks:/multiblocks/coke_oven",
+    "jeimultiblocks:/multiblocks/blast_furnace",
+    "jeimultiblocks:/multiblocks/improved_blast_furnace"
   ]
 }

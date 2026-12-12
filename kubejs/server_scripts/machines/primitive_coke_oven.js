@@ -12,7 +12,7 @@ ServerEvents.recipes(event => {
     duration: PRIMITIVE_COKING_TICKS,
     items: [['minecraft:coal', 1]],
     out: [['immersiveengineering:coal_coke', 1]],
-    fluidOut: [['modern_industrialization:creosote', CREOSOTE_PER_COAL_COKING]]
+    fluidOut: [['immersiveengineering:creosote', CREOSOTE_PER_COAL_COKING]]
   });
 
   MI_COKE_OVEN_COAL_RECIPES.forEach(id => {

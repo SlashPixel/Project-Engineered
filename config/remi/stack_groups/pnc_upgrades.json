@@ -1,0 +1,6 @@
+{
+  "id": "project_engineered:pnc_upgrades",
+  "type": "remi:regex",
+  "name": "PneumaticCraft Upgrades",
+  "regex": "pneumaticcraft:.*_upgrade(_\\d+)?"
+}

@@ -172,8 +172,8 @@
 				item: { count: 1, id: "sgearmetalworks:pickaxe_cast" }
 				type: "item"
 			}]
-			x: 16.5d
-			y: 0.5d
+			x: 14.5d
+			y: 2.5d
 		}
 		{
 			dependencies: [
@@ -214,7 +214,7 @@
 				type: "item"
 			}]
 			x: 8.5d
-			y: 2.5d
+			y: 4.5d
 		}
 		{
 			dependencies: ["0685B558BC4CF3C1"]
@@ -225,18 +225,21 @@
 				type: "item"
 			}]
 			x: 10.5d
-			y: 2.5d
+			y: 4.5d
 		}
 		{
-			dependencies: ["451924847D6907B2"]
+			dependencies: [
+				"451924847D6907B2"
+				"2315892E7A8C3A53"
+			]
 			id: "5B7D9D916A43EECF"
 			tasks: [{
 				id: "54606567E90DCAE0"
 				item: { count: 1, id: "ftbmaterials:bronze_ingot" }
 				type: "item"
 			}]
-			x: 12.5d
-			y: 2.5d
+			x: 14.5d
+			y: 4.5d
 		}
 		{
 			dependencies: ["517845C4EC3CDDF3"]
@@ -265,18 +268,22 @@
 				}
 			]
 			x: 18.5d
-			y: -1.5d
+			y: 0.5d
 		}
 		{
-			dependencies: ["5B7D9D916A43EECF"]
+			dependencies: [
+				"5B7D9D916A43EECF"
+				"5C7073238AA42701"
+				"59F8F77A2A9712F4"
+			]
 			id: "7BC6C68418B51E1C"
 			tasks: [{
 				id: "75D7660E7A7947E0"
 				item: { count: 1, id: "modern_industrialization:bronze_boiler" }
 				type: "item"
 			}]
-			x: 18.5d
-			y: 2.5d
+			x: 22.5d
+			y: 0.5d
 		}
 		{
 			dependencies: ["6EF55570EB909543"]
@@ -287,7 +294,7 @@
 				type: "item"
 			}]
 			x: 16.5d
-			y: -1.5d
+			y: 0.5d
 		}
 	]
 }
