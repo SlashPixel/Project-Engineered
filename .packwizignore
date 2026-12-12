@@ -41,6 +41,7 @@ emi.json
 !config/solcarrot-server.toml
 !config/nutritional-server.toml
 !config/pamhc2crops.toml
+!config/farmingforblockheads-common.toml
 !config/immersiveengineering-server.toml
 !config/geolosys-common.toml
 !config/ceramicbucket-server.toml
@@ -68,7 +69,7 @@ kubejs/README.txt
 kubejs/jsconfig.json
 config/almostunified/debug.json
 config/almostunified/.gitignore
-config/remi/remi.json
+!config/remi/remi.json
 
 .DS_Store
 icon.png

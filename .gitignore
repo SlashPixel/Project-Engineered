@@ -43,6 +43,7 @@ node_modules/
 !config/solcarrot-server.toml
 !config/nutritional-server.toml
 !config/pamhc2crops.toml
+!config/farmingforblockheads-common.toml
 !config/immersiveengineering-server.toml
 !config/geolosys-common.toml
 !config/ceramicbucket-server.toml
@@ -90,7 +91,7 @@ kubejs/package.json
 kubejs/*_scripts/jsconfig.json
 kubejs/README.txt
 .prettierignore
-config/remi/remi.json
+!config/remi/remi.json
 scripts/
 modern_industrialization/runtime_datagen/
 modern_industrialization/generated_resources/
