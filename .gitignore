@@ -53,6 +53,9 @@ config/Advancedperipherals/*
 !config/nutritional-server.toml
 !config/pamhc2crops.toml
 !config/farmingforblockheads-common.toml
+!config/betterinventory-common.toml
+!config/betterinventory-startup.toml
+!config/betterinventory-client.toml
 !config/immersiveengineering-server.toml
 !config/geolosys-common.toml
 !config/ceramicbucket-server.toml
@@ -102,6 +105,8 @@ kubejs/*_scripts/jsconfig.json
 kubejs/README.txt
 .prettierignore
 !config/remi/remi.json
+config/chronodawn.toml
+config/chronodawn-runtime-overlay/
 scripts/
 modern_industrialization/runtime_datagen/
 modern_industrialization/generated_resources/

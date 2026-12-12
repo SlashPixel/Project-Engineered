@@ -1,0 +1,13 @@
+name = "Chrono Dawn"
+filename = "chronodawn-0.17.1-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "de0cc246c7394e252827ab271cfed4b6191aa65e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9714898
+project-id = 1414198

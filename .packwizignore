@@ -43,6 +43,9 @@ emi.json
 !config/nutritional-server.toml
 !config/pamhc2crops.toml
 !config/farmingforblockheads-common.toml
+!config/betterinventory-common.toml
+!config/betterinventory-startup.toml
+!config/betterinventory-client.toml
 !config/immersiveengineering-server.toml
 !config/geolosys-common.toml
 !config/ceramicbucket-server.toml
@@ -72,6 +75,8 @@ kubejs/jsconfig.json
 config/almostunified/debug.json
 config/almostunified/.gitignore
 !config/remi/remi.json
+config/chronodawn.toml
+config/chronodawn-runtime-overlay/**
 
 .DS_Store
 icon.png
