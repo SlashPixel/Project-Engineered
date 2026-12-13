@@ -1,0 +1,6 @@
+{
+  "id": "project_engineered:sg_blueprints",
+  "type": "remi:regex",
+  "name": "Silent Gear Blueprints",
+  "regex": "^(?:silentgear:(.*_blueprint|blueprint_.*))$"
+}

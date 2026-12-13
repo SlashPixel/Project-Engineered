@@ -187,6 +187,7 @@ mi.forge_hammer = (id, o) =>
     {
       type: 'modern_industrialization:forge_hammer',
       damage: o.damage,
+      count: o.count,
       ingredient: ingredient(o.in),
       result: stack(o.out)
     },

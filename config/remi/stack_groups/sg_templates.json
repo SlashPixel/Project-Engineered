@@ -1,0 +1,6 @@
+{
+  "id": "project_engineered:sg_templates",
+  "type": "remi:regex",
+  "name": "Silent Gear Templates",
+  "regex": "^(?:silentgear:(.*_template|template_board))$"
+}

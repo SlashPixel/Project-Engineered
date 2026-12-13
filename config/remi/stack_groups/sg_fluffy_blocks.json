@@ -1,0 +1,6 @@
+{
+  "id": "project_engineered:sg_fluffy_blocks",
+  "type": "remi:regex",
+  "name": "Fluffy Blocks",
+  "regex": "^(?:silentgear:.*_fluffy_block)$"
+}

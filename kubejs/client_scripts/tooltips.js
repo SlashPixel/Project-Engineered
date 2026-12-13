@@ -1,5 +1,5 @@
 const DECOR_FURNACE_ITEMS = ['kubejs:decor_furnace', 'kubejs:decor_smoker', 'kubejs:decor_blast_furnace'];
-const BRONZE_MACHINE_ITEMS = ['kubejs:bronze_macerator', 'kubejs:bronze_furnace'];
+const BRONZE_MACHINE_ITEMS = ['kubejs:bronze_furnace'];
 const MACHINE_ITEM = 'custommachinery:custom_machine_item';
 const WATER_RATES = JSON.parse(JsonIO.toString(JsonIO.read('kubejs/config/water_rates.json')));
 
@@ -8,13 +8,13 @@ const MACHINE_TOOLTIPS = JSON.parse(JsonIO.toString(JsonIO.read('kubejs/config/m
 const CIRCUIT_TIERS = {
   'immersiveengineering:component_electronic_adv': ['electric', 'basic'],
   'modern_industrialization:analog_circuit': ['electric', 'advanced'],
-  'oritech:processing_unit': ['atomic', 'basic'],
-  'adv_rocketry:basic_circuit': ['atomic', 'advanced'],
-  'adv_rocketry:advanced_circuit': ['digital', 'basic'],
-  'modern_industrialization:digital_circuit': ['digital', 'advanced'],
-  'oritech:advanced_computing_engine': ['intelligence', 'basic'],
-  'oritech:super_ai_chip': ['intelligence', 'advanced'],
-  'modern_industrialization:processing_unit': ['quantum', 'basic'],
+  'modern_industrialization:electronic_circuit': ['atomic', 'basic'],
+  'oritech:processing_unit': ['atomic', 'advanced'],
+  'adv_rocketry:basic_circuit': ['digital', 'basic'],
+  'adv_rocketry:advanced_circuit': ['digital', 'advanced'],
+  'modern_industrialization:digital_circuit': ['intelligence', 'basic'],
+  'oritech:advanced_computing_engine': ['intelligence', 'advanced'],
+  'oritech:super_ai_chip': ['quantum', 'basic'],
   'modern_industrialization:quantum_circuit': ['quantum', 'advanced']
 };
 

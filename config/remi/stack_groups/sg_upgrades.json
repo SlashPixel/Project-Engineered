@@ -1,0 +1,6 @@
+{
+  "id": "project_engineered:sg_upgrades",
+  "type": "remi:regex",
+  "name": "Silent Gear Upgrades",
+  "regex": "^(?:silentgear:(.*_upgrade|(advanced_)?upgrade_base))$"
+}

@@ -74,7 +74,7 @@ hash = "532c48369c9c1ac3782352a51cecb9363143df440f9034ce9586e4a9ed0eb9b0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tier_1_the_stone_age.snbt"
-hash = "ec0ac904bc05281c9fc03e56f3816cdd26a4ee36ea3a4d137aeb00c437339cc4"
+hash = "40dabebfcb9397115aadd778ad1ac5e90949d0ad8a3c684234df010f67dd89b4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tiers.snbt"
@@ -86,7 +86,7 @@ hash = "fdc99aa4bb3ee5fd51a5a9f39b7a1d50d6d4d6b19b8526d23ba130e4d493310a"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "42c34f4a6efaf17fa8dd7d640ba4cf383add8be643c0121c04f2493db14d2488"
+hash = "fa2025e2c2b72d9beeb0ca76e2885400019b61eabce59f1dcfb6083f9b5839cf"
 
 [[files]]
 file = "config/geolosys-common.toml"
@@ -177,8 +177,36 @@ file = "config/remi/stack_groups/pnc_upgrades.json"
 hash = "57601200c269c70943243d12e4433d10a4766c7940b10c54b51b39e80018288b"
 
 [[files]]
+file = "config/remi/stack_groups/sg_blueprints.json"
+hash = "3efa2ead148697e8da4915751b4976f88999deb5f3be389fe80749e69c2e519e"
+
+[[files]]
+file = "config/remi/stack_groups/sg_fluffy_blocks.json"
+hash = "493b9f9dfc694b7c4d3617ffe1219c873f15463a2da0bf634b768b070896bc6d"
+
+[[files]]
+file = "config/remi/stack_groups/sg_parts.json"
+hash = "05c794235e83e4401b9d9a2605d2a74a5d9dc10b8122880c8b94293531b3fde2"
+
+[[files]]
+file = "config/remi/stack_groups/sg_repair_kits.json"
+hash = "5aa232ff875942556cfe35b8e2ef1551262ab8dd2d3bd5d70ffb3e3141a09665"
+
+[[files]]
+file = "config/remi/stack_groups/sg_templates.json"
+hash = "20fe9fc26abf25519bde746f230112cfd89e1c1c0ee25323c6f0668f077fb9b0"
+
+[[files]]
+file = "config/remi/stack_groups/sg_tools.json"
+hash = "4710b15b0be1c3fc0e4a1033ce0d515087d54990e21083e33d56ed5fbe386ed5"
+
+[[files]]
+file = "config/remi/stack_groups/sg_upgrades.json"
+hash = "96f58f8da1d50d175fd4da008d14f400a1433281c2676bc373dd9ba89caea772"
+
+[[files]]
 file = "config/remi/stack_groups/vanilla_armor.json"
-hash = "7d9674dd2ee559f79d5eb7819375c5884b6a0b1a3c95b0109079a7ddddc16ee4"
+hash = "863b01f4cc5f43ec26115d84c4b8634db019a6fe887eac6a0c7884f28a6dba89"
 
 [[files]]
 file = "config/securitycraft-server.toml"
@@ -338,7 +366,7 @@ hash = "0415affb019dee8bf9e394d56429cef4c6bcd8cfd7e7af22c99f93676f74e38a"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/en_us.json"
-hash = "09375aed55b01eea27675edd3ebcb62822dd85d0d81d87c5719fab5b37fbbc21"
+hash = "f11696c85cfb5407fdf6d94707d4073cc53ef72d47f93d3d8dd4e6e6c66d2ad9"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/stone_age_well.json"
@@ -3998,7 +4026,7 @@ hash = "e4a4a47c981465fcd14f92aa4f0f9d877c8f023c52883937351b89eb3eb29433"
 
 [[files]]
 file = "kubejs/client_scripts/tooltips.js"
-hash = "63672b95d4d33904b695aa7b3cb4536ee4c07644ae004cea026bf8b939c7a008"
+hash = "7975fda1d41f387b9305d246345688f512b1e94e6a3034fc4d827e1a842f0d4a"
 
 [[files]]
 file = "kubejs/client_scripts/vein_ore_textures.js"
@@ -4042,7 +4070,7 @@ hash = "735599ec2db216a8fd145d32b565d990936fbb9bcc1aa10225cc065280f5611b"
 
 [[files]]
 file = "kubejs/config/removed_content.json"
-hash = "613103518e552af68dbfa5c8cb452c5e2febf0cc26fed1e330fed863509786ec"
+hash = "acbf450a5936fa461443703a5f8198bb9230ec60316c9f24526f27edd19b782d"
 
 [[files]]
 file = "kubejs/config/vein_minerals.json"
@@ -5266,7 +5294,7 @@ hash = "bdec80cfbbec6160110cc673dc9d61aeabe514334edfa16256d2d7d29f7e1b50"
 
 [[files]]
 file = "kubejs/data/custommachinery/machine/stone_furnace.json"
-hash = "f3593838c2251c81ac5d6e79334320de8b6f3f7591d0c4f1add81c18ad19ec88"
+hash = "baaba2408408284eb7e5e7b6514e9c17d91c9d38183c68bc0c714cbeb7f914f7"
 
 [[files]]
 file = "kubejs/data/extended_industrialization/loot_table/blocks/t_iv_tesla_receiver_hatch.json"
@@ -9146,7 +9174,7 @@ hash = "863a9a4b9052bcff0389832a3c7b6236783e8ef5fdac326b64d0befabd004dd1"
 
 [[files]]
 file = "kubejs/server_scripts/lib/recipe_helpers.js"
-hash = "34c7b3309f57eae07a09b08e304c4c13dfa2bc5e6f75a6a712b6829920d2cbfd"
+hash = "4db8c5b28969562fcbd3ce71912e05237a7bbdb2aee8262708281430e6d0af98"
 
 [[files]]
 file = "kubejs/server_scripts/lib/vein_definitions.js"
@@ -9158,7 +9186,7 @@ hash = "fd4ad7965f05bd6a0414595e40056f902256d0104d947db1fe316a33844952a1"
 
 [[files]]
 file = "kubejs/server_scripts/machines/bronze_machines.js"
-hash = "302fb154523f742a0246f342cd6285b1a4018a2eadc62dfc632164c71600d9a5"
+hash = "9a023231fec473188b2778e8d34be7a44649f7fd6650db82cefafd3a71c05330"
 
 [[files]]
 file = "kubejs/server_scripts/machines/create_assembler.js"
@@ -9178,7 +9206,7 @@ hash = "690286981ac49db51a0b416e4dd4d9cea0fb14f1a5c1adfca3c49a178b8e4197"
 
 [[files]]
 file = "kubejs/server_scripts/machines/forge_hammer.js"
-hash = "fedd36abdc79a96a3a81c5aed143cada2904758042c1154223b62004ccd049a0"
+hash = "07d4c270a32bc9ecf2ba4c0a641fe970a78c3c6c4741ddcfe8f3c0a327aad1fd"
 
 [[files]]
 file = "kubejs/server_scripts/machines/foundry_plates.js"
@@ -9194,7 +9222,7 @@ hash = "326376fa6f19edd1eee42bf610a73027c3ee2c6dae765f73316a41b483d6d028"
 
 [[files]]
 file = "kubejs/server_scripts/machines/kiln_recipes.js"
-hash = "34eb0b6e80eaea1afb50f5f9f7322aee960b16bd0005a7c9a808c3cbcb3c8920"
+hash = "bee0bafc37c3c84f8fcffe4462a74d6a5793fc565622a0f14b325f916520a74f"
 
 [[files]]
 file = "kubejs/server_scripts/machines/large_solar_boiler.js"
@@ -9242,7 +9270,7 @@ hash = "6a233ffae75262c183df2ba522c8bcf2ac99be42643fa6b65caa9c3ac4a930a5"
 
 [[files]]
 file = "kubejs/server_scripts/machines/stone_furnace.js"
-hash = "0f96f841a21c8e1c0cb272b6d446e62f3b207f76ef115bc1ecac6117e7f82ade"
+hash = "97d660b09729287c1b5c9612377ead51a5411496782cf95bb3cff1b320a92656"
 
 [[files]]
 file = "kubejs/server_scripts/machines/treetap.js"
@@ -9381,12 +9409,16 @@ file = "kubejs/server_scripts/mods/create_track.js"
 hash = "fbd06427bb396f573cedfcf37e0412176a970dbfa4c258c7d2acb224d9fcb55f"
 
 [[files]]
+file = "kubejs/server_scripts/mods/forging_hammer.js"
+hash = "7896c571e839c113fa32082b14181d3b66cfb20aa3398091591a92f16f4aed50"
+
+[[files]]
 file = "kubejs/server_scripts/mods/horse_chopper.js"
 hash = "a19d8c20ba2fb266464ecafc6feb7933a7847d549f9ed53288266c43c6a15b1a"
 
 [[files]]
 file = "kubejs/server_scripts/mods/horse_grindstone.js"
-hash = "c7787634ef9f7c7357a3424f4883d385c2c874fa06353132f6dcd74609c534bc"
+hash = "a943ec610235b6a58ae45bb436c6500a0f8855df4a1844212218daa681c38340"
 
 [[files]]
 file = "kubejs/server_scripts/mods/immersive_aircraft.js"
@@ -9394,7 +9426,7 @@ hash = "50f1a9b360128d1c1a0416c58502d2576b8d49376e09d0f623ebae1c6cf60916"
 
 [[files]]
 file = "kubejs/server_scripts/mods/mod_overrides.js"
-hash = "ef5cde8ee6867745562f1b15b43f67ef0a13db99dbac52fcecc8207b5cc4b43f"
+hash = "4269a6559c3b441fcf05d520d1f2e8abcceefe07be7bcdf26985344201453a60"
 
 [[files]]
 file = "kubejs/server_scripts/mods/oritech.js"
@@ -9422,7 +9454,7 @@ hash = "bd8c6037dbb86c40b54d7da4889ee4aecf1759631c44d408f4fa0eeb1e59c249"
 
 [[files]]
 file = "kubejs/server_scripts/tags.js"
-hash = "123d0bf1088b48bc5c2505777ef09f07f5d2dd715e1771ff475f23d76d6f3f34"
+hash = "401ba344755bac58c0f9c84303101557f29761cd84e0a6aa6578c87b91b76b24"
 
 [[files]]
 file = "kubejs/server_scripts/world/gamerules.js"
@@ -9442,7 +9474,7 @@ hash = "6259c5015a7768f665d96a122a986cb5686b30c6ddb4e853f8658a4ff2fd0342"
 
 [[files]]
 file = "kubejs/startup_scripts/bronze_machines.js"
-hash = "0fda377bb725b55fc86cf44dc0f1095f71015797abf56e1d3a517929c2250f1e"
+hash = "cf47b177676d6e84311dec812a805d8dbdf478cab658a291e05dc860dde607b8"
 
 [[files]]
 file = "kubejs/startup_scripts/cores.js"

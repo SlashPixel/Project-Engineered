@@ -15,6 +15,12 @@ ServerEvents.recipes(event => {
     key: { _: 'minecraft:heavy_weighted_pressure_plate', i: 'minecraft:iron_ingot', B: '#c:storage_blocks/iron' },
     out: FORGE_HAMMER
   });
+  mi.forge_hammer('modern_industrialization:materials/battery_alloy/forge_hammer/ingot_to_double_ingot_with_tool', {
+    damage: DEFAULT_DAMAGE,
+    count: 2,
+    in: '#c:ingots/battery_alloy',
+    out: 'modern_industrialization:battery_alloy_double_ingot'
+  });
 
   const recipes = readRecipes(event, { type: FORGE_HAMMER });
   const rewrites = [];

@@ -12,7 +12,7 @@ ServerEvents.recipes(() => {
       C: BRONZE_MACHINE_CASING,
       p: '#modern_industrialization:fluid_pipes'
     },
-    out: 'kubejs:bronze_macerator',
+    out: 'modern_industrialization:bronze_macerator',
     category: 'misc'
   });
   mi.assembler('assembler/bronze_macerator', {
@@ -24,7 +24,7 @@ ServerEvents.recipes(() => {
       [BRONZE_MACHINE_CASING, 1],
       ['#modern_industrialization:fluid_pipes', 3]
     ],
-    out: [['kubejs:bronze_macerator', 1]]
+    out: [['modern_industrialization:bronze_macerator', 1]]
   });
 
   crafting.shaped('bronze_furnace', {
@@ -49,7 +49,7 @@ ServerEvents.recipes(() => {
     key: {
       B: BRONZE_PLATED_BRICKS,
       C: BRONZE_CURVED_PLATE,
-      F: 'kubejs:bronze_macerator',
+      F: 'modern_industrialization:bronze_macerator',
       M: BRONZE_MACHINE_CASING
     },
     out: 'extended_industrialization:large_steam_macerator',
@@ -61,7 +61,7 @@ ServerEvents.recipes(() => {
     items: [
       [BRONZE_PLATED_BRICKS, 2],
       [BRONZE_CURVED_PLATE, 4],
-      ['kubejs:bronze_macerator', 2],
+      ['modern_industrialization:bronze_macerator', 2],
       [BRONZE_MACHINE_CASING, 1]
     ],
     out: [['extended_industrialization:large_steam_macerator', 1]]

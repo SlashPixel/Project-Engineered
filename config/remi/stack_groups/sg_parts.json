@@ -1,0 +1,6 @@
+{
+  "id": "project_engineered:sg_parts",
+  "type": "remi:regex",
+  "name": "Silent Gear Parts",
+  "regex": "^(?:silentgear:(.*_(head|heads|blade|plates|limbs|band|wings|tip|prongs|shank|chain|core)|binding|coating|cord|fishing_reel_and_hook|fletching|grip|lining|rod|setting|shear_blades|shield_plate|tip))$"
+}

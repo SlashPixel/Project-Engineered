@@ -312,3 +312,15 @@ ServerEvents.tags('block', event => {
   ]);
   event.removeAll('sfm:anvil_disenchanting');
 });
+
+ServerEvents.tags('point_of_interest_type', event => {
+  event.remove('minecraft:acquirable_job_site', [
+    'immersiveengineering:craftingtable',
+    'immersiveengineering:turntable',
+    'immersiveengineering:circuit_table',
+    'immersiveengineering:shaderbanner',
+    'immersiveengineering:workbench',
+    'ae2:fluix_researcher',
+    'modern_industrialization:industrialist'
+  ]);
+});

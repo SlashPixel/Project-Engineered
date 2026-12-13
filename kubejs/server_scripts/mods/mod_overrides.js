@@ -38,4 +38,31 @@ ServerEvents.recipes(() => {
     out: 'minecraft:campfire',
     category: 'misc'
   });
+
+  crafting.shaped('modern_industrialization:electric_age/machine/lv_steam_turbine_asbl', {
+    pattern: ['pCp', 'rHr', 'mcm'],
+    key: {
+      C: 'immersiveengineering:component_electronic_adv',
+      m: 'modern_industrialization:motor',
+      H: 'modern_industrialization:basic_machine_hull',
+      p: '#modern_industrialization:fluid_pipes',
+      r: 'modern_industrialization:tin_rotor',
+      c: 'modern_industrialization:tin_cable'
+    },
+    out: 'modern_industrialization:lv_steam_turbine',
+    category: 'misc'
+  });
+  mi.assembler('modern_industrialization:assembler_generated/electric_age/machine/lv_steam_turbine', {
+    eu: 8,
+    duration: 200,
+    items: [
+      ['immersiveengineering:component_electronic_adv', 1],
+      ['modern_industrialization:motor', 2],
+      ['modern_industrialization:basic_machine_hull', 1],
+      ['#modern_industrialization:fluid_pipes', 2],
+      ['modern_industrialization:tin_rotor', 2],
+      ['modern_industrialization:tin_cable', 1]
+    ],
+    out: [['modern_industrialization:lv_steam_turbine', 1]]
+  });
 });

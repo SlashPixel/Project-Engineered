@@ -1,0 +1,6 @@
+{
+  "id": "project_engineered:sg_repair_kits",
+  "type": "remi:regex",
+  "name": "Silent Gear Repair Kits",
+  "regex": "^(?:silentgear:.*_repair_kit)$"
+}

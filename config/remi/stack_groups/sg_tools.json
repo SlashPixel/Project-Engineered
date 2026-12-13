@@ -1,0 +1,6 @@
+{
+  "id": "project_engineered:sg_tools",
+  "type": "remi:regex",
+  "name": "Silent Gear Tools & Weapons",
+  "regex": "^(?:silentgear:(crude_hammer|crude_knife|hammer|excavator|paxel|mattock|saw|sickle|knife|dagger|spear|mace|prospector_hammer|shears|fishing_rod|bow|crossbow|slingshot|shield|trident|arrow|elytra))$"
+}
